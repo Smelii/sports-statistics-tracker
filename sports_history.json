@@ -390436,7 +390436,7 @@
                         "TD": "1",
                         "INT": "2",
                         "SACKS": "1-9",
-                        "QBR": "39.9",
+                        "QBR": "39.8",
                         "RTG": "62.1"
                     }
                 },
@@ -391074,7 +391074,7 @@
                         "TD": "0",
                         "INT": "1",
                         "SACKS": "1-8",
-                        "QBR": "54.5",
+                        "QBR": "54.4",
                         "RTG": "67.3"
                     }
                 },
@@ -392256,7 +392256,7 @@
                         "TD": "1",
                         "INT": "1",
                         "SACKS": "1-10",
-                        "QBR": "75.3",
+                        "QBR": "75.2",
                         "RTG": "93.9"
                     }
                 },
@@ -394076,7 +394076,7 @@
                         "TD": "0",
                         "INT": "0",
                         "SACKS": "1-7",
-                        "QBR": "53.0",
+                        "QBR": "52.9",
                         "RTG": "73.1"
                     }
                 },
@@ -394700,7 +394700,7 @@
                         "TD": "0",
                         "INT": "2",
                         "SACKS": "2-17",
-                        "QBR": "36.3",
+                        "QBR": "36.2",
                         "RTG": "18.3"
                     }
                 },
@@ -395230,24 +395230,24 @@
             "game_id": "401873083",
             "game": "Denver Broncos at Pittsburgh Steelers",
             "date": "2026-11-27T20:00Z",
-            "status": "Fri, November 27th at 3:00 PM EST",
+            "status": "Final",
             "teams": [
                 {
                     "team": "Pittsburgh Steelers",
-                    "score": "0",
-                    "winner": false,
+                    "score": "27",
+                    "winner": true,
                     "home_away": "home",
                     "record": [
                         {
                             "name": "overall",
-                            "abbreviation": "Any",
+                            "abbreviation": "Game",
                             "type": "total",
-                            "summary": "6-4"
+                            "summary": "7-4"
                         },
                         {
                             "name": "Home",
                             "type": "home",
-                            "summary": "4-0"
+                            "summary": "5-0"
                         },
                         {
                             "name": "Road",
@@ -395258,15 +395258,15 @@
                 },
                 {
                     "team": "Denver Broncos",
-                    "score": "0",
+                    "score": "5",
                     "winner": false,
                     "home_away": "away",
                     "record": [
                         {
                             "name": "overall",
-                            "abbreviation": "Any",
+                            "abbreviation": "Game",
                             "type": "total",
-                            "summary": "8-2"
+                            "summary": "8-3"
                         },
                         {
                             "name": "Home",
@@ -395276,12 +395276,1204 @@
                         {
                             "name": "Road",
                             "type": "road",
-                            "summary": "3-2"
+                            "summary": "3-3"
                         }
                     ]
                 }
             ],
-            "players": []
+            "players": [
+                {
+                    "team": "Denver Broncos",
+                    "player": "Bo Nix",
+                    "player_id": "4426338",
+                    "position": null,
+                    "statistics": {
+                        "C/ATT": "22/40",
+                        "YDS": "169",
+                        "AVG": "4.2",
+                        "TD": "0",
+                        "INT": "2",
+                        "SACKS": "3-37",
+                        "QBR": "24.7",
+                        "RTG": "44.7"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Cody Schrader",
+                    "player_id": "4391845",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "7",
+                        "YDS": "27",
+                        "AVG": "3.9",
+                        "TD": "0",
+                        "LONG": "9"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Jonah Coleman",
+                    "player_id": "4702555",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "15",
+                        "YDS": "26",
+                        "AVG": "1.7",
+                        "TD": "0",
+                        "LONG": "9"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Tyler Badie",
+                    "player_id": "4362748",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "11",
+                        "AVG": "11.0",
+                        "TD": "0",
+                        "LONG": "11"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Bo Nix",
+                    "player_id": "4426338",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "7",
+                        "AVG": "7.0",
+                        "TD": "0",
+                        "LONG": "7"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Adam Prentice",
+                    "player_id": "3929914",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "4",
+                        "AVG": "4.0",
+                        "TD": "0",
+                        "LONG": "4"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Marvin Mims Jr.",
+                    "player_id": "4686472",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "-2",
+                        "AVG": "-2.0",
+                        "TD": "0",
+                        "LONG": "-2"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Jaylen Waddle",
+                    "player_id": "4372016",
+                    "position": null,
+                    "statistics": {
+                        "REC": "5",
+                        "YDS": "53",
+                        "AVG": "10.6",
+                        "TD": "0",
+                        "LONG": "22",
+                        "TGTS": "8"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Jonah Coleman",
+                    "player_id": "4702555",
+                    "position": null,
+                    "statistics": {
+                        "REC": "8",
+                        "YDS": "46",
+                        "AVG": "5.8",
+                        "TD": "0",
+                        "LONG": "17",
+                        "TGTS": "10"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Pat Bryant",
+                    "player_id": "4600981",
+                    "position": null,
+                    "statistics": {
+                        "REC": "4",
+                        "YDS": "42",
+                        "AVG": "10.5",
+                        "TD": "0",
+                        "LONG": "17",
+                        "TGTS": "7"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Adam Trautman",
+                    "player_id": "3911853",
+                    "position": null,
+                    "statistics": {
+                        "REC": "2",
+                        "YDS": "17",
+                        "AVG": "8.5",
+                        "TD": "0",
+                        "LONG": "14",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Nate Adkins",
+                    "player_id": "4383440",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "6",
+                        "AVG": "6.0",
+                        "TD": "0",
+                        "LONG": "6",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Courtland Sutton",
+                    "player_id": "3128429",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "4",
+                        "AVG": "4.0",
+                        "TD": "0",
+                        "LONG": "4",
+                        "TGTS": "8"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Troy Franklin",
+                    "player_id": "4431280",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "1",
+                        "AVG": "1.0",
+                        "TD": "0",
+                        "LONG": "1",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Evan Engram",
+                    "player_id": "3051876",
+                    "position": null,
+                    "statistics": {
+                        "REC": "0",
+                        "YDS": "0",
+                        "AVG": "0.0",
+                        "TD": "0",
+                        "LONG": "0",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Bo Nix",
+                    "player_id": "4426338",
+                    "position": null,
+                    "statistics": {
+                        "FUM": "1",
+                        "LOST": "1",
+                        "REC": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Riley Moss",
+                    "player_id": "4382401",
+                    "position": null,
+                    "statistics": {
+                        "FUM": "0",
+                        "LOST": "0",
+                        "REC": "1"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Alex Singleton",
+                    "player_id": "2612151",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "13",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Talanoa Hufanga",
+                    "player_id": "4360853",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "8",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Zach Allen",
+                    "player_id": "3915282",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "7",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Brandon Jones",
+                    "player_id": "4039059",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "4",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Riley Moss",
+                    "player_id": "4382401",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "4",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Tyler Onyedim",
+                    "player_id": "4683535",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "4",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Que Robinson",
+                    "player_id": "4692048",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "4",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Nik Bonitto",
+                    "player_id": "4360259",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "3",
+                        "SACKS": "1",
+                        "TFL": "2",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "D.J. Jones",
+                    "player_id": "3894915",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Jonathon Cooper",
+                    "player_id": "4040608",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Dondrea Tillman",
+                    "player_id": "5216101",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Jordan Jackson",
+                    "player_id": "4261090",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Pat Surtain II",
+                    "player_id": "4372012",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "JL Skinner",
+                    "player_id": "4428503",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Malcolm Roach",
+                    "player_id": "4039064",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Jordan Turner",
+                    "player_id": "4693373",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Karene Reid",
+                    "player_id": "4875336",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Justin Strnad",
+                    "player_id": "3919548",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Jaylen Waddle",
+                    "player_id": "4372016",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Ja'Quan McMillian",
+                    "player_id": "4567462",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Devon Key",
+                    "player_id": "4037559",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Kris Abrams-Draine",
+                    "player_id": "4429193",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Tyler Badie",
+                    "player_id": "4362748",
+                    "position": null,
+                    "statistics": {
+                        "NO": "4",
+                        "YDS": "94",
+                        "AVG": "23.5",
+                        "LONG": "38",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Marvin Mims Jr.",
+                    "player_id": "4686472",
+                    "position": null,
+                    "statistics": {
+                        "NO": "2",
+                        "YDS": "47",
+                        "AVG": "23.5",
+                        "LONG": "27",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Wil Lutz",
+                    "player_id": "2985659",
+                    "position": null,
+                    "statistics": {
+                        "FG": "1/2",
+                        "PCT": "50.0",
+                        "LONG": "44",
+                        "XP": "0/0",
+                        "PTS": "3"
+                    }
+                },
+                {
+                    "team": "Denver Broncos",
+                    "player": "Jeremy Crawshaw",
+                    "player_id": "4589212",
+                    "position": null,
+                    "statistics": {
+                        "NO": "6",
+                        "YDS": "271",
+                        "AVG": "45.2",
+                        "TB": "0",
+                        "In 20": "3",
+                        "LONG": "52"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Mason Rudolph",
+                    "player_id": "3116407",
+                    "position": null,
+                    "statistics": {
+                        "C/ATT": "9/15",
+                        "YDS": "142",
+                        "AVG": "9.5",
+                        "TD": "1",
+                        "INT": "0",
+                        "SACKS": "1-12",
+                        "QBR": "81.5",
+                        "RTG": "113.8"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Rico Dowdle",
+                    "player_id": "4038815",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "11",
+                        "YDS": "71",
+                        "AVG": "6.5",
+                        "TD": "0",
+                        "LONG": "27"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Jaylen Warren",
+                    "player_id": "4569987",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "20",
+                        "YDS": "46",
+                        "AVG": "2.3",
+                        "TD": "0",
+                        "LONG": "6"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Germie Bernard",
+                    "player_id": "4685261",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "58",
+                        "AVG": "58.0",
+                        "TD": "0",
+                        "LONG": "58",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Roman Wilson",
+                    "player_id": "4431492",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "37",
+                        "AVG": "37.0",
+                        "TD": "0",
+                        "LONG": "37",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "DK Metcalf",
+                    "player_id": "4047650",
+                    "position": null,
+                    "statistics": {
+                        "REC": "3",
+                        "YDS": "36",
+                        "AVG": "12.0",
+                        "TD": "1",
+                        "LONG": "22",
+                        "TGTS": "4"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Michael Pittman Jr.",
+                    "player_id": "4035687",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "7",
+                        "AVG": "7.0",
+                        "TD": "0",
+                        "LONG": "7",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Rico Dowdle",
+                    "player_id": "4038815",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "3",
+                        "AVG": "3.0",
+                        "TD": "0",
+                        "LONG": "3",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Pat Freiermuth",
+                    "player_id": "4361411",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "1",
+                        "AVG": "1.0",
+                        "TD": "0",
+                        "LONG": "1",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Jaylen Warren",
+                    "player_id": "4569987",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "0",
+                        "AVG": "0.0",
+                        "TD": "0",
+                        "LONG": "0",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Rico Dowdle",
+                    "player_id": "4038815",
+                    "position": null,
+                    "statistics": {
+                        "FUM": "1",
+                        "LOST": "1",
+                        "REC": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "T.J. Watt",
+                    "player_id": "3045282",
+                    "position": null,
+                    "statistics": {
+                        "FUM": "0",
+                        "LOST": "0",
+                        "REC": "1"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Payton Wilson",
+                    "player_id": "4361652",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "8",
+                        "SOLO": "5",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Jaquan Brisker",
+                    "player_id": "4570044",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "6",
+                        "SOLO": "4",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Robert Spears-Jennings",
+                    "player_id": "4820584",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "6",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Nick Herbig",
+                    "player_id": "4429164",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "5",
+                        "SACKS": "1",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Jamel Dean",
+                    "player_id": "3873935",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "5",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Patrick Queen",
+                    "player_id": "4242207",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "4",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "T.J. Watt",
+                    "player_id": "3045282",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "1"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Daylen Everette",
+                    "player_id": "4685327",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "4",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "3",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Yahya Black",
+                    "player_id": "4430947",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "4",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Cameron Heyward",
+                    "player_id": "13977",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "2",
+                        "SACKS": "1",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "KJ Henry",
+                    "player_id": "4360308",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Derrick Harmon",
+                    "player_id": "4682980",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Kevin Jobity Jr.",
+                    "player_id": "5084849",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Jacoby Windmon",
+                    "player_id": "4428909",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Carson Bruener",
+                    "player_id": "4429490",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Keeanu Benton",
+                    "player_id": "4426694",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Asante Samuel Jr.",
+                    "player_id": "4363034",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Riley Nowakowski",
+                    "player_id": "4693370",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Jack Sawyer",
+                    "player_id": "4431590",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Brandin Echols",
+                    "player_id": "4567979",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Doneiko Slaughter",
+                    "player_id": "4692628",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Jalen Ramsey",
+                    "player_id": "3045373",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "0",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "2",
+                        "QB HTS": "0",
+                        "TD": "1"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Jalen Ramsey",
+                    "player_id": "3045373",
+                    "position": null,
+                    "statistics": {
+                        "INT": "1",
+                        "YDS": "36",
+                        "TD": "1"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Daylen Everette",
+                    "player_id": "4685327",
+                    "position": null,
+                    "statistics": {
+                        "INT": "1",
+                        "YDS": "20",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Lew Nichols",
+                    "player_id": "4428119",
+                    "position": null,
+                    "statistics": {
+                        "NO": "1",
+                        "YDS": "22",
+                        "AVG": "22.0",
+                        "LONG": "22",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Max Hurleman",
+                    "player_id": "4694237",
+                    "position": null,
+                    "statistics": {
+                        "NO": "1",
+                        "YDS": "22",
+                        "AVG": "22.0",
+                        "LONG": "22",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Max Hurleman",
+                    "player_id": "4694237",
+                    "position": null,
+                    "statistics": {
+                        "NO": "4",
+                        "YDS": "30",
+                        "AVG": "7.5",
+                        "LONG": "15",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Chris Boswell",
+                    "player_id": "17372",
+                    "position": null,
+                    "statistics": {
+                        "FG": "2/2",
+                        "PCT": "100.0",
+                        "LONG": "47",
+                        "XP": "3/3",
+                        "PTS": "9"
+                    }
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "player": "Cameron Johnston",
+                    "player_id": "3051397",
+                    "position": null,
+                    "statistics": {
+                        "NO": "5",
+                        "YDS": "206",
+                        "AVG": "41.2",
+                        "TB": "1",
+                        "In 20": "2",
+                        "LONG": "54"
+                    }
+                }
+            ]
         },
         "NFL_401873087": {
             "sport": "NFL",
@@ -424109,7 +425301,1103 @@
                 }
             ],
             "players": []
+        },
+        "NBA_401910046": {
+            "sport": "NBA",
+            "game_id": "401910046",
+            "game": "Orlando Magic at Washington Wizards",
+            "date": "2026-11-28T22:00Z",
+            "status": "Sat, November 28th at 5:00 PM EST",
+            "teams": [
+                {
+                    "team": "Washington Wizards",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "7-12"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "3-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-6"
+                        }
+                    ]
+                },
+                {
+                    "team": "Orlando Magic",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "7-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "6-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910047": {
+            "sport": "NBA",
+            "game_id": "401910047",
+            "game": "Brooklyn Nets at Charlotte Hornets",
+            "date": "2026-11-28T23:00Z",
+            "status": "Sat, November 28th at 6:00 PM EST",
+            "teams": [
+                {
+                    "team": "Charlotte Hornets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "4-13"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "3-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-7"
+                        }
+                    ]
+                },
+                {
+                    "team": "Brooklyn Nets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "4-14"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-8"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910048": {
+            "sport": "NBA",
+            "game_id": "401910048",
+            "game": "Indiana Pacers at Chicago Bulls",
+            "date": "2026-11-29T01:00Z",
+            "status": "Sat, November 28th at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Chicago Bulls",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "6-12"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-6"
+                        }
+                    ]
+                },
+                {
+                    "team": "Indiana Pacers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "6-13"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "3-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-6"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910049": {
+            "sport": "NBA",
+            "game_id": "401910049",
+            "game": "Oklahoma City Thunder at Milwaukee Bucks",
+            "date": "2026-11-29T01:00Z",
+            "status": "Sat, November 28th at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Milwaukee Bucks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "2-18"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-9"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-9"
+                        }
+                    ]
+                },
+                {
+                    "team": "Oklahoma City Thunder",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "10-9"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-2"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-7"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910050": {
+            "sport": "NBA",
+            "game_id": "401910050",
+            "game": "Philadelphia 76ers at Houston Rockets",
+            "date": "2026-11-29T01:30Z",
+            "status": "Sat, November 28th at 8:30 PM EST",
+            "teams": [
+                {
+                    "team": "Houston Rockets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "14-5"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "9-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Philadelphia 76ers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "16-4"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892810": {
+            "sport": "NHL",
+            "game_id": "401892810",
+            "game": "Montreal Canadiens at Vegas Golden Knights",
+            "date": "2026-11-28T21:00Z",
+            "status": "Sat, November 28th at 4:00 PM EST",
+            "teams": [
+                {
+                    "team": "Vegas Golden Knights",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "15-7-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "7-4-3"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "8-3-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Montreal Canadiens",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "14-8-4"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "5-5-3"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "9-3-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892811": {
+            "sport": "NHL",
+            "game_id": "401892811",
+            "game": "Tampa Bay Lightning at Florida Panthers",
+            "date": "2026-11-28T23:00Z",
+            "status": "Sat, November 28th at 6:00 PM EST",
+            "teams": [
+                {
+                    "team": "Florida Panthers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "15-8-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "7-3-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "8-5-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Tampa Bay Lightning",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "15-8-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "10-4-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "5-4-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892812": {
+            "sport": "NHL",
+            "game_id": "401892812",
+            "game": "Nashville Predators at Detroit Red Wings",
+            "date": "2026-11-29T00:00Z",
+            "status": "Sat, November 28th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Detroit Red Wings",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "10-12-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "5-7-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "5-5-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Nashville Predators",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "13-6-6"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "7-3-3"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-3-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892813": {
+            "sport": "NHL",
+            "game_id": "401892813",
+            "game": "Winnipeg Jets at New Jersey Devils",
+            "date": "2026-11-29T00:00Z",
+            "status": "Sat, November 28th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "New Jersey Devils",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "18-8-0"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "11-3-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "7-5-0"
+                        }
+                    ]
+                },
+                {
+                    "team": "Winnipeg Jets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "14-9-4"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "7-5-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "7-4-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892814": {
+            "sport": "NHL",
+            "game_id": "401892814",
+            "game": "Calgary Flames at New York Rangers",
+            "date": "2026-11-29T00:00Z",
+            "status": "Sat, November 28th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "New York Rangers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "13-11-1"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-3-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "4-8-1"
+                        }
+                    ]
+                },
+                {
+                    "team": "Calgary Flames",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "11-14-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "6-6-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "5-8-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892815": {
+            "sport": "NHL",
+            "game_id": "401892815",
+            "game": "Toronto Maple Leafs at Pittsburgh Penguins",
+            "date": "2026-11-29T00:00Z",
+            "status": "Sat, November 28th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Pittsburgh Penguins",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "8-15-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "4-6-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "4-9-1"
+                        }
+                    ]
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "10-14-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "4-10-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-4-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892816": {
+            "sport": "NHL",
+            "game_id": "401892816",
+            "game": "Ottawa Senators at Carolina Hurricanes",
+            "date": "2026-11-29T00:00Z",
+            "status": "Sat, November 28th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Carolina Hurricanes",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "19-3-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "8-1-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "11-2-1"
+                        }
+                    ]
+                },
+                {
+                    "team": "Ottawa Senators",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "17-7-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-2-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "8-5-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892817": {
+            "sport": "NHL",
+            "game_id": "401892817",
+            "game": "Washington Capitals at St. Louis Blues",
+            "date": "2026-11-29T00:00Z",
+            "status": "Sat, November 28th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "St. Louis Blues",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "14-9-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-3-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "5-6-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Washington Capitals",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "11-12-0"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "8-7-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "3-5-0"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892818": {
+            "sport": "NHL",
+            "game_id": "401892818",
+            "game": "New York Islanders at Philadelphia Flyers",
+            "date": "2026-11-29T00:30Z",
+            "status": "Sat, November 28th at 7:30 PM EST",
+            "teams": [
+                {
+                    "team": "Philadelphia Flyers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "10-12-6"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "5-5-3"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "5-7-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "New York Islanders",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "12-8-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "6-5-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-3-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892819": {
+            "sport": "NHL",
+            "game_id": "401892819",
+            "game": "Utah Mammoth at Dallas Stars",
+            "date": "2026-11-29T01:00Z",
+            "status": "Sat, November 28th at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Dallas Stars",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "15-8-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-6-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-2-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Utah Mammoth",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "14-10-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "6-3-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "8-7-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892820": {
+            "sport": "NHL",
+            "game_id": "401892820",
+            "game": "San Jose Sharks at Colorado Avalanche",
+            "date": "2026-11-29T02:00Z",
+            "status": "Sat, November 28th at 9:00 PM EST",
+            "teams": [
+                {
+                    "team": "Colorado Avalanche",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "15-7-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-1-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-6-1"
+                        }
+                    ]
+                },
+                {
+                    "team": "San Jose Sharks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "12-14-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "7-7-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "5-7-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892821": {
+            "sport": "NHL",
+            "game_id": "401892821",
+            "game": "Anaheim Ducks at Los Angeles Kings",
+            "date": "2026-11-29T02:00Z",
+            "status": "Sat, November 28th at 9:00 PM EST",
+            "teams": [
+                {
+                    "team": "Los Angeles Kings",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "9-12-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "2-8-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "7-4-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Anaheim Ducks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "12-14-1"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "5-7-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "7-7-0"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892822": {
+            "sport": "NHL",
+            "game_id": "401892822",
+            "game": "Edmonton Oilers at Seattle Kraken",
+            "date": "2026-11-29T03:00Z",
+            "status": "Sat, November 28th at 10:00 PM EST",
+            "teams": [
+                {
+                    "team": "Seattle Kraken",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "12-10-1"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "7-5-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "5-5-1"
+                        }
+                    ]
+                },
+                {
+                    "team": "Edmonton Oilers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "17-7-4"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "7-5-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "10-2-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
         }
     },
-    "last_updated": "2026-11-27T19:48:15.243590+00:00"
+    "last_updated": "2026-11-28T18:41:29.973147+00:00"
 }
