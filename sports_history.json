@@ -445103,24 +445103,24 @@
             "game_id": "401873096",
             "game": "Kansas City Chiefs at Los Angeles Rams",
             "date": "2026-12-04T01:15Z",
-            "status": "Thu, December 3rd at 8:15 PM EST",
+            "status": "Final",
             "teams": [
                 {
                     "team": "Los Angeles Rams",
-                    "score": "0",
+                    "score": "10",
                     "winner": false,
                     "home_away": "home",
                     "record": [
                         {
                             "name": "overall",
-                            "abbreviation": "Any",
+                            "abbreviation": "Game",
                             "type": "total",
-                            "summary": "7-4"
+                            "summary": "7-5"
                         },
                         {
                             "name": "Home",
                             "type": "home",
-                            "summary": "3-3"
+                            "summary": "3-4"
                         },
                         {
                             "name": "Road",
@@ -445131,15 +445131,15 @@
                 },
                 {
                     "team": "Kansas City Chiefs",
-                    "score": "0",
-                    "winner": false,
+                    "score": "17",
+                    "winner": true,
                     "home_away": "away",
                     "record": [
                         {
                             "name": "overall",
-                            "abbreviation": "Any",
+                            "abbreviation": "Game",
                             "type": "total",
-                            "summary": "8-3"
+                            "summary": "9-3"
                         },
                         {
                             "name": "Home",
@@ -445149,12 +445149,1074 @@
                         {
                             "name": "Road",
                             "type": "road",
-                            "summary": "3-3"
+                            "summary": "4-3"
                         }
                     ]
                 }
             ],
-            "players": []
+            "players": [
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Patrick Mahomes",
+                    "player_id": "3139477",
+                    "position": null,
+                    "statistics": {
+                        "C/ATT": "28/43",
+                        "YDS": "315",
+                        "AVG": "7.3",
+                        "TD": "0",
+                        "INT": "2",
+                        "SACKS": "0-0",
+                        "QBR": "68.8",
+                        "RTG": "67.5"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Kenneth Walker III",
+                    "player_id": "4567048",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "20",
+                        "YDS": "60",
+                        "AVG": "3.0",
+                        "TD": "1",
+                        "LONG": "11"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Patrick Mahomes",
+                    "player_id": "3139477",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "5",
+                        "YDS": "26",
+                        "AVG": "5.2",
+                        "TD": "0",
+                        "LONG": "11"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Emmett Johnson",
+                    "player_id": "4832955",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "-2",
+                        "AVG": "-2.0",
+                        "TD": "0",
+                        "LONG": "-2"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Josh Downs",
+                    "player_id": "4688813",
+                    "position": null,
+                    "statistics": {
+                        "REC": "8",
+                        "YDS": "86",
+                        "AVG": "10.8",
+                        "TD": "0",
+                        "LONG": "27",
+                        "TGTS": "10"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Xavier Worthy",
+                    "player_id": "4683062",
+                    "position": null,
+                    "statistics": {
+                        "REC": "3",
+                        "YDS": "55",
+                        "AVG": "18.3",
+                        "TD": "0",
+                        "LONG": "38",
+                        "TGTS": "4"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Rashee Rice",
+                    "player_id": "4428331",
+                    "position": null,
+                    "statistics": {
+                        "REC": "4",
+                        "YDS": "52",
+                        "AVG": "13.0",
+                        "TD": "0",
+                        "LONG": "16",
+                        "TGTS": "7"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Kenneth Walker III",
+                    "player_id": "4567048",
+                    "position": null,
+                    "statistics": {
+                        "REC": "3",
+                        "YDS": "40",
+                        "AVG": "13.3",
+                        "TD": "0",
+                        "LONG": "18",
+                        "TGTS": "3"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Emmett Johnson",
+                    "player_id": "4832955",
+                    "position": null,
+                    "statistics": {
+                        "REC": "3",
+                        "YDS": "32",
+                        "AVG": "10.7",
+                        "TD": "0",
+                        "LONG": "19",
+                        "TGTS": "3"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Noah Gray",
+                    "player_id": "4240472",
+                    "position": null,
+                    "statistics": {
+                        "REC": "2",
+                        "YDS": "21",
+                        "AVG": "10.5",
+                        "TD": "0",
+                        "LONG": "15",
+                        "TGTS": "3"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Cyrus Allen",
+                    "player_id": "4912218",
+                    "position": null,
+                    "statistics": {
+                        "REC": "2",
+                        "YDS": "15",
+                        "AVG": "7.5",
+                        "TD": "0",
+                        "LONG": "9",
+                        "TGTS": "4"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Travis Kelce",
+                    "player_id": "15847",
+                    "position": null,
+                    "statistics": {
+                        "REC": "3",
+                        "YDS": "14",
+                        "AVG": "4.7",
+                        "TD": "0",
+                        "LONG": "8",
+                        "TGTS": "7"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Drue Tranquill",
+                    "player_id": "3129310",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "11",
+                        "SOLO": "6",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Nick Bolton",
+                    "player_id": "4362759",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "11",
+                        "SOLO": "4",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Chamarri Conner",
+                    "player_id": "4361964",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "7",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Ashton Gillotte",
+                    "player_id": "4684432",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "4",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Marcus Harris",
+                    "player_id": "4573152",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "4",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Chris Jones",
+                    "player_id": "3044859",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "2",
+                        "SACKS": "2",
+                        "TFL": "2",
+                        "PD": "0",
+                        "QB HTS": "4",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "George Karlaftis",
+                    "player_id": "4426659",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "2",
+                        "SACKS": "1",
+                        "TFL": "2",
+                        "PD": "0",
+                        "QB HTS": "3",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Cooper McDonald",
+                    "player_id": "4567826",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Chris Roland-Wallace",
+                    "player_id": "4428383",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Alohi Gilman",
+                    "player_id": "4039413",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Nohl Williams",
+                    "player_id": "4610705",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Travis Kelce",
+                    "player_id": "15847",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Kristian Fulton",
+                    "player_id": "4035433",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Felix Anudike-Uzomah",
+                    "player_id": "4612387",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Emmett Johnson",
+                    "player_id": "4832955",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Andrew Armstrong",
+                    "player_id": "5093923",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Jack Cochrane",
+                    "player_id": "4249766",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Khyiris Tonga",
+                    "player_id": "4256074",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Jake Briningstool",
+                    "player_id": "4431196",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Bryson Eason",
+                    "player_id": "4431561",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Xavier Nwankpa",
+                    "player_id": "4685491",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Emmett Johnson",
+                    "player_id": "4832955",
+                    "position": null,
+                    "statistics": {
+                        "NO": "3",
+                        "YDS": "69",
+                        "AVG": "23.0",
+                        "LONG": "28",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Josh Downs",
+                    "player_id": "4688813",
+                    "position": null,
+                    "statistics": {
+                        "NO": "2",
+                        "YDS": "23",
+                        "AVG": "11.5",
+                        "LONG": "18",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Justin Tucker",
+                    "player_id": "15683",
+                    "position": null,
+                    "statistics": {
+                        "FG": "3/4",
+                        "PCT": "75.0",
+                        "LONG": "49",
+                        "XP": "0/0",
+                        "PTS": "9"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Matt Araiza",
+                    "player_id": "4361496",
+                    "position": null,
+                    "statistics": {
+                        "NO": "1",
+                        "YDS": "58",
+                        "AVG": "58.0",
+                        "TB": "1",
+                        "In 20": "0",
+                        "LONG": "58"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Matthew Stafford",
+                    "player_id": "12483",
+                    "position": null,
+                    "statistics": {
+                        "C/ATT": "14/22",
+                        "YDS": "126",
+                        "AVG": "5.7",
+                        "TD": "1",
+                        "INT": "0",
+                        "SACKS": "3-24",
+                        "QBR": "59.9",
+                        "RTG": "94.1"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Blake Corum",
+                    "player_id": "4429096",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "19",
+                        "YDS": "107",
+                        "AVG": "5.6",
+                        "TD": "0",
+                        "LONG": "45"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Kyren Williams",
+                    "player_id": "4430737",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "4",
+                        "YDS": "14",
+                        "AVG": "3.5",
+                        "TD": "0",
+                        "LONG": "6"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Matthew Stafford",
+                    "player_id": "12483",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "3",
+                        "YDS": "12",
+                        "AVG": "4.0",
+                        "TD": "0",
+                        "LONG": "7"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Xavier Smith",
+                    "player_id": "4386544",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "3",
+                        "AVG": "3.0",
+                        "TD": "0",
+                        "LONG": "3"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Tyler Higbee",
+                    "player_id": "2573401",
+                    "position": null,
+                    "statistics": {
+                        "REC": "2",
+                        "YDS": "33",
+                        "AVG": "16.5",
+                        "TD": "0",
+                        "LONG": "17",
+                        "TGTS": "3"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Konata Mumpfield",
+                    "player_id": "4710855",
+                    "position": null,
+                    "statistics": {
+                        "REC": "3",
+                        "YDS": "33",
+                        "AVG": "11.0",
+                        "TD": "0",
+                        "LONG": "19",
+                        "TGTS": "4"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Colby Parkinson",
+                    "player_id": "4242557",
+                    "position": null,
+                    "statistics": {
+                        "REC": "4",
+                        "YDS": "29",
+                        "AVG": "7.3",
+                        "TD": "0",
+                        "LONG": "15",
+                        "TGTS": "4"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Max Klare",
+                    "player_id": "4833029",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "16",
+                        "AVG": "16.0",
+                        "TD": "1",
+                        "LONG": "16",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Tutu Atwell",
+                    "player_id": "4360797",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "11",
+                        "AVG": "11.0",
+                        "TD": "0",
+                        "LONG": "11",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Blake Corum",
+                    "player_id": "4429096",
+                    "position": null,
+                    "statistics": {
+                        "REC": "2",
+                        "YDS": "3",
+                        "AVG": "1.5",
+                        "TD": "0",
+                        "LONG": "4",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Kyren Williams",
+                    "player_id": "4430737",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "1",
+                        "AVG": "1.0",
+                        "TD": "0",
+                        "LONG": "1",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Xavier Smith",
+                    "player_id": "4386544",
+                    "position": null,
+                    "statistics": {
+                        "REC": "0",
+                        "YDS": "0",
+                        "AVG": "0.0",
+                        "TD": "0",
+                        "LONG": "0",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "CJ Daniels",
+                    "player_id": "4605951",
+                    "position": null,
+                    "statistics": {
+                        "REC": "0",
+                        "YDS": "0",
+                        "AVG": "0.0",
+                        "TD": "0",
+                        "LONG": "0",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Quentin Lake",
+                    "player_id": "4249128",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "13",
+                        "SOLO": "10",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Trent McDuffie",
+                    "player_id": "4426405",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "6",
+                        "SOLO": "4",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Kam Curl",
+                    "player_id": "4242154",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "6",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Kamren Kinchens",
+                    "player_id": "4596363",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "4",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Tyler Davis",
+                    "player_id": "4568217",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Josh Wallace",
+                    "player_id": "4572371",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "2",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Nate Landman",
+                    "player_id": "4243181",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Braden Fiske",
+                    "player_id": "4362245",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Aaron Donald",
+                    "player_id": "16716",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Emmanuel Forbes Jr.",
+                    "player_id": "4429767",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Wesley Bailey",
+                    "player_id": "4430919",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Omar Speights",
+                    "player_id": "4428550",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Byron Young",
+                    "player_id": "4875196",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "2",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Maximus Pulley",
+                    "player_id": "5082391",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Kobie Turner",
+                    "player_id": "4250621",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Joe Cardona",
+                    "player_id": "2575907",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Myles Garrett",
+                    "player_id": "3122132",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Josaiah Stewart",
+                    "player_id": "4682983",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Kamren Kinchens",
+                    "player_id": "4596363",
+                    "position": null,
+                    "statistics": {
+                        "INT": "1",
+                        "YDS": "3",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Quentin Lake",
+                    "player_id": "4249128",
+                    "position": null,
+                    "statistics": {
+                        "INT": "1",
+                        "YDS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Brennan Presley",
+                    "player_id": "4431342",
+                    "position": null,
+                    "statistics": {
+                        "NO": "2",
+                        "YDS": "43",
+                        "AVG": "21.5",
+                        "LONG": "22",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Brandon McManus",
+                    "player_id": "16339",
+                    "position": null,
+                    "statistics": {
+                        "FG": "1/2",
+                        "PCT": "50.0",
+                        "LONG": "22",
+                        "XP": "1/1",
+                        "PTS": "4"
+                    }
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "player": "Ethan Evans",
+                    "player_id": "5125875",
+                    "position": null,
+                    "statistics": {
+                        "NO": "4",
+                        "YDS": "194",
+                        "AVG": "48.5",
+                        "TB": "1",
+                        "In 20": "1",
+                        "LONG": "67"
+                    }
+                }
+            ]
         },
         "NFL_401873098": {
             "sport": "NFL",
@@ -465751,7 +466813,371 @@
                     }
                 }
             ]
+        },
+        "NBA_401909450": {
+            "sport": "NBA",
+            "game_id": "401909450",
+            "game": "Philadelphia 76ers at Atlanta Hawks",
+            "date": "2026-12-05T00:00Z",
+            "status": "Fri, December 4th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Atlanta Hawks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "13-8"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Philadelphia 76ers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "18-5"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "10-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401909451": {
+            "sport": "NBA",
+            "game_id": "401909451",
+            "game": "San Antonio Spurs at Dallas Mavericks",
+            "date": "2026-12-05T02:30Z",
+            "status": "Fri, December 4th at 9:30 PM EST",
+            "teams": [
+                {
+                    "team": "Dallas Mavericks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "12-9"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-5"
+                        }
+                    ]
+                },
+                {
+                    "team": "San Antonio Spurs",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "18-5"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "10-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892855": {
+            "sport": "NHL",
+            "game_id": "401892855",
+            "game": "San Jose Sharks at New York Islanders",
+            "date": "2026-12-05T00:00Z",
+            "status": "Fri, December 4th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "New York Islanders",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "14-9-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "6-6-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "8-3-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "San Jose Sharks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "12-17-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "7-7-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "5-10-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892856": {
+            "sport": "NHL",
+            "game_id": "401892856",
+            "game": "Chicago Blackhawks at St. Louis Blues",
+            "date": "2026-12-05T01:00Z",
+            "status": "Fri, December 4th at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "St. Louis Blues",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "14-11-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-5-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "5-6-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Chicago Blackhawks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "12-15-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "8-6-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "4-9-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892857": {
+            "sport": "NHL",
+            "game_id": "401892857",
+            "game": "Buffalo Sabres at Vancouver Canucks",
+            "date": "2026-12-05T02:00Z",
+            "status": "Fri, December 4th at 9:00 PM EST",
+            "teams": [
+                {
+                    "team": "Vancouver Canucks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "6-22-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "2-10-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "4-12-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Buffalo Sabres",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "12-11-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "5-7-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "7-4-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892858": {
+            "sport": "NHL",
+            "game_id": "401892858",
+            "game": "Seattle Kraken at Anaheim Ducks",
+            "date": "2026-12-05T03:00Z",
+            "status": "Fri, December 4th at 10:00 PM EST",
+            "teams": [
+                {
+                    "team": "Anaheim Ducks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "12-15-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "5-7-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "7-8-0"
+                        }
+                    ]
+                },
+                {
+                    "team": "Seattle Kraken",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "13-11-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "8-6-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "5-5-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
         }
     },
-    "last_updated": "2026-12-03T13:07:22.868592+00:00"
+    "last_updated": "2026-12-04T19:36:32.344458+00:00"
 }
