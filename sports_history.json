@@ -490678,7 +490678,3987 @@
                 }
             ],
             "players": []
+        },
+        "NBA_401937107": {
+            "sport": "NBA",
+            "game_id": "401937107",
+            "game": "New York Knicks at Charlotte Hornets",
+            "date": "2026-12-11T00:00Z",
+            "status": "Thu, December 10th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Charlotte Hornets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "5-16"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-9"
+                        }
+                    ]
+                },
+                {
+                    "team": "New York Knicks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "12-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401937108": {
+            "sport": "NBA",
+            "game_id": "401937108",
+            "game": "Chicago Bulls at Orlando Magic",
+            "date": "2026-12-11T00:00Z",
+            "status": "Thu, December 10th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Orlando Magic",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "11-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "10-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Chicago Bulls",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "8-14"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-8"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-6"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401937109": {
+            "sport": "NBA",
+            "game_id": "401937109",
+            "game": "Indiana Pacers at Washington Wizards",
+            "date": "2026-12-11T00:00Z",
+            "status": "Thu, December 10th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Washington Wizards",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "8-15"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "3-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-8"
+                        }
+                    ]
+                },
+                {
+                    "team": "Indiana Pacers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "9-14"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-7"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401938680": {
+            "sport": "NBA",
+            "game_id": "401938680",
+            "game": "Detroit Pistons at Philadelphia 76ers",
+            "date": "2026-12-11T00:00Z",
+            "status": "Thu, December 10th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Philadelphia 76ers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "18-6"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "10-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Detroit Pistons",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "14-8"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401937110": {
+            "sport": "NBA",
+            "game_id": "401937110",
+            "game": "New Orleans Pelicans at Brooklyn Nets",
+            "date": "2026-12-11T00:30Z",
+            "status": "Thu, December 10th at 7:30 PM EST",
+            "teams": [
+                {
+                    "team": "Brooklyn Nets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "7-15"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "6-8"
+                        }
+                    ]
+                },
+                {
+                    "team": "New Orleans Pelicans",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "7-17"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-10"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-7"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401937111": {
+            "sport": "NBA",
+            "game_id": "401937111",
+            "game": "Cleveland Cavaliers at Miami Heat",
+            "date": "2026-12-11T00:30Z",
+            "status": "Thu, December 10th at 7:30 PM EST",
+            "teams": [
+                {
+                    "team": "Miami Heat",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "14-8"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "6-5"
+                        }
+                    ]
+                },
+                {
+                    "team": "Cleveland Cavaliers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "10-13"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-7"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401937112": {
+            "sport": "NBA",
+            "game_id": "401937112",
+            "game": "Toronto Raptors at Milwaukee Bucks",
+            "date": "2026-12-11T01:00Z",
+            "status": "Thu, December 10th at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Milwaukee Bucks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "5-19"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-9"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-10"
+                        }
+                    ]
+                },
+                {
+                    "team": "Toronto Raptors",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "9-13"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-6"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401938765": {
+            "sport": "NBA",
+            "game_id": "401938765",
+            "game": "Portland Trail Blazers at Dallas Mavericks",
+            "date": "2026-12-11T01:00Z",
+            "status": "Thu, December 10th at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Dallas Mavericks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "12-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-5"
+                        }
+                    ]
+                },
+                {
+                    "team": "Portland Trail Blazers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "15-8"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401937113": {
+            "sport": "NBA",
+            "game_id": "401937113",
+            "game": "Oklahoma City Thunder at Phoenix Suns",
+            "date": "2026-12-11T02:00Z",
+            "status": "Thu, December 10th at 9:00 PM EST",
+            "teams": [
+                {
+                    "team": "Phoenix Suns",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "10-12"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-6"
+                        }
+                    ]
+                },
+                {
+                    "team": "Oklahoma City Thunder",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "11-12"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-8"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401937114": {
+            "sport": "NBA",
+            "game_id": "401937114",
+            "game": "Denver Nuggets at Golden State Warriors",
+            "date": "2026-12-11T03:00Z",
+            "status": "Thu, December 10th at 10:00 PM EST",
+            "teams": [
+                {
+                    "team": "Golden State Warriors",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "12-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "9-2"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-8"
+                        }
+                    ]
+                },
+                {
+                    "team": "Denver Nuggets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "12-9"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "6-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401937115": {
+            "sport": "NBA",
+            "game_id": "401937115",
+            "game": "Utah Jazz at Los Angeles Lakers",
+            "date": "2026-12-11T03:00Z",
+            "status": "Thu, December 10th at 10:00 PM EST",
+            "teams": [
+                {
+                    "team": "Los Angeles Lakers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "18-5"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-2"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "10-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Utah Jazz",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "6-18"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "3-10"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-8"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401937116": {
+            "sport": "NBA",
+            "game_id": "401937116",
+            "game": "Minnesota Timberwolves at Sacramento Kings",
+            "date": "2026-12-11T03:00Z",
+            "status": "Thu, December 10th at 10:00 PM EST",
+            "teams": [
+                {
+                    "team": "Sacramento Kings",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "2-20"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-12"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-8"
+                        }
+                    ]
+                },
+                {
+                    "team": "Minnesota Timberwolves",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "18-6"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "10-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401937117": {
+            "sport": "NBA",
+            "game_id": "401937117",
+            "game": "Houston Rockets at LA Clippers",
+            "date": "2026-12-11T03:30Z",
+            "status": "Thu, December 10th at 10:30 PM EST",
+            "teams": [
+                {
+                    "team": "LA Clippers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "5-17"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-11"
+                        }
+                    ]
+                },
+                {
+                    "team": "Houston Rockets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "18-5"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "13-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873109": {
+            "sport": "NFL",
+            "game_id": "401873109",
+            "game": "Minnesota Vikings at New England Patriots",
+            "date": "2026-12-11T01:15Z",
+            "status": "Thu, December 10th at 8:15 PM EST",
+            "teams": [
+                {
+                    "team": "New England Patriots",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "7-5"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "9-3"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873119": {
+            "sport": "NFL",
+            "game_id": "401873119",
+            "game": "Kansas City Chiefs at Cincinnati Bengals",
+            "date": "2026-12-13T18:00Z",
+            "status": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Cincinnati Bengals",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "8-4"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "9-3"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-0"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873110": {
+            "sport": "NFL",
+            "game_id": "401873110",
+            "game": "Atlanta Falcons at Cleveland Browns",
+            "date": "2026-12-13T18:00Z",
+            "status": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Cleveland Browns",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "7-5"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Atlanta Falcons",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "3-9"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873117": {
+            "sport": "NFL",
+            "game_id": "401873117",
+            "game": "Tennessee Titans at Detroit Lions",
+            "date": "2026-12-13T18:00Z",
+            "status": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Detroit Lions",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "9-3"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Tennessee Titans",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "2-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873111": {
+            "sport": "NFL",
+            "game_id": "401873111",
+            "game": "Chicago Bears at Miami Dolphins",
+            "date": "2026-12-13T18:00Z",
+            "status": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Miami Dolphins",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "1-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "0-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-6"
+                        }
+                    ]
+                },
+                {
+                    "team": "Chicago Bears",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "10-2"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873112": {
+            "sport": "NFL",
+            "game_id": "401873112",
+            "game": "Denver Broncos at New York Jets",
+            "date": "2026-12-13T18:00Z",
+            "status": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "New York Jets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "4-8"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Denver Broncos",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "9-3"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-0"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873114": {
+            "sport": "NFL",
+            "game_id": "401873114",
+            "game": "Indianapolis Colts at Philadelphia Eagles",
+            "date": "2026-12-13T18:00Z",
+            "status": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Philadelphia Eagles",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "4-8"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "3-9"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873113": {
+            "sport": "NFL",
+            "game_id": "401873113",
+            "game": "Houston Texans at Washington Commanders",
+            "date": "2026-12-13T18:00Z",
+            "status": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Washington Commanders",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "5-6-1"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "3-2-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Houston Texans",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "5-7"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873115": {
+            "sport": "NFL",
+            "game_id": "401873115",
+            "game": "New Orleans Saints at Carolina Panthers",
+            "date": "2026-12-13T18:00Z",
+            "status": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Carolina Panthers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "6-6"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "New Orleans Saints",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "3-9"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873116": {
+            "sport": "NFL",
+            "game_id": "401873116",
+            "game": "Tampa Bay Buccaneers at Baltimore Ravens",
+            "date": "2026-12-13T18:00Z",
+            "status": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Baltimore Ravens",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "4-8"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Tampa Bay Buccaneers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "4-8"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873118": {
+            "sport": "NFL",
+            "game_id": "401873118",
+            "game": "Los Angeles Chargers at Las Vegas Raiders",
+            "date": "2026-12-13T21:05Z",
+            "status": "Sun, December 13th at 4:05 PM EST",
+            "teams": [
+                {
+                    "team": "Las Vegas Raiders",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "5-7"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Los Angeles Chargers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "1-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "0-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873120": {
+            "sport": "NFL",
+            "game_id": "401873120",
+            "game": "Los Angeles Rams at San Francisco 49ers",
+            "date": "2026-12-13T21:25Z",
+            "status": "Sun, December 13th at 4:25 PM EST",
+            "teams": [
+                {
+                    "team": "San Francisco 49ers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "11-1"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-0"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-1"
+                        }
+                    ]
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "7-5"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "3-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873121": {
+            "sport": "NFL",
+            "game_id": "401873121",
+            "game": "New York Giants at Seattle Seahawks",
+            "date": "2026-12-13T21:25Z",
+            "status": "Sun, December 13th at 4:25 PM EST",
+            "teams": [
+                {
+                    "team": "Seattle Seahawks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "7-5"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-2"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "New York Giants",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "7-4-1"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-1-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873122": {
+            "sport": "NFL",
+            "game_id": "401873122",
+            "game": "Buffalo Bills at Green Bay Packers",
+            "date": "2026-12-14T01:20Z",
+            "status": "Sun, December 13th at 8:20 PM EST",
+            "teams": [
+                {
+                    "team": "Green Bay Packers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "7-5"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "3-2"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Buffalo Bills",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "10-2"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873123": {
+            "sport": "NFL",
+            "game_id": "401873123",
+            "game": "Pittsburgh Steelers at Jacksonville Jaguars",
+            "date": "2026-12-15T01:15Z",
+            "status": "Mon, December 14th at 8:15 PM EST",
+            "teams": [
+                {
+                    "team": "Jacksonville Jaguars",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "8-4"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "8-4"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-0"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892891": {
+            "sport": "NHL",
+            "game_id": "401892891",
+            "game": "Detroit Red Wings at New Jersey Devils",
+            "date": "2026-12-10T00:00Z",
+            "status": "13:21 - 2nd Period",
+            "teams": [
+                {
+                    "team": "New Jersey Devils",
+                    "score": "4",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "23-8-0"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "13-3-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "10-5-0"
+                        }
+                    ]
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "score": "1",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "10-16-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "5-10-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "5-6-2"
+                        }
+                    ]
+                }
+            ],
+            "players": [
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "Viktor Arvidsson",
+                    "player_id": "3120307",
+                    "position": "LW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "-2",
+                        "TOI": "7:36",
+                        "PPTOI": "1:04",
+                        "SHTOI": "0:00",
+                        "ESTOI": "6:32",
+                        "SHFT": "10",
+                        "G": "0",
+                        "YTDG": "9",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "1",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "1",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "Michael Brandsegg-Nygard",
+                    "player_id": "5216883",
+                    "position": "RW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "3",
+                        "TK": "0",
+                        "+/-": "1",
+                        "TOI": "8:33",
+                        "PPTOI": "0:56",
+                        "SHTOI": "0:00",
+                        "ESTOI": "7:37",
+                        "SHFT": "9",
+                        "G": "0",
+                        "YTDG": "4",
+                        "A": "1",
+                        "S": "2",
+                        "SM": "1",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "J.T. Compher",
+                    "player_id": "3041995",
+                    "position": "LW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "1",
+                        "TOI": "8:17",
+                        "PPTOI": "0:56",
+                        "SHTOI": "0:00",
+                        "ESTOI": "7:21",
+                        "SHFT": "8",
+                        "G": "0",
+                        "YTDG": "5",
+                        "A": "1",
+                        "S": "1",
+                        "SM": "1",
+                        "SOG": "0",
+                        "FW": "4",
+                        "FL": "3",
+                        "FO%": "57.1",
+                        "GV": "1",
+                        "PN": "1",
+                        "PIM": "2"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "Andrew Copp",
+                    "player_id": "3042114",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "1",
+                        "TK": "0",
+                        "+/-": "-1",
+                        "TOI": "8:13",
+                        "PPTOI": "0:56",
+                        "SHTOI": "0:45",
+                        "ESTOI": "6:32",
+                        "SHFT": "10",
+                        "G": "0",
+                        "YTDG": "6",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "6",
+                        "FL": "4",
+                        "FO%": "60.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "Kirby Dach",
+                    "player_id": "4565224",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "3:06",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "3:06",
+                        "SHFT": "7",
+                        "G": "0",
+                        "YTDG": "2",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "1",
+                        "SOG": "0",
+                        "FW": "2",
+                        "FL": "2",
+                        "FO%": "50.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "Nate Danielson",
+                    "player_id": "5149175",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "-2",
+                        "TOI": "5:59",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "5:59",
+                        "SHFT": "8",
+                        "G": "0",
+                        "YTDG": "0",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "2",
+                        "FL": "3",
+                        "FO%": "40.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "Alex DeBrincat",
+                    "player_id": "4063433",
+                    "position": "RW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "-2",
+                        "TOI": "7:46",
+                        "PPTOI": "1:04",
+                        "SHTOI": "0:00",
+                        "ESTOI": "6:42",
+                        "SHFT": "10",
+                        "G": "0",
+                        "YTDG": "9",
+                        "A": "0",
+                        "S": "2",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "1",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "Emmitt Finnie",
+                    "player_id": "5188599",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "-1",
+                        "TOI": "8:04",
+                        "PPTOI": "1:04",
+                        "SHTOI": "0:45",
+                        "ESTOI": "6:15",
+                        "SHFT": "10",
+                        "G": "0",
+                        "YTDG": "11",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "1",
+                        "FL": "0",
+                        "FO%": "100.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "Marco Kasper",
+                    "player_id": "5080152",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "1",
+                        "TK": "0",
+                        "+/-": "1",
+                        "TOI": "8:51",
+                        "PPTOI": "0:56",
+                        "SHTOI": "0:36",
+                        "ESTOI": "7:19",
+                        "SHFT": "11",
+                        "G": "0",
+                        "YTDG": "1",
+                        "A": "0",
+                        "S": "2",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "2",
+                        "FL": "0",
+                        "FO%": "100.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "Keegan Kolesar",
+                    "player_id": "3941546",
+                    "position": "RW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "3",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "4:17",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:36",
+                        "ESTOI": "3:41",
+                        "SHFT": "8",
+                        "G": "0",
+                        "YTDG": "2",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "Lucas Raymond",
+                    "player_id": "4697385",
+                    "position": "LW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "1",
+                        "TK": "0",
+                        "+/-": "-1",
+                        "TOI": "8:19",
+                        "PPTOI": "1:04",
+                        "SHTOI": "0:00",
+                        "ESTOI": "7:15",
+                        "SHFT": "9",
+                        "G": "0",
+                        "YTDG": "11",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "Ben Chiarot",
+                    "player_id": "5246",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "2",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "-1",
+                        "TOI": "5:49",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:36",
+                        "ESTOI": "5:13",
+                        "SHFT": "9",
+                        "G": "1",
+                        "YTDG": "1",
+                        "A": "0",
+                        "S": "3",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "Simon Edvinsson",
+                    "player_id": "4874720",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "9:08",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "9:08",
+                        "SHFT": "11",
+                        "G": "0",
+                        "YTDG": "0",
+                        "A": "0",
+                        "S": "1",
+                        "SM": "1",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "Justin Faulk",
+                    "player_id": "5746",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "9:20",
+                        "PPTOI": "0:56",
+                        "SHTOI": "0:00",
+                        "ESTOI": "8:24",
+                        "SHFT": "11",
+                        "G": "0",
+                        "YTDG": "3",
+                        "A": "0",
+                        "S": "1",
+                        "SM": "1",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "Albert Johansson",
+                    "player_id": "4565282",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "-1",
+                        "TOI": "8:27",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:45",
+                        "ESTOI": "7:42",
+                        "SHFT": "10",
+                        "G": "0",
+                        "YTDG": "0",
+                        "A": "0",
+                        "S": "1",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "Anton Johansson",
+                    "player_id": "5188582",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "-1",
+                        "TOI": "3:25",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "3:25",
+                        "SHFT": "5",
+                        "G": "0",
+                        "YTDG": "2",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "1",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "Moritz Seider",
+                    "player_id": "4565227",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "1",
+                        "TK": "1",
+                        "+/-": "0",
+                        "TOI": "10:43",
+                        "PPTOI": "1:04",
+                        "SHTOI": "0:45",
+                        "ESTOI": "8:54",
+                        "SHFT": "12",
+                        "G": "0",
+                        "YTDG": "1",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "1",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "William Wallinder",
+                    "player_id": "4697436",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "-1",
+                        "TOI": "3:16",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:36",
+                        "ESTOI": "2:40",
+                        "SHFT": "5",
+                        "G": "0",
+                        "YTDG": "2",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "player": "Daniil Tarasov",
+                    "player_id": "4587994",
+                    "position": "G",
+                    "statistics": {
+                        "GA": "4",
+                        "SA": "15",
+                        "SOS": "0",
+                        "SOSA": "0",
+                        "SV": "11",
+                        "SV%": ".733",
+                        "ESSV": "9",
+                        "PPSV": "0",
+                        "SHSV": "2",
+                        "TOI": "26:06",
+                        "YTDG": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Jesper Boqvist",
+                    "player_id": "4233872",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "3",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "5:23",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:28",
+                        "ESTOI": "4:55",
+                        "SHFT": "9",
+                        "G": "0",
+                        "YTDG": "8",
+                        "A": "0",
+                        "S": "1",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "2",
+                        "FL": "1",
+                        "FO%": "66.7",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Connor Brown",
+                    "player_id": "3067951",
+                    "position": "RW",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "1",
+                        "TK": "1",
+                        "+/-": "0",
+                        "TOI": "8:36",
+                        "PPTOI": "1:21",
+                        "SHTOI": "1:30",
+                        "ESTOI": "5:45",
+                        "SHFT": "10",
+                        "G": "0",
+                        "YTDG": "13",
+                        "A": "2",
+                        "S": "1",
+                        "SM": "1",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Luke Evangelista",
+                    "player_id": "4697446",
+                    "position": "RW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "2",
+                        "TOI": "6:45",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "6:45",
+                        "SHFT": "8",
+                        "G": "0",
+                        "YTDG": "8",
+                        "A": "1",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "1",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Arseny Gritsyuk",
+                    "player_id": "4915855",
+                    "position": "RW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "1",
+                        "TK": "0",
+                        "+/-": "2",
+                        "TOI": "6:18",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "6:18",
+                        "SHFT": "8",
+                        "G": "1",
+                        "YTDG": "12",
+                        "A": "0",
+                        "S": "1",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "1",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Lenni Hameenaho",
+                    "player_id": "5149245",
+                    "position": "RW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "1",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "6:03",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:26",
+                        "ESTOI": "5:37",
+                        "SHFT": "10",
+                        "G": "0",
+                        "YTDG": "2",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "1",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Nico Hischier",
+                    "player_id": "4233555",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "2",
+                        "TOI": "8:59",
+                        "PPTOI": "1:21",
+                        "SHTOI": "0:33",
+                        "ESTOI": "7:05",
+                        "SHFT": "9",
+                        "G": "2",
+                        "YTDG": "16",
+                        "A": "0",
+                        "S": "2",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "6",
+                        "FL": "8",
+                        "FO%": "42.9",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Jack Hughes",
+                    "player_id": "4565222",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "8:09",
+                        "PPTOI": "1:21",
+                        "SHTOI": "0:00",
+                        "ESTOI": "6:48",
+                        "SHFT": "8",
+                        "G": "0",
+                        "YTDG": "15",
+                        "A": "2",
+                        "S": "1",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "4",
+                        "FL": "3",
+                        "FO%": "57.1",
+                        "GV": "1",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Marc McLaughlin",
+                    "player_id": "4755704",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "1",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "5:09",
+                        "PPTOI": "0:00",
+                        "SHTOI": "1:01",
+                        "ESTOI": "4:08",
+                        "SHFT": "7",
+                        "G": "0",
+                        "YTDG": "0",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "2",
+                        "FL": "3",
+                        "FO%": "40.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Timo Meier",
+                    "player_id": "3899978",
+                    "position": "RW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "9:15",
+                        "PPTOI": "1:21",
+                        "SHTOI": "0:02",
+                        "ESTOI": "7:52",
+                        "SHFT": "9",
+                        "G": "1",
+                        "YTDG": "12",
+                        "A": "0",
+                        "S": "3",
+                        "SM": "1",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "1",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Stefan Noesen",
+                    "player_id": "2562623",
+                    "position": "RW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "4:24",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "4:24",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "3",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Ben Steeves",
+                    "player_id": "5229158",
+                    "position": "LW",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "4:31",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "4:31",
+                        "SHFT": "7",
+                        "G": "0",
+                        "YTDG": "0",
+                        "A": "0",
+                        "S": "1",
+                        "SM": "1",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Riley Tufte",
+                    "player_id": "4024985",
+                    "position": "LW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "4:04",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "4:04",
+                        "SHFT": "7",
+                        "G": "0",
+                        "YTDG": "0",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "2",
+                        "PN": "1",
+                        "PIM": "2"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Declan Chisholm",
+                    "player_id": "4587929",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "1",
+                        "TOI": "6:43",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "6:43",
+                        "SHFT": "8",
+                        "G": "0",
+                        "YTDG": "3",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "1",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Brenden Dillon",
+                    "player_id": "2554903",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "2",
+                        "TK": "0",
+                        "+/-": "1",
+                        "TOI": "8:29",
+                        "PPTOI": "0:00",
+                        "SHTOI": "1:05",
+                        "ESTOI": "7:24",
+                        "SHFT": "9",
+                        "G": "0",
+                        "YTDG": "1",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Dougie Hamilton",
+                    "player_id": "2562605",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "2",
+                        "HT": "1",
+                        "TK": "0",
+                        "+/-": "-1",
+                        "TOI": "7:55",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:54",
+                        "ESTOI": "7:01",
+                        "SHFT": "9",
+                        "G": "0",
+                        "YTDG": "2",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Luke Hughes",
+                    "player_id": "4874719",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "2",
+                        "TOI": "11:33",
+                        "PPTOI": "1:21",
+                        "SHTOI": "1:06",
+                        "ESTOI": "9:06",
+                        "SHFT": "10",
+                        "G": "0",
+                        "YTDG": "11",
+                        "A": "1",
+                        "S": "3",
+                        "SM": "1",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "1",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Jonas Siegenthaler",
+                    "player_id": "3904190",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "2",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "2",
+                        "TOI": "9:20",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:55",
+                        "ESTOI": "8:25",
+                        "SHFT": "9",
+                        "G": "0",
+                        "YTDG": "1",
+                        "A": "2",
+                        "S": "1",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "1",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Anton Silaev",
+                    "player_id": "5216879",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "3",
+                        "TK": "0",
+                        "+/-": "-1",
+                        "TOI": "6:54",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "6:54",
+                        "SHFT": "8",
+                        "G": "0",
+                        "YTDG": "0",
+                        "A": "0",
+                        "S": "1",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "player": "Connor Hellebuyck",
+                    "player_id": "3020225",
+                    "position": "G",
+                    "statistics": {
+                        "GA": "1",
+                        "SA": "13",
+                        "SOS": "0",
+                        "SOSA": "0",
+                        "SV": "12",
+                        "SV%": ".923",
+                        "ESSV": "12",
+                        "PPSV": "0",
+                        "SHSV": "0",
+                        "TOI": "26:06",
+                        "YTDG": "0",
+                        "PIM": "0"
+                    }
+                }
+            ]
+        },
+        "NHL_401892892": {
+            "sport": "NHL",
+            "game_id": "401892892",
+            "game": "Toronto Maple Leafs at Dallas Stars",
+            "date": "2026-12-10T00:30Z",
+            "status": "2:26 - 1st Period",
+            "teams": [
+                {
+                    "team": "Dallas Stars",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "18-9-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "10-6-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "8-3-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "11-15-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "5-11-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-4-3"
+                        }
+                    ]
+                }
+            ],
+            "players": [
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "Teddy Blueger",
+                    "player_id": "3024916",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "1",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "3:14",
+                        "PPTOI": "0:02",
+                        "SHTOI": "0:00",
+                        "ESTOI": "3:12",
+                        "SHFT": "4",
+                        "G": "0",
+                        "YTDG": "4",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "1",
+                        "FL": "0",
+                        "FO%": "100.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "Easton Cowan",
+                    "player_id": "5149211",
+                    "position": "RW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "2",
+                        "TK": "1",
+                        "+/-": "0",
+                        "TOI": "4:31",
+                        "PPTOI": "0:39",
+                        "SHTOI": "0:00",
+                        "ESTOI": "3:52",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "9",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "Brandon Duhaime",
+                    "player_id": "4197009",
+                    "position": "LW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "2:25",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "2:25",
+                        "SHFT": "4",
+                        "G": "0",
+                        "YTDG": "2",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "Dakota Joshua",
+                    "player_id": "4588638",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "4:15",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "4:15",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "2",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "1",
+                        "FL": "0",
+                        "FO%": "100.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "Zack MacEwen",
+                    "player_id": "4063569",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "2",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "3:20",
+                        "PPTOI": "0:01",
+                        "SHTOI": "0:00",
+                        "ESTOI": "3:19",
+                        "SHFT": "4",
+                        "G": "0",
+                        "YTDG": "3",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "Kirill Marchenko",
+                    "player_id": "4587996",
+                    "position": "RW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "6:05",
+                        "PPTOI": "1:20",
+                        "SHTOI": "0:00",
+                        "ESTOI": "4:45",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "6",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "1",
+                        "FL": "0",
+                        "FO%": "100.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "Auston Matthews",
+                    "player_id": "4024123",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "1",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "5:37",
+                        "PPTOI": "1:21",
+                        "SHTOI": "0:00",
+                        "ESTOI": "4:16",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "15",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "2",
+                        "FL": "1",
+                        "FO%": "66.7",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "William Nylander",
+                    "player_id": "3114736",
+                    "position": "RW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "6:05",
+                        "PPTOI": "1:19",
+                        "SHTOI": "0:00",
+                        "ESTOI": "4:46",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "11",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "1",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "Nick Paul",
+                    "player_id": "3042111",
+                    "position": "LW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "4:15",
+                        "PPTOI": "0:38",
+                        "SHTOI": "0:00",
+                        "ESTOI": "3:37",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "4",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "Jack Roslovic",
+                    "player_id": "3904098",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "4:25",
+                        "PPTOI": "0:39",
+                        "SHTOI": "0:00",
+                        "ESTOI": "3:46",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "10",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "Colton Sissons",
+                    "player_id": "2993474",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "4:33",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "4:33",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "4",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "4",
+                        "FL": "0",
+                        "FO%": "100.0",
+                        "GV": "3",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "John Tavares",
+                    "player_id": "5160",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "5:33",
+                        "PPTOI": "1:22",
+                        "SHTOI": "0:00",
+                        "ESTOI": "4:11",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "5",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "2",
+                        "FL": "1",
+                        "FO%": "66.7",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "Nick Blankenburg",
+                    "player_id": "4781550",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "1",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "4:35",
+                        "PPTOI": "0:38",
+                        "SHTOI": "0:00",
+                        "ESTOI": "3:57",
+                        "SHFT": "7",
+                        "G": "0",
+                        "YTDG": "1",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "Jake McCabe",
+                    "player_id": "3020803",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "0",
+                        "TK": "1",
+                        "+/-": "0",
+                        "TOI": "5:25",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "5:25",
+                        "SHFT": "7",
+                        "G": "0",
+                        "YTDG": "1",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "Dakota Mermis",
+                    "player_id": "3069273",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "4:36",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "4:36",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "0",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "Darren Raddysh",
+                    "player_id": "3149843",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "7:24",
+                        "PPTOI": "1:21",
+                        "SHTOI": "0:00",
+                        "ESTOI": "6:03",
+                        "SHFT": "7",
+                        "G": "0",
+                        "YTDG": "2",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "1",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "2",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "Morgan Rielly",
+                    "player_id": "2976833",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "6:02",
+                        "PPTOI": "0:40",
+                        "SHTOI": "0:00",
+                        "ESTOI": "5:22",
+                        "SHFT": "9",
+                        "G": "0",
+                        "YTDG": "2",
+                        "A": "0",
+                        "S": "1",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "Troy Stecher",
+                    "player_id": "3096102",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "5:28",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "5:28",
+                        "SHFT": "8",
+                        "G": "0",
+                        "YTDG": "2",
+                        "A": "0",
+                        "S": "2",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "player": "Sergei Bobrovsky",
+                    "player_id": "5571",
+                    "position": "G",
+                    "statistics": {
+                        "GA": "0",
+                        "SA": "5",
+                        "SOS": "0",
+                        "SOSA": "0",
+                        "SV": "5",
+                        "SV%": "1.000",
+                        "ESSV": "4",
+                        "PPSV": "0",
+                        "SHSV": "1",
+                        "TOI": "16:36",
+                        "YTDG": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Oskar Back",
+                    "player_id": "4894398",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "1",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "3:12",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:37",
+                        "ESTOI": "2:35",
+                        "SHFT": "5",
+                        "G": "0",
+                        "YTDG": "0",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "1",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Jamie Benn",
+                    "player_id": "3998",
+                    "position": "LW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "1",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "3:35",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "3:35",
+                        "SHFT": "5",
+                        "G": "0",
+                        "YTDG": "6",
+                        "A": "0",
+                        "S": "1",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Roope Hintz",
+                    "player_id": "3904183",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "3:28",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "3:28",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "10",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "2",
+                        "FO%": "0.0",
+                        "GV": "1",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Justin Hryckowian",
+                    "player_id": "5229176",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "5:03",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:38",
+                        "ESTOI": "4:25",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "3",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "2",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Arttu Hyry",
+                    "player_id": "5209793",
+                    "position": "RW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "2",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "4:54",
+                        "PPTOI": "0:00",
+                        "SHTOI": "1:17",
+                        "ESTOI": "3:37",
+                        "SHFT": "7",
+                        "G": "0",
+                        "YTDG": "6",
+                        "A": "0",
+                        "S": "1",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "2",
+                        "FL": "1",
+                        "FO%": "66.7",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Wyatt Johnston",
+                    "player_id": "4874740",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "1",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "5:55",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:04",
+                        "ESTOI": "5:51",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "11",
+                        "A": "0",
+                        "S": "1",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "3",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "1",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Joel Kiviranta",
+                    "player_id": "4587910",
+                    "position": "LW",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "1",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "3:01",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:40",
+                        "ESTOI": "2:21",
+                        "SHFT": "4",
+                        "G": "0",
+                        "YTDG": "3",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "David Perron",
+                    "player_id": "3792",
+                    "position": "LW",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "1",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "3:21",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "3:21",
+                        "SHFT": "4",
+                        "G": "0",
+                        "YTDG": "1",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Mikko Rantanen",
+                    "player_id": "3899938",
+                    "position": "RW",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "0",
+                        "TK": "1",
+                        "+/-": "0",
+                        "TOI": "4:48",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:01",
+                        "ESTOI": "4:47",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "15",
+                        "A": "0",
+                        "S": "1",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Jason Robertson",
+                    "player_id": "4233875",
+                    "position": "LW",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "4:06",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "4:06",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "15",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Tyler Seguin",
+                    "player_id": "5430",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "1",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "4:29",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "4:29",
+                        "SHFT": "5",
+                        "G": "0",
+                        "YTDG": "4",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "1",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Sam Steel",
+                    "player_id": "4024998",
+                    "position": "C",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "4:14",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:43",
+                        "ESTOI": "3:31",
+                        "SHFT": "5",
+                        "G": "0",
+                        "YTDG": "1",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "1",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Kyle Burroughs",
+                    "player_id": "3042255",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "1",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "5:00",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:02",
+                        "ESTOI": "4:58",
+                        "SHFT": "5",
+                        "G": "0",
+                        "YTDG": "0",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Thomas Harley",
+                    "player_id": "4565239",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "6:27",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:40",
+                        "ESTOI": "5:47",
+                        "SHFT": "8",
+                        "G": "0",
+                        "YTDG": "3",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "2",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Miro Heiskanen",
+                    "player_id": "4233536",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "2",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "6:48",
+                        "PPTOI": "0:00",
+                        "SHTOI": "1:19",
+                        "ESTOI": "5:29",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "7",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Esa Lindell",
+                    "player_id": "3069352",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "1",
+                        "HT": "0",
+                        "TK": "1",
+                        "+/-": "0",
+                        "TOI": "7:26",
+                        "PPTOI": "0:00",
+                        "SHTOI": "1:21",
+                        "ESTOI": "6:05",
+                        "SHFT": "8",
+                        "G": "0",
+                        "YTDG": "0",
+                        "A": "0",
+                        "S": "1",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Nils Lundkvist",
+                    "player_id": "4352800",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "4:11",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:00",
+                        "ESTOI": "4:11",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "1",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "1",
+                        "PIM": "2"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Tyler Myers",
+                    "player_id": "5052",
+                    "position": "D",
+                    "statistics": {
+                        "BS": "0",
+                        "HT": "0",
+                        "TK": "0",
+                        "+/-": "0",
+                        "TOI": "5:02",
+                        "PPTOI": "0:00",
+                        "SHTOI": "0:38",
+                        "ESTOI": "4:24",
+                        "SHFT": "6",
+                        "G": "0",
+                        "YTDG": "0",
+                        "A": "0",
+                        "S": "0",
+                        "SM": "0",
+                        "SOG": "0",
+                        "FW": "0",
+                        "FL": "0",
+                        "FO%": "0.0",
+                        "GV": "0",
+                        "PN": "0",
+                        "PIM": "0"
+                    }
+                },
+                {
+                    "team": "Dallas Stars",
+                    "player": "Jake Oettinger",
+                    "player_id": "4196914",
+                    "position": "G",
+                    "statistics": {
+                        "GA": "0",
+                        "SA": "3",
+                        "SOS": "0",
+                        "SOSA": "0",
+                        "SV": "3",
+                        "SV%": "1.000",
+                        "ESSV": "3",
+                        "PPSV": "0",
+                        "SHSV": "0",
+                        "TOI": "17:24",
+                        "YTDG": "0",
+                        "PIM": "0"
+                    }
+                }
+            ]
+        },
+        "NHL_401892893": {
+            "sport": "NHL",
+            "game_id": "401892893",
+            "game": "San Jose Sharks at Los Angeles Kings",
+            "date": "2026-12-10T02:30Z",
+            "status": "Wed, December 9th at 9:30 PM EST",
+            "teams": [
+                {
+                    "team": "Los Angeles Kings",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "12-13-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "5-9-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "7-4-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "San Jose Sharks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "14-17-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "8-7-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-10-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
         }
     },
-    "last_updated": "2026-12-08T22:13:23.359477+00:00"
+    "last_updated": "2026-12-10T01:17:13.299499+00:00"
 }
