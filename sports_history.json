@@ -588009,7 +588009,677 @@
                 }
             ],
             "players": []
+        },
+        "NBA_401910130": {
+            "sport": "NBA",
+            "game_id": "401910130",
+            "game": "Portland Trail Blazers at Indiana Pacers",
+            "date": "2026-12-18T00:00Z",
+            "status": "Thu, December 17th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Indiana Pacers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "11-15"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-8"
+                        }
+                    ]
+                },
+                {
+                    "team": "Portland Trail Blazers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "15-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910131": {
+            "sport": "NBA",
+            "game_id": "401910131",
+            "game": "Dallas Mavericks at Philadelphia 76ers",
+            "date": "2026-12-18T00:00Z",
+            "status": "Thu, December 17th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Philadelphia 76ers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "18-9"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "10-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Dallas Mavericks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "15-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "9-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "6-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910132": {
+            "sport": "NBA",
+            "game_id": "401910132",
+            "game": "Atlanta Hawks at Denver Nuggets",
+            "date": "2026-12-18T02:00Z",
+            "status": "Thu, December 17th at 9:00 PM EST",
+            "teams": [
+                {
+                    "team": "Denver Nuggets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "14-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-6"
+                        }
+                    ]
+                },
+                {
+                    "team": "Atlanta Hawks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "15-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "9-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892946": {
+            "sport": "NHL",
+            "game_id": "401892946",
+            "game": "St. Louis Blues at Boston Bruins",
+            "date": "2026-12-18T00:00Z",
+            "status": "Thu, December 17th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Boston Bruins",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "19-13-1"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "12-8-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "7-5-1"
+                        }
+                    ]
+                },
+                {
+                    "team": "St. Louis Blues",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "17-14-4"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "12-6-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "5-8-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892947": {
+            "sport": "NHL",
+            "game_id": "401892947",
+            "game": "Calgary Flames at Tampa Bay Lightning",
+            "date": "2026-12-18T00:00Z",
+            "status": "Thu, December 17th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Tampa Bay Lightning",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "18-11-4"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "10-5-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "8-6-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Calgary Flames",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "14-18-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "7-8-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "7-10-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892949": {
+            "sport": "NHL",
+            "game_id": "401892949",
+            "game": "Los Angeles Kings at Pittsburgh Penguins",
+            "date": "2026-12-18T00:00Z",
+            "status": "Thu, December 17th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Pittsburgh Penguins",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "14-18-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "8-8-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-10-1"
+                        }
+                    ]
+                },
+                {
+                    "team": "Los Angeles Kings",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "13-16-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "6-10-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "7-6-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892950": {
+            "sport": "NHL",
+            "game_id": "401892950",
+            "game": "Detroit Red Wings at Washington Capitals",
+            "date": "2026-12-18T00:00Z",
+            "status": "Thu, December 17th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Washington Capitals",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "18-13-0"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-7-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "9-6-0"
+                        }
+                    ]
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "11-17-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "6-10-3"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "5-7-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892951": {
+            "sport": "NHL",
+            "game_id": "401892951",
+            "game": "Seattle Kraken at Columbus Blue Jackets",
+            "date": "2026-12-18T00:00Z",
+            "status": "Thu, December 17th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Columbus Blue Jackets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "14-17-1"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "7-9-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "7-8-0"
+                        }
+                    ]
+                },
+                {
+                    "team": "Seattle Kraken",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "15-13-4"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-7-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-6-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892948": {
+            "sport": "NHL",
+            "game_id": "401892948",
+            "game": "Toronto Maple Leafs at New Jersey Devils",
+            "date": "2026-12-18T00:30Z",
+            "status": "Thu, December 17th at 7:30 PM EST",
+            "teams": [
+                {
+                    "team": "New Jersey Devils",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "25-9-0"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "14-4-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "11-5-0"
+                        }
+                    ]
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "12-17-6"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "6-12-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-5-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892952": {
+            "sport": "NHL",
+            "game_id": "401892952",
+            "game": "Dallas Stars at Edmonton Oilers",
+            "date": "2026-12-18T01:00Z",
+            "status": "Thu, December 17th at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Edmonton Oilers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "24-8-4"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-5-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "15-3-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Dallas Stars",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "20-10-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "12-7-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "8-3-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892953": {
+            "sport": "NHL",
+            "game_id": "401892953",
+            "game": "Carolina Hurricanes at Utah Mammoth",
+            "date": "2026-12-18T02:00Z",
+            "status": "Thu, December 17th at 9:00 PM EST",
+            "teams": [
+                {
+                    "team": "Utah Mammoth",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "19-13-4"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-3-3"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "10-10-1"
+                        }
+                    ]
+                },
+                {
+                    "team": "Carolina Hurricanes",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "26-4-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "13-2-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "13-2-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
         }
     },
-    "last_updated": "2026-12-16T20:09:34.264794+00:00"
+    "last_updated": "2026-12-17T17:04:46.550447+00:00"
 }
