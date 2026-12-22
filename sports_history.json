@@ -588842,7 +588842,7 @@
                         "TD": "0",
                         "INT": "1",
                         "SACKS": "0-0",
-                        "QBR": "86.0",
+                        "QBR": "85.9",
                         "RTG": "3.5"
                     }
                 },
@@ -595794,7 +595794,7 @@
                         "TD": "0",
                         "INT": "2",
                         "SACKS": "3-16",
-                        "QBR": "33.6",
+                        "QBR": "33.5",
                         "RTG": "39.7"
                     }
                 },
@@ -597149,7 +597149,7 @@
                         "TD": "2",
                         "INT": "2",
                         "SACKS": "2-18",
-                        "QBR": "51.9",
+                        "QBR": "51.8",
                         "RTG": "87.7"
                     }
                 },
@@ -597165,7 +597165,7 @@
                         "TD": "0",
                         "INT": "0",
                         "SACKS": "0-0",
-                        "QBR": "93.5",
+                        "QBR": "93.4",
                         "RTG": "91.7"
                     }
                 },
@@ -597818,7 +597818,7 @@
                         "TD": "2",
                         "INT": "1",
                         "SACKS": "1-6",
-                        "QBR": "35.6",
+                        "QBR": "35.5",
                         "RTG": "87.3"
                     }
                 },
@@ -600424,7 +600424,7 @@
                         "TD": "2",
                         "INT": "1",
                         "SACKS": "2-15",
-                        "QBR": "33.1",
+                        "QBR": "33.0",
                         "RTG": "124.8"
                     }
                 },
@@ -602431,7 +602431,7 @@
                         "TD": "2",
                         "INT": "1",
                         "SACKS": "5-20",
-                        "QBR": "78.6",
+                        "QBR": "78.5",
                         "RTG": "110.4"
                     }
                 },
@@ -605189,24 +605189,24 @@
             "game_id": "401873139",
             "game": "New England Patriots at Kansas City Chiefs",
             "date": "2026-12-22T01:15Z",
-            "status": "Mon, December 21st at 8:15 PM EST",
+            "status": "Final",
             "teams": [
                 {
                     "team": "Kansas City Chiefs",
-                    "score": "0",
+                    "score": "20",
                     "winner": false,
                     "home_away": "home",
                     "record": [
                         {
                             "name": "overall",
-                            "abbreviation": "Any",
+                            "abbreviation": "Game",
                             "type": "total",
-                            "summary": "9-4"
+                            "summary": "9-5"
                         },
                         {
                             "name": "Home",
                             "type": "home",
-                            "summary": "5-0"
+                            "summary": "5-1"
                         },
                         {
                             "name": "Road",
@@ -605217,15 +605217,15 @@
                 },
                 {
                     "team": "New England Patriots",
-                    "score": "0",
-                    "winner": false,
+                    "score": "23",
+                    "winner": true,
                     "home_away": "away",
                     "record": [
                         {
                             "name": "overall",
-                            "abbreviation": "Any",
+                            "abbreviation": "Game",
                             "type": "total",
-                            "summary": "7-6"
+                            "summary": "8-6"
                         },
                         {
                             "name": "Home",
@@ -605235,12 +605235,1195 @@
                         {
                             "name": "Road",
                             "type": "road",
-                            "summary": "3-4"
+                            "summary": "4-4"
                         }
                     ]
                 }
             ],
-            "players": []
+            "players": [
+                {
+                    "team": "New England Patriots",
+                    "player": "Tommy DeVito",
+                    "player_id": "4240391",
+                    "position": null,
+                    "statistics": {
+                        "C/ATT": "23/36",
+                        "YDS": "255",
+                        "AVG": "7.1",
+                        "TD": "2",
+                        "INT": "0",
+                        "SACKS": "4-36",
+                        "QBR": "82.1",
+                        "RTG": "103.4"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Rhamondre Stevenson",
+                    "player_id": "4569173",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "23",
+                        "YDS": "81",
+                        "AVG": "3.5",
+                        "TD": "0",
+                        "LONG": "15"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Corey Kiner",
+                    "player_id": "4431431",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "5",
+                        "YDS": "22",
+                        "AVG": "4.4",
+                        "TD": "0",
+                        "LONG": "9"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Kyle Williams",
+                    "player_id": "4613202",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "11",
+                        "AVG": "11.0",
+                        "TD": "0",
+                        "LONG": "11"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Lan Larison",
+                    "player_id": "4698253",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "2",
+                        "AVG": "2.0",
+                        "TD": "0",
+                        "LONG": "2"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Tommy DeVito",
+                    "player_id": "4240391",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "2",
+                        "YDS": "2",
+                        "AVG": "1.0",
+                        "TD": "0",
+                        "LONG": "2"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Mack Hollins",
+                    "player_id": "2991662",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "-1",
+                        "AVG": "-1.0",
+                        "TD": "0",
+                        "LONG": "-1"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Eli Raridon",
+                    "player_id": "4831959",
+                    "position": null,
+                    "statistics": {
+                        "REC": "3",
+                        "YDS": "75",
+                        "AVG": "25.0",
+                        "TD": "1",
+                        "LONG": "49",
+                        "TGTS": "7"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Rhamondre Stevenson",
+                    "player_id": "4569173",
+                    "position": null,
+                    "statistics": {
+                        "REC": "4",
+                        "YDS": "43",
+                        "AVG": "10.8",
+                        "TD": "0",
+                        "LONG": "17",
+                        "TGTS": "7"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Hunter Henry",
+                    "player_id": "3046439",
+                    "position": null,
+                    "statistics": {
+                        "REC": "5",
+                        "YDS": "40",
+                        "AVG": "8.0",
+                        "TD": "1",
+                        "LONG": "10",
+                        "TGTS": "6"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Mack Hollins",
+                    "player_id": "2991662",
+                    "position": null,
+                    "statistics": {
+                        "REC": "5",
+                        "YDS": "33",
+                        "AVG": "6.6",
+                        "TD": "0",
+                        "LONG": "9",
+                        "TGTS": "7"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Romeo Doubs",
+                    "player_id": "4361432",
+                    "position": null,
+                    "statistics": {
+                        "REC": "3",
+                        "YDS": "27",
+                        "AVG": "9.0",
+                        "TD": "0",
+                        "LONG": "14",
+                        "TGTS": "3"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "DeMario Douglas",
+                    "player_id": "4427095",
+                    "position": null,
+                    "statistics": {
+                        "REC": "2",
+                        "YDS": "25",
+                        "AVG": "12.5",
+                        "TD": "0",
+                        "LONG": "14",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Kyle Williams",
+                    "player_id": "4613202",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "12",
+                        "AVG": "12.0",
+                        "TD": "0",
+                        "LONG": "12",
+                        "TGTS": "3"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Tommy DeVito",
+                    "player_id": "4240391",
+                    "position": null,
+                    "statistics": {
+                        "FUM": "1",
+                        "LOST": "1",
+                        "REC": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Christian Elliss",
+                    "player_id": "4245273",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "9",
+                        "SOLO": "5",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Robert Spillane",
+                    "player_id": "3129446",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "7",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Craig Woodson",
+                    "player_id": "4428930",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "6",
+                        "SOLO": "4",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Elijah Ponder",
+                    "player_id": "4688432",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "3",
+                        "SACKS": "1",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Milton Williams",
+                    "player_id": "4239699",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Marcus Jones",
+                    "player_id": "4241720",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Kevin Byard",
+                    "player_id": "2574056",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "4",
+                        "SOLO": "4",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Gabe Jacas",
+                    "player_id": "4837244",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "4",
+                        "SOLO": "3",
+                        "SACKS": "1",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "2",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Carlton Davis III",
+                    "player_id": "3916923",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "4",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Cory Durden",
+                    "player_id": "4240042",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "4",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Dre'Mont Jones",
+                    "player_id": "3915525",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Brenden Schooler",
+                    "player_id": "4047941",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Jaylen Reed",
+                    "player_id": "4432758",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Christian Gonzalez",
+                    "player_id": "4686772",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Leonard Taylor III",
+                    "player_id": "4431598",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Darius Muasau",
+                    "player_id": "4428072",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Jared Wilson",
+                    "player_id": "4599198",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "DaQuan Jones",
+                    "player_id": "16910",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Reggie Gilliam",
+                    "player_id": "4039505",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Namdi Obiazor",
+                    "player_id": "5085407",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Kyle Williams",
+                    "player_id": "4613202",
+                    "position": null,
+                    "statistics": {
+                        "NO": "2",
+                        "YDS": "54",
+                        "AVG": "27.0",
+                        "LONG": "27",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Lan Larison",
+                    "player_id": "4698253",
+                    "position": null,
+                    "statistics": {
+                        "NO": "1",
+                        "YDS": "35",
+                        "AVG": "35.0",
+                        "LONG": "35",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Corey Kiner",
+                    "player_id": "4431431",
+                    "position": null,
+                    "statistics": {
+                        "NO": "1",
+                        "YDS": "25",
+                        "AVG": "25.0",
+                        "LONG": "25",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Marcus Jones",
+                    "player_id": "4241720",
+                    "position": null,
+                    "statistics": {
+                        "NO": "1",
+                        "YDS": "20",
+                        "AVG": "20.0",
+                        "LONG": "20",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Andy Borregales",
+                    "player_id": "4569923",
+                    "position": null,
+                    "statistics": {
+                        "FG": "3/3",
+                        "PCT": "100.0",
+                        "LONG": "56",
+                        "XP": "2/2",
+                        "PTS": "11"
+                    }
+                },
+                {
+                    "team": "New England Patriots",
+                    "player": "Mitch Wishnowsky",
+                    "player_id": "4035685",
+                    "position": null,
+                    "statistics": {
+                        "NO": "3",
+                        "YDS": "131",
+                        "AVG": "43.7",
+                        "TB": "0",
+                        "In 20": "2",
+                        "LONG": "52"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Patrick Mahomes",
+                    "player_id": "3139477",
+                    "position": null,
+                    "statistics": {
+                        "C/ATT": "13/27",
+                        "YDS": "109",
+                        "AVG": "4.0",
+                        "TD": "0",
+                        "INT": "0",
+                        "SACKS": "2-5",
+                        "QBR": "20.0",
+                        "RTG": "59.0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Kenneth Walker III",
+                    "player_id": "4567048",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "25",
+                        "YDS": "113",
+                        "AVG": "4.5",
+                        "TD": "2",
+                        "LONG": "12"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Patrick Mahomes",
+                    "player_id": "3139477",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "3",
+                        "YDS": "21",
+                        "AVG": "7.0",
+                        "TD": "0",
+                        "LONG": "14"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Emmett Johnson",
+                    "player_id": "4832955",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "4",
+                        "YDS": "19",
+                        "AVG": "4.8",
+                        "TD": "0",
+                        "LONG": "10"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Cyrus Allen",
+                    "player_id": "4912218",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "6",
+                        "AVG": "6.0",
+                        "TD": "0",
+                        "LONG": "6"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Xavier Worthy",
+                    "player_id": "4683062",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "2",
+                        "AVG": "2.0",
+                        "TD": "0",
+                        "LONG": "2"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Travis Kelce",
+                    "player_id": "15847",
+                    "position": null,
+                    "statistics": {
+                        "REC": "5",
+                        "YDS": "62",
+                        "AVG": "12.4",
+                        "TD": "0",
+                        "LONG": "19",
+                        "TGTS": "8"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Xavier Worthy",
+                    "player_id": "4683062",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "10",
+                        "AVG": "10.0",
+                        "TD": "0",
+                        "LONG": "10",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Noah Gray",
+                    "player_id": "4240472",
+                    "position": null,
+                    "statistics": {
+                        "REC": "2",
+                        "YDS": "10",
+                        "AVG": "5.0",
+                        "TD": "0",
+                        "LONG": "7",
+                        "TGTS": "3"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Cyrus Allen",
+                    "player_id": "4912218",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "9",
+                        "AVG": "9.0",
+                        "TD": "0",
+                        "LONG": "9",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Rashee Rice",
+                    "player_id": "4428331",
+                    "position": null,
+                    "statistics": {
+                        "REC": "2",
+                        "YDS": "7",
+                        "AVG": "3.5",
+                        "TD": "0",
+                        "LONG": "4",
+                        "TGTS": "4"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Josh Downs",
+                    "player_id": "4688813",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "6",
+                        "AVG": "6.0",
+                        "TD": "0",
+                        "LONG": "6",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Kenneth Walker III",
+                    "player_id": "4567048",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "5",
+                        "AVG": "5.0",
+                        "TD": "0",
+                        "LONG": "5",
+                        "TGTS": "3"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Emmett Johnson",
+                    "player_id": "4832955",
+                    "position": null,
+                    "statistics": {
+                        "REC": "0",
+                        "YDS": "0",
+                        "AVG": "0.0",
+                        "TD": "0",
+                        "LONG": "0",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Drue Tranquill",
+                    "player_id": "3129310",
+                    "position": null,
+                    "statistics": {
+                        "FUM": "0",
+                        "LOST": "0",
+                        "REC": "1"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Nick Bolton",
+                    "player_id": "4362759",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "11",
+                        "SOLO": "5",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Chamarri Conner",
+                    "player_id": "4361964",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "9",
+                        "SOLO": "4",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Nohl Williams",
+                    "player_id": "4610705",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "8",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Drue Tranquill",
+                    "player_id": "3129310",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "7",
+                        "SOLO": "3",
+                        "SACKS": "1",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Alohi Gilman",
+                    "player_id": "4039413",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "6",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Mansoor Delane",
+                    "player_id": "4880124",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "6",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Chris Jones",
+                    "player_id": "3044859",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "4",
+                        "SACKS": "2.5",
+                        "TFL": "2",
+                        "PD": "0",
+                        "QB HTS": "5",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Chris Roland-Wallace",
+                    "player_id": "4428383",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "George Karlaftis",
+                    "player_id": "4426659",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "2",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Ashton Gillotte",
+                    "player_id": "4684432",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "2",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Justin Tucker",
+                    "player_id": "15683",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "L'Jarius Sneed",
+                    "player_id": "4040432",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "1",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Cooper McDonald",
+                    "player_id": "4567826",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "R Mason Thomas",
+                    "player_id": "5081927",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Jack Cochrane",
+                    "player_id": "4249766",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Marcus Harris",
+                    "player_id": "4573152",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Felix Anudike-Uzomah",
+                    "player_id": "4612387",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0.5",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Khyiris Tonga",
+                    "player_id": "4256074",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Jadon Canady",
+                    "player_id": "4710706",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Andrew Armstrong",
+                    "player_id": "5093923",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Matt Araiza",
+                    "player_id": "4361496",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Jaden Hicks",
+                    "player_id": "4685232",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Emmett Johnson",
+                    "player_id": "4832955",
+                    "position": null,
+                    "statistics": {
+                        "NO": "3",
+                        "YDS": "93",
+                        "AVG": "31.0",
+                        "LONG": "49",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Jaydn Ott",
+                    "player_id": "4685489",
+                    "position": null,
+                    "statistics": {
+                        "NO": "1",
+                        "YDS": "23",
+                        "AVG": "23.0",
+                        "LONG": "23",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Josh Downs",
+                    "player_id": "4688813",
+                    "position": null,
+                    "statistics": {
+                        "NO": "2",
+                        "YDS": "9",
+                        "AVG": "4.5",
+                        "LONG": "10",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Justin Tucker",
+                    "player_id": "15683",
+                    "position": null,
+                    "statistics": {
+                        "FG": "2/3",
+                        "PCT": "66.7",
+                        "LONG": "48",
+                        "XP": "2/2",
+                        "PTS": "8"
+                    }
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "player": "Matt Araiza",
+                    "player_id": "4361496",
+                    "position": null,
+                    "statistics": {
+                        "NO": "3",
+                        "YDS": "139",
+                        "AVG": "46.3",
+                        "TB": "1",
+                        "In 20": "1",
+                        "LONG": "57"
+                    }
+                }
+            ]
         },
         "NHL_401892942": {
             "sport": "NHL",
@@ -627625,7 +628808,863 @@
                 }
             ],
             "players": []
+        },
+        "NBA_401910169": {
+            "sport": "NBA",
+            "game_id": "401910169",
+            "game": "Toronto Raptors at Washington Wizards",
+            "date": "2026-12-23T00:00Z",
+            "status": "Tue, December 22nd at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Washington Wizards",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "10-19"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-8"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-11"
+                        }
+                    ]
+                },
+                {
+                    "team": "Toronto Raptors",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "12-16"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-8"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-8"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910170": {
+            "sport": "NBA",
+            "game_id": "401910170",
+            "game": "Detroit Pistons at Oklahoma City Thunder",
+            "date": "2026-12-23T01:00Z",
+            "status": "Tue, December 22nd at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Oklahoma City Thunder",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "15-13"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "7-9"
+                        }
+                    ]
+                },
+                {
+                    "team": "Detroit Pistons",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "16-12"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "9-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910171": {
+            "sport": "NBA",
+            "game_id": "401910171",
+            "game": "Dallas Mavericks at Golden State Warriors",
+            "date": "2026-12-23T03:30Z",
+            "status": "Tue, December 22nd at 10:30 PM EST",
+            "teams": [
+                {
+                    "team": "Golden State Warriors",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "15-13"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "10-2"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-11"
+                        }
+                    ]
+                },
+                {
+                    "team": "Dallas Mavericks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "16-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "10-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "6-6"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892983": {
+            "sport": "NHL",
+            "game_id": "401892983",
+            "game": "St. Louis Blues at Tampa Bay Lightning",
+            "date": "2026-12-23T00:00Z",
+            "status": "Tue, December 22nd at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Tampa Bay Lightning",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "20-12-4"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "11-5-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "9-7-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "St. Louis Blues",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "20-14-4"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "12-6-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "8-8-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892984": {
+            "sport": "NHL",
+            "game_id": "401892984",
+            "game": "Boston Bruins at New York Islanders",
+            "date": "2026-12-23T00:00Z",
+            "status": "Tue, December 22nd at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "New York Islanders",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "17-12-7"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "7-8-3"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "10-4-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Boston Bruins",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "19-16-1"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "12-10-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "7-6-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892985": {
+            "sport": "NHL",
+            "game_id": "401892985",
+            "game": "New Jersey Devils at New York Rangers",
+            "date": "2026-12-23T00:00Z",
+            "status": "Tue, December 22nd at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "New York Rangers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "18-16-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "12-6-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-10-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "27-10-0"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "16-5-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "11-5-0"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892986": {
+            "sport": "NHL",
+            "game_id": "401892986",
+            "game": "Buffalo Sabres at Pittsburgh Penguins",
+            "date": "2026-12-23T00:00Z",
+            "status": "Tue, December 22nd at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Pittsburgh Penguins",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "15-18-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-8-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-10-1"
+                        }
+                    ]
+                },
+                {
+                    "team": "Buffalo Sabres",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "18-13-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-8-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "9-5-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892987": {
+            "sport": "NHL",
+            "game_id": "401892987",
+            "game": "Montreal Canadiens at Columbus Blue Jackets",
+            "date": "2026-12-23T00:00Z",
+            "status": "Tue, December 22nd at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Columbus Blue Jackets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "17-17-1"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-9-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "8-8-0"
+                        }
+                    ]
+                },
+                {
+                    "team": "Montreal Canadiens",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "18-12-7"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "7-8-4"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "11-4-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892988": {
+            "sport": "NHL",
+            "game_id": "401892988",
+            "game": "Toronto Maple Leafs at Detroit Red Wings",
+            "date": "2026-12-23T00:00Z",
+            "status": "Tue, December 22nd at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Detroit Red Wings",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "13-18-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "7-10-3"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-8-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "12-20-6"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "6-14-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-6-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892989": {
+            "sport": "NHL",
+            "game_id": "401892989",
+            "game": "Winnipeg Jets at Nashville Predators",
+            "date": "2026-12-23T01:00Z",
+            "status": "Tue, December 22nd at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Nashville Predators",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "19-10-7"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "8-6-3"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "11-4-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Winnipeg Jets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "18-15-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "10-7-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "8-8-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892990": {
+            "sport": "NHL",
+            "game_id": "401892990",
+            "game": "Calgary Flames at Dallas Stars",
+            "date": "2026-12-23T01:00Z",
+            "status": "Tue, December 22nd at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Dallas Stars",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "21-12-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "12-7-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "9-5-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Calgary Flames",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "14-19-4"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "7-8-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "7-11-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892991": {
+            "sport": "NHL",
+            "game_id": "401892991",
+            "game": "Los Angeles Kings at Minnesota Wild",
+            "date": "2026-12-23T01:00Z",
+            "status": "Tue, December 22nd at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Minnesota Wild",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "24-7-7"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "10-2-4"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "14-5-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Los Angeles Kings",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "14-17-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "6-10-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "8-7-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892993": {
+            "sport": "NHL",
+            "game_id": "401892993",
+            "game": "Vegas Golden Knights at Anaheim Ducks",
+            "date": "2026-12-23T02:30Z",
+            "status": "Tue, December 22nd at 9:30 PM EST",
+            "teams": [
+                {
+                    "team": "Anaheim Ducks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "17-18-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "8-7-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "9-11-1"
+                        }
+                    ]
+                },
+                {
+                    "team": "Vegas Golden Knights",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "20-8-9"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "11-4-5"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "9-4-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892992": {
+            "sport": "NHL",
+            "game_id": "401892992",
+            "game": "San Jose Sharks at Seattle Kraken",
+            "date": "2026-12-23T02:40Z",
+            "status": "Tue, December 22nd at 9:40 PM EST",
+            "teams": [
+                {
+                    "team": "Seattle Kraken",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "15-13-7"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-7-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-6-5"
+                        }
+                    ]
+                },
+                {
+                    "team": "San Jose Sharks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "18-18-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "10-7-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "8-11-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
         }
     },
-    "last_updated": "2026-12-21T20:03:47.309349+00:00"
+    "last_updated": "2026-12-22T17:51:08.593342+00:00"
 }
