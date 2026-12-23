@@ -629664,7 +629664,2487 @@
                 }
             ],
             "players": []
+        },
+        "NBA_401910172": {
+            "sport": "NBA",
+            "game_id": "401910172",
+            "game": "Detroit Pistons at Atlanta Hawks",
+            "date": "2026-12-24T00:00Z",
+            "status": "Wed, December 23rd at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Atlanta Hawks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "17-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "10-5"
+                        }
+                    ]
+                },
+                {
+                    "team": "Detroit Pistons",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "17-12"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "10-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910173": {
+            "sport": "NBA",
+            "game_id": "401910173",
+            "game": "Charlotte Hornets at Orlando Magic",
+            "date": "2026-12-24T00:00Z",
+            "status": "Wed, December 23rd at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Orlando Magic",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "15-13"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "3-8"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "12-5"
+                        }
+                    ]
+                },
+                {
+                    "team": "Charlotte Hornets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "10-18"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-9"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-9"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910174": {
+            "sport": "NBA",
+            "game_id": "401910174",
+            "game": "Cleveland Cavaliers at Washington Wizards",
+            "date": "2026-12-24T00:00Z",
+            "status": "Wed, December 23rd at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Washington Wizards",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "11-19"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-8"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-11"
+                        }
+                    ]
+                },
+                {
+                    "team": "Cleveland Cavaliers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "13-17"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "9-8"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-9"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910175": {
+            "sport": "NBA",
+            "game_id": "401910175",
+            "game": "Portland Trail Blazers at Boston Celtics",
+            "date": "2026-12-24T00:30Z",
+            "status": "Wed, December 23rd at 7:30 PM EST",
+            "teams": [
+                {
+                    "team": "Boston Celtics",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "21-8"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "11-2"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "10-6"
+                        }
+                    ]
+                },
+                {
+                    "team": "Portland Trail Blazers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "17-12"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "10-6"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910176": {
+            "sport": "NBA",
+            "game_id": "401910176",
+            "game": "San Antonio Spurs at Brooklyn Nets",
+            "date": "2026-12-24T00:30Z",
+            "status": "Wed, December 23rd at 7:30 PM EST",
+            "teams": [
+                {
+                    "team": "Brooklyn Nets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "11-18"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-10"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "7-8"
+                        }
+                    ]
+                },
+                {
+                    "team": "San Antonio Spurs",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "25-6"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "12-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "13-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910177": {
+            "sport": "NBA",
+            "game_id": "401910177",
+            "game": "Chicago Bulls at Miami Heat",
+            "date": "2026-12-24T00:30Z",
+            "status": "Wed, December 23rd at 7:30 PM EST",
+            "teams": [
+                {
+                    "team": "Miami Heat",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "20-9"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "13-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "7-6"
+                        }
+                    ]
+                },
+                {
+                    "team": "Chicago Bulls",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "12-17"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-9"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "6-8"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910178": {
+            "sport": "NBA",
+            "game_id": "401910178",
+            "game": "Utah Jazz at New York Knicks",
+            "date": "2026-12-24T00:30Z",
+            "status": "Wed, December 23rd at 7:30 PM EST",
+            "teams": [
+                {
+                    "team": "New York Knicks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "15-14"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-8"
+                        }
+                    ]
+                },
+                {
+                    "team": "Utah Jazz",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "7-23"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "3-12"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-11"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910179": {
+            "sport": "NBA",
+            "game_id": "401910179",
+            "game": "Houston Rockets at Philadelphia 76ers",
+            "date": "2026-12-24T00:30Z",
+            "status": "Wed, December 23rd at 7:30 PM EST",
+            "teams": [
+                {
+                    "team": "Philadelphia 76ers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "19-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "11-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-5"
+                        }
+                    ]
+                },
+                {
+                    "team": "Houston Rockets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "21-8"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "14-2"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "7-6"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910180": {
+            "sport": "NBA",
+            "game_id": "401910180",
+            "game": "Toronto Raptors at Memphis Grizzlies",
+            "date": "2026-12-24T01:00Z",
+            "status": "Wed, December 23rd at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Memphis Grizzlies",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "20-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-8"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "12-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Toronto Raptors",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "12-17"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-8"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-9"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910181": {
+            "sport": "NBA",
+            "game_id": "401910181",
+            "game": "Minnesota Timberwolves at Milwaukee Bucks",
+            "date": "2026-12-24T01:00Z",
+            "status": "Wed, December 23rd at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Milwaukee Bucks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "5-26"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-12"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-14"
+                        }
+                    ]
+                },
+                {
+                    "team": "Minnesota Timberwolves",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "20-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "10-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "10-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910182": {
+            "sport": "NBA",
+            "game_id": "401910182",
+            "game": "Oklahoma City Thunder at New Orleans Pelicans",
+            "date": "2026-12-24T01:00Z",
+            "status": "Wed, December 23rd at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "New Orleans Pelicans",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "8-23"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-14"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-9"
+                        }
+                    ]
+                },
+                {
+                    "team": "Oklahoma City Thunder",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "15-14"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "7-9"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910183": {
+            "sport": "NBA",
+            "game_id": "401910183",
+            "game": "Indiana Pacers at Phoenix Suns",
+            "date": "2026-12-24T02:00Z",
+            "status": "Wed, December 23rd at 9:00 PM EST",
+            "teams": [
+                {
+                    "team": "Phoenix Suns",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "15-14"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-8"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-6"
+                        }
+                    ]
+                },
+                {
+                    "team": "Indiana Pacers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "12-17"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "6-9"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910184": {
+            "sport": "NBA",
+            "game_id": "401910184",
+            "game": "Denver Nuggets at Los Angeles Lakers",
+            "date": "2026-12-24T03:00Z",
+            "status": "Wed, December 23rd at 10:00 PM EST",
+            "teams": [
+                {
+                    "team": "Los Angeles Lakers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "23-6"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "10-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "13-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Denver Nuggets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "15-12"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "9-6"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910185": {
+            "sport": "NBA",
+            "game_id": "401910185",
+            "game": "Dallas Mavericks at Sacramento Kings",
+            "date": "2026-12-24T03:00Z",
+            "status": "Wed, December 23rd at 10:00 PM EST",
+            "teams": [
+                {
+                    "team": "Sacramento Kings",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "4-24"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-13"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-11"
+                        }
+                    ]
+                },
+                {
+                    "team": "Dallas Mavericks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "17-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "10-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "7-6"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910186": {
+            "sport": "NBA",
+            "game_id": "401910186",
+            "game": "Golden State Warriors at LA Clippers",
+            "date": "2026-12-24T03:30Z",
+            "status": "Wed, December 23rd at 10:30 PM EST",
+            "teams": [
+                {
+                    "team": "LA Clippers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "5-23"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-9"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-14"
+                        }
+                    ]
+                },
+                {
+                    "team": "Golden State Warriors",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "15-14"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "10-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-11"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873140": {
+            "sport": "NFL",
+            "game_id": "401873140",
+            "game": "Houston Texans at Philadelphia Eagles",
+            "date": "2026-12-25T01:15Z",
+            "status": "Thu, December 24th at 8:15 PM EST",
+            "teams": [
+                {
+                    "team": "Philadelphia Eagles",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "4-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Houston Texans",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "5-9"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873141": {
+            "sport": "NFL",
+            "game_id": "401873141",
+            "game": "Green Bay Packers at Chicago Bears",
+            "date": "2026-12-25T18:00Z",
+            "status": "Fri, December 25th at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Chicago Bears",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "11-3"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Green Bay Packers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "8-6"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873142": {
+            "sport": "NFL",
+            "game_id": "401873142",
+            "game": "Buffalo Bills at Denver Broncos",
+            "date": "2026-12-25T21:30Z",
+            "status": "Fri, December 25th at 4:30 PM EST",
+            "teams": [
+                {
+                    "team": "Denver Broncos",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "11-3"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-0"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Buffalo Bills",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "12-2"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "6-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873143": {
+            "sport": "NFL",
+            "game_id": "401873143",
+            "game": "Los Angeles Rams at Seattle Seahawks",
+            "date": "2026-12-26T01:15Z",
+            "status": "Fri, December 25th at 8:15 PM EST",
+            "teams": [
+                {
+                    "team": "Seattle Seahawks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "9-5"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-2"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "8-6"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873145": {
+            "sport": "NFL",
+            "game_id": "401873145",
+            "game": "Cincinnati Bengals at Indianapolis Colts",
+            "date": "2026-12-26T21:30Z",
+            "status": "Sat, December 26th at 4:30 PM EST",
+            "teams": [
+                {
+                    "team": "Indianapolis Colts",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "4-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-6"
+                        }
+                    ]
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "9-5"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873147": {
+            "sport": "NFL",
+            "game_id": "401873147",
+            "game": "Washington Commanders at Minnesota Vikings",
+            "date": "2026-12-27T01:00Z",
+            "status": "Sat, December 26th at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Minnesota Vikings",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "10-4"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-2"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Washington Commanders",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "6-7-1"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-3-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873146": {
+            "sport": "NFL",
+            "game_id": "401873146",
+            "game": "Tampa Bay Buccaneers at Atlanta Falcons",
+            "date": "2026-12-27T18:00Z",
+            "status": "Sun, December 27th at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Atlanta Falcons",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "4-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Tampa Bay Buccaneers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "5-9"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873150": {
+            "sport": "NFL",
+            "game_id": "401873150",
+            "game": "Los Angeles Chargers at Miami Dolphins",
+            "date": "2026-12-27T18:00Z",
+            "status": "Sun, December 27th at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Miami Dolphins",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "1-13"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "0-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-7"
+                        }
+                    ]
+                },
+                {
+                    "team": "Los Angeles Chargers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "2-12"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "0-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873148": {
+            "sport": "NFL",
+            "game_id": "401873148",
+            "game": "Arizona Cardinals at New Orleans Saints",
+            "date": "2026-12-27T18:00Z",
+            "status": "Sun, December 27th at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "New Orleans Saints",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "4-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Arizona Cardinals",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "4-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873151": {
+            "sport": "NFL",
+            "game_id": "401873151",
+            "game": "New England Patriots at New York Jets",
+            "date": "2026-12-27T18:00Z",
+            "status": "Sun, December 27th at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "New York Jets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "5-9"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "New England Patriots",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "8-6"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-2"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873144": {
+            "sport": "NFL",
+            "game_id": "401873144",
+            "game": "Carolina Panthers at Pittsburgh Steelers",
+            "date": "2026-12-27T18:00Z",
+            "status": "Sun, December 27th at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Pittsburgh Steelers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "8-5-1"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-0-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-5"
+                        }
+                    ]
+                },
+                {
+                    "team": "Carolina Panthers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "8-6"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873149": {
+            "sport": "NFL",
+            "game_id": "401873149",
+            "game": "Cleveland Browns at Baltimore Ravens",
+            "date": "2026-12-27T18:00Z",
+            "status": "Sun, December 27th at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Baltimore Ravens",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "4-9-1"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-4-1"
+                        }
+                    ]
+                },
+                {
+                    "team": "Cleveland Browns",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "8-6"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873152": {
+            "sport": "NFL",
+            "game_id": "401873152",
+            "game": "Tennessee Titans at Las Vegas Raiders",
+            "date": "2026-12-27T21:05Z",
+            "status": "Sun, December 27th at 4:05 PM EST",
+            "teams": [
+                {
+                    "team": "Las Vegas Raiders",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "5-9"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Tennessee Titans",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "3-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-6"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873153": {
+            "sport": "NFL",
+            "game_id": "401873153",
+            "game": "San Francisco 49ers at Kansas City Chiefs",
+            "date": "2026-12-27T21:25Z",
+            "status": "Sun, December 27th at 4:25 PM EST",
+            "teams": [
+                {
+                    "team": "Kansas City Chiefs",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "9-5"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "San Francisco 49ers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "13-1"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-0"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873154": {
+            "sport": "NFL",
+            "game_id": "401873154",
+            "game": "Jacksonville Jaguars at Dallas Cowboys",
+            "date": "2026-12-28T01:20Z",
+            "status": "Sun, December 27th at 8:20 PM EST",
+            "teams": [
+                {
+                    "team": "Dallas Cowboys",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "5-9"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Jacksonville Jaguars",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "10-4"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873155": {
+            "sport": "NFL",
+            "game_id": "401873155",
+            "game": "New York Giants at Detroit Lions",
+            "date": "2026-12-29T01:15Z",
+            "status": "Mon, December 28th at 8:15 PM EST",
+            "teams": [
+                {
+                    "team": "Detroit Lions",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "11-3"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "New York Giants",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "8-5-1"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-2-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892994": {
+            "sport": "NHL",
+            "game_id": "401892994",
+            "game": "Tampa Bay Lightning at Florida Panthers",
+            "date": "2026-12-26T23:00Z",
+            "status": "Sat, December 26th at 6:00 PM EST",
+            "teams": [
+                {
+                    "team": "Florida Panthers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "21-11-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "10-5-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "11-6-5"
+                        }
+                    ]
+                },
+                {
+                    "team": "Tampa Bay Lightning",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "20-12-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "11-5-3"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "9-7-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892995": {
+            "sport": "NHL",
+            "game_id": "401892995",
+            "game": "New York Islanders at Boston Bruins",
+            "date": "2026-12-27T00:00Z",
+            "status": "Sat, December 26th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Boston Bruins",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "19-17-1"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "12-10-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "7-7-1"
+                        }
+                    ]
+                },
+                {
+                    "team": "New York Islanders",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "18-12-7"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "8-8-3"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "10-4-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892996": {
+            "sport": "NHL",
+            "game_id": "401892996",
+            "game": "New Jersey Devils at Buffalo Sabres",
+            "date": "2026-12-27T00:00Z",
+            "status": "Sat, December 26th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Buffalo Sabres",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "19-13-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-8-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "10-5-5"
+                        }
+                    ]
+                },
+                {
+                    "team": "New Jersey Devils",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "27-11-0"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "16-5-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "11-6-0"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892997": {
+            "sport": "NHL",
+            "game_id": "401892997",
+            "game": "Toronto Maple Leafs at Montreal Canadiens",
+            "date": "2026-12-27T00:00Z",
+            "status": "Sat, December 26th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Montreal Canadiens",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "18-12-8"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "7-8-4"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "11-4-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "12-21-6"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "6-14-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-7-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892999": {
+            "sport": "NHL",
+            "game_id": "401892999",
+            "game": "Pittsburgh Penguins at Carolina Hurricanes",
+            "date": "2026-12-27T00:00Z",
+            "status": "Sat, December 26th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Carolina Hurricanes",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "27-6-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "13-2-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "14-4-1"
+                        }
+                    ]
+                },
+                {
+                    "team": "Pittsburgh Penguins",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "15-19-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-9-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-10-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401893000": {
+            "sport": "NHL",
+            "game_id": "401893000",
+            "game": "Detroit Red Wings at Nashville Predators",
+            "date": "2026-12-27T00:00Z",
+            "status": "Sat, December 26th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Nashville Predators",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "19-10-8"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "8-6-4"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "11-4-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Detroit Red Wings",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "14-18-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "8-10-3"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-8-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401893001": {
+            "sport": "NHL",
+            "game_id": "401893001",
+            "game": "Winnipeg Jets at Minnesota Wild",
+            "date": "2026-12-27T00:00Z",
+            "status": "Sat, December 26th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Minnesota Wild",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "24-8-7"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "10-3-4"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "14-5-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Winnipeg Jets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "19-15-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "10-7-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "9-8-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401892998": {
+            "sport": "NHL",
+            "game_id": "401892998",
+            "game": "Columbus Blue Jackets at Washington Capitals",
+            "date": "2026-12-27T01:00Z",
+            "status": "Sat, December 26th at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Washington Capitals",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "19-15-0"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-9-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "10-6-0"
+                        }
+                    ]
+                },
+                {
+                    "team": "Columbus Blue Jackets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "18-17-1"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "10-9-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "8-8-0"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401893002": {
+            "sport": "NHL",
+            "game_id": "401893002",
+            "game": "Vancouver Canucks at Calgary Flames",
+            "date": "2026-12-27T03:00Z",
+            "status": "Sat, December 26th at 10:00 PM EST",
+            "teams": [
+                {
+                    "team": "Calgary Flames",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "14-20-4"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "7-8-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "7-12-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Vancouver Canucks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "8-29-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "3-15-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "5-14-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401893003": {
+            "sport": "NHL",
+            "game_id": "401893003",
+            "game": "Utah Mammoth at Los Angeles Kings",
+            "date": "2026-12-27T03:00Z",
+            "status": "Sat, December 26th at 10:00 PM EST",
+            "teams": [
+                {
+                    "team": "Los Angeles Kings",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "15-17-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "6-10-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "9-7-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Utah Mammoth",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "20-14-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "10-3-3"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "10-11-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401893004": {
+            "sport": "NHL",
+            "game_id": "401893004",
+            "game": "Vegas Golden Knights at San Jose Sharks",
+            "date": "2026-12-27T03:00Z",
+            "status": "Sat, December 26th at 10:00 PM EST",
+            "teams": [
+                {
+                    "team": "San Jose Sharks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "19-18-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "10-7-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "9-11-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Vegas Golden Knights",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "20-9-9"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "11-4-5"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "9-5-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
         }
     },
-    "last_updated": "2026-12-22T17:51:08.593342+00:00"
+    "last_updated": "2026-12-23T17:44:09.963558+00:00"
 }
