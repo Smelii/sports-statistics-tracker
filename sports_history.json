@@ -632144,7 +632144,297 @@
                 }
             ],
             "players": []
+        },
+        "NBA_401909097": {
+            "sport": "NBA",
+            "game_id": "401909097",
+            "game": "San Antonio Spurs at New York Knicks",
+            "date": "2026-12-25T17:00Z",
+            "status": "Fri, December 25th at 12:00 PM EST",
+            "teams": [
+                {
+                    "team": "New York Knicks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "15-15"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-8"
+                        }
+                    ]
+                },
+                {
+                    "team": "San Antonio Spurs",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "26-6"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "12-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "14-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401909098": {
+            "sport": "NBA",
+            "game_id": "401909098",
+            "game": "Miami Heat at Boston Celtics",
+            "date": "2026-12-25T19:30Z",
+            "status": "Fri, December 25th at 2:30 PM EST",
+            "teams": [
+                {
+                    "team": "Boston Celtics",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "22-8"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "12-2"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "10-6"
+                        }
+                    ]
+                },
+                {
+                    "team": "Miami Heat",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "20-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "13-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "7-6"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401909099": {
+            "sport": "NBA",
+            "game_id": "401909099",
+            "game": "Philadelphia 76ers at Los Angeles Lakers",
+            "date": "2026-12-25T22:00Z",
+            "status": "Fri, December 25th at 5:00 PM EST",
+            "teams": [
+                {
+                    "team": "Los Angeles Lakers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "23-7"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "10-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "13-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Philadelphia 76ers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "19-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "11-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401909100": {
+            "sport": "NBA",
+            "game_id": "401909100",
+            "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+            "date": "2026-12-26T01:00Z",
+            "status": "Fri, December 25th at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Minnesota Timberwolves",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "21-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "10-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "11-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Oklahoma City Thunder",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "16-14"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-9"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401909101": {
+            "sport": "NBA",
+            "game_id": "401909101",
+            "game": "Denver Nuggets at Golden State Warriors",
+            "date": "2026-12-26T03:30Z",
+            "status": "Fri, December 25th at 10:30 PM EST",
+            "teams": [
+                {
+                    "team": "Golden State Warriors",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "15-15"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "10-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-12"
+                        }
+                    ]
+                },
+                {
+                    "team": "Denver Nuggets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "16-12"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "10-6"
+                        }
+                    ]
+                }
+            ],
+            "players": []
         }
     },
-    "last_updated": "2026-12-23T17:44:09.963558+00:00"
+    "last_updated": "2026-12-24T17:32:54.102683+00:00"
 }
