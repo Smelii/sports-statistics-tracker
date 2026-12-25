@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-24T17:32:54.102683+00:00",
+    "last_updated": "2026-12-25T17:29:33.485099+00:00",
     "sports": {
         "NBA": [
             {
@@ -7,11 +7,11 @@
                 "game_id": "401909097",
                 "game": "San Antonio Spurs at New York Knicks",
                 "date": "2026-12-25T17:00Z",
-                "status": "Fri, December 25th at 12:00 PM EST",
+                "status": "4:34 - 1st Quarter",
                 "teams": [
                     {
                         "team": "New York Knicks",
-                        "score": "0",
+                        "score": "12",
                         "winner": false,
                         "home_away": "home",
                         "record": [
@@ -35,7 +35,7 @@
                     },
                     {
                         "team": "San Antonio Spurs",
-                        "score": "0",
+                        "score": "15",
                         "winner": false,
                         "home_away": "away",
                         "record": [
@@ -58,7 +58,415 @@
                         ]
                     }
                 ],
-                "players": []
+                "players": [
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Julian Champagnie",
+                        "player_id": "4592479",
+                        "position": "F",
+                        "statistics": {
+                            "MIN": "6",
+                            "PTS": "3",
+                            "FG": "1-1",
+                            "3PT": "1-1",
+                            "FT": "0-0",
+                            "REB": "0",
+                            "AST": "0",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "0",
+                            "PF": "1",
+                            "+/-": "-2"
+                        }
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Victor Wembanyama",
+                        "player_id": "5104157",
+                        "position": "F",
+                        "statistics": {
+                            "MIN": "7",
+                            "PTS": "4",
+                            "FG": "1-2",
+                            "3PT": "0-1",
+                            "FT": "2-2",
+                            "REB": "1",
+                            "AST": "0",
+                            "TO": "1",
+                            "STL": "0",
+                            "BLK": "1",
+                            "OREB": "0",
+                            "DREB": "1",
+                            "PF": "1",
+                            "+/-": "+3"
+                        }
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Devin Vassell",
+                        "player_id": "4395630",
+                        "position": "G",
+                        "statistics": {
+                            "MIN": "7",
+                            "PTS": "8",
+                            "FG": "3-4",
+                            "3PT": "2-2",
+                            "FT": "0-0",
+                            "REB": "1",
+                            "AST": "0",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "1",
+                            "PF": "0",
+                            "+/-": "+3"
+                        }
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Stephon Castle",
+                        "player_id": "4845367",
+                        "position": "G",
+                        "statistics": {
+                            "MIN": "7",
+                            "PTS": "0",
+                            "FG": "0-3",
+                            "3PT": "0-1",
+                            "FT": "0-0",
+                            "REB": "0",
+                            "AST": "3",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "0",
+                            "PF": "1",
+                            "+/-": "+3"
+                        }
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Dylan Harper",
+                        "player_id": "5037871",
+                        "position": "G",
+                        "statistics": {
+                            "MIN": "6",
+                            "PTS": "0",
+                            "FG": "0-1",
+                            "3PT": "0-1",
+                            "FT": "0-0",
+                            "REB": "0",
+                            "AST": "1",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "0",
+                            "PF": "0",
+                            "+/-": "-2"
+                        }
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Tobias Harris",
+                        "player_id": "6440",
+                        "position": "F",
+                        "statistics": {
+                            "MIN": "1",
+                            "PTS": "0",
+                            "FG": "0-0",
+                            "3PT": "0-0",
+                            "FT": "0-0",
+                            "REB": "1",
+                            "AST": "1",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "1",
+                            "PF": "0",
+                            "+/-": "+5"
+                        }
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Carter Bryant",
+                        "player_id": "5061568",
+                        "position": "F",
+                        "statistics": {
+                            "MIN": "1",
+                            "PTS": "0",
+                            "FG": "0-1",
+                            "3PT": "0-1",
+                            "FT": "0-0",
+                            "REB": "1",
+                            "AST": "0",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "1",
+                            "PF": "0",
+                            "+/-": "+5"
+                        }
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Luke Kornet",
+                        "player_id": "3064560",
+                        "position": "C",
+                        "statistics": {
+                            "MIN": "--",
+                            "PTS": "0",
+                            "FG": "0-0",
+                            "3PT": "0-0",
+                            "FT": "0-0",
+                            "REB": "0",
+                            "AST": "0",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "0",
+                            "PF": "0",
+                            "+/-": "0"
+                        }
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Harrison Barnes",
+                        "player_id": "6578",
+                        "position": "F",
+                        "statistics": {}
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "David Jones Garcia",
+                        "player_id": "4713010",
+                        "position": "F",
+                        "statistics": {}
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Tarris Reed Jr.",
+                        "player_id": "5105809",
+                        "position": "C",
+                        "statistics": {}
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Jordan McLaughlin",
+                        "player_id": "3134916",
+                        "position": "G",
+                        "statistics": {}
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Ja'Kobi Gillespie",
+                        "player_id": "5107968",
+                        "position": "G",
+                        "statistics": {}
+                    },
+                    {
+                        "team": "New York Knicks",
+                        "player": "OG Anunoby",
+                        "player_id": "3934719",
+                        "position": "F",
+                        "statistics": {
+                            "MIN": "7",
+                            "PTS": "2",
+                            "FG": "1-3",
+                            "3PT": "0-2",
+                            "FT": "0-0",
+                            "REB": "2",
+                            "AST": "0",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "2",
+                            "PF": "0",
+                            "+/-": "-3"
+                        }
+                    },
+                    {
+                        "team": "New York Knicks",
+                        "player": "Karl-Anthony Towns",
+                        "player_id": "3136195",
+                        "position": "C",
+                        "statistics": {
+                            "MIN": "7",
+                            "PTS": "4",
+                            "FG": "2-3",
+                            "3PT": "0-0",
+                            "FT": "0-0",
+                            "REB": "2",
+                            "AST": "1",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "2",
+                            "PF": "1",
+                            "+/-": "-3"
+                        }
+                    },
+                    {
+                        "team": "New York Knicks",
+                        "player": "Josh Hart",
+                        "player_id": "3062679",
+                        "position": "G",
+                        "statistics": {
+                            "MIN": "4",
+                            "PTS": "0",
+                            "FG": "0-0",
+                            "3PT": "0-0",
+                            "FT": "0-0",
+                            "REB": "2",
+                            "AST": "1",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "2",
+                            "PF": "0",
+                            "+/-": "+5"
+                        }
+                    },
+                    {
+                        "team": "New York Knicks",
+                        "player": "Mikal Bridges",
+                        "player_id": "3147657",
+                        "position": "G",
+                        "statistics": {
+                            "MIN": "7",
+                            "PTS": "0",
+                            "FG": "0-3",
+                            "3PT": "0-1",
+                            "FT": "0-0",
+                            "REB": "1",
+                            "AST": "0",
+                            "TO": "1",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "1",
+                            "DREB": "0",
+                            "PF": "1",
+                            "+/-": "-3"
+                        }
+                    },
+                    {
+                        "team": "New York Knicks",
+                        "player": "Jalen Brunson",
+                        "player_id": "3934672",
+                        "position": "G",
+                        "statistics": {
+                            "MIN": "7",
+                            "PTS": "6",
+                            "FG": "2-4",
+                            "3PT": "0-1",
+                            "FT": "2-2",
+                            "REB": "1",
+                            "AST": "1",
+                            "TO": "1",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "1",
+                            "DREB": "0",
+                            "PF": "0",
+                            "+/-": "-3"
+                        }
+                    },
+                    {
+                        "team": "New York Knicks",
+                        "player": "James Wiseman",
+                        "player_id": "4432808",
+                        "position": "C",
+                        "statistics": {
+                            "MIN": "--",
+                            "PTS": "0",
+                            "FG": "0-0",
+                            "3PT": "0-0",
+                            "FT": "0-0",
+                            "REB": "0",
+                            "AST": "0",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "0",
+                            "PF": "0",
+                            "+/-": "0"
+                        }
+                    },
+                    {
+                        "team": "New York Knicks",
+                        "player": "Jose Alvarado",
+                        "player_id": "4277869",
+                        "position": "G",
+                        "statistics": {
+                            "MIN": "3",
+                            "PTS": "0",
+                            "FG": "0-0",
+                            "3PT": "0-0",
+                            "FT": "0-0",
+                            "REB": "1",
+                            "AST": "1",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "1",
+                            "PF": "1",
+                            "+/-": "-8"
+                        }
+                    },
+                    {
+                        "team": "New York Knicks",
+                        "player": "Dalton Knecht",
+                        "player_id": "4897943",
+                        "position": "F",
+                        "statistics": {}
+                    },
+                    {
+                        "team": "New York Knicks",
+                        "player": "Pacome Dadiet",
+                        "player_id": "5211983",
+                        "position": "F",
+                        "statistics": {}
+                    },
+                    {
+                        "team": "New York Knicks",
+                        "player": "Andre Drummond",
+                        "player_id": "6585",
+                        "position": "C",
+                        "statistics": {}
+                    },
+                    {
+                        "team": "New York Knicks",
+                        "player": "Jordan Clarkson",
+                        "player_id": "2528426",
+                        "position": "G",
+                        "statistics": {}
+                    },
+                    {
+                        "team": "New York Knicks",
+                        "player": "Tyler Kolek",
+                        "player_id": "4433225",
+                        "position": "G",
+                        "statistics": {}
+                    },
+                    {
+                        "team": "New York Knicks",
+                        "player": "Jaden Akins",
+                        "player_id": "4683730",
+                        "position": "G",
+                        "statistics": {}
+                    }
+                ]
             },
             {
                 "sport": "NBA",
@@ -296,64 +704,6 @@
         "NFL": [
             {
                 "sport": "NFL",
-                "game_id": "401873140",
-                "game": "Houston Texans at Philadelphia Eagles",
-                "date": "2026-12-25T01:15Z",
-                "status": "Thu, December 24th at 8:15 PM EST",
-                "teams": [
-                    {
-                        "team": "Philadelphia Eagles",
-                        "score": "0",
-                        "winner": false,
-                        "home_away": "home",
-                        "record": [
-                            {
-                                "name": "overall",
-                                "abbreviation": "Any",
-                                "type": "total",
-                                "summary": "4-10"
-                            },
-                            {
-                                "name": "Home",
-                                "type": "home",
-                                "summary": "2-6"
-                            },
-                            {
-                                "name": "Road",
-                                "type": "road",
-                                "summary": "2-4"
-                            }
-                        ]
-                    },
-                    {
-                        "team": "Houston Texans",
-                        "score": "0",
-                        "winner": false,
-                        "home_away": "away",
-                        "record": [
-                            {
-                                "name": "overall",
-                                "abbreviation": "Any",
-                                "type": "total",
-                                "summary": "5-9"
-                            },
-                            {
-                                "name": "Home",
-                                "type": "home",
-                                "summary": "2-5"
-                            },
-                            {
-                                "name": "Road",
-                                "type": "road",
-                                "summary": "3-4"
-                            }
-                        ]
-                    }
-                ],
-                "players": []
-            },
-            {
-                "sport": "NFL",
                 "game_id": "401873141",
                 "game": "Green Bay Packers at Chicago Bears",
                 "date": "2026-12-25T18:00Z",
@@ -525,6 +875,1195 @@
                     }
                 ],
                 "players": []
+            },
+            {
+                "sport": "NFL",
+                "game_id": "401873140",
+                "game": "Houston Texans at Philadelphia Eagles",
+                "date": "2026-12-25T01:15Z",
+                "status": "Final",
+                "teams": [
+                    {
+                        "team": "Philadelphia Eagles",
+                        "score": "13",
+                        "winner": false,
+                        "home_away": "home",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "Game",
+                                "type": "total",
+                                "summary": "4-11"
+                            },
+                            {
+                                "name": "Home",
+                                "type": "home",
+                                "summary": "2-7"
+                            },
+                            {
+                                "name": "Road",
+                                "type": "road",
+                                "summary": "2-4"
+                            }
+                        ]
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "score": "17",
+                        "winner": true,
+                        "home_away": "away",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "Game",
+                                "type": "total",
+                                "summary": "6-9"
+                            },
+                            {
+                                "name": "Home",
+                                "type": "home",
+                                "summary": "2-5"
+                            },
+                            {
+                                "name": "Road",
+                                "type": "road",
+                                "summary": "4-4"
+                            }
+                        ]
+                    }
+                ],
+                "players": [
+                    {
+                        "team": "Houston Texans",
+                        "player": "C.J. Stroud",
+                        "player_id": "4432577",
+                        "position": null,
+                        "statistics": {
+                            "C/ATT": "16/28",
+                            "YDS": "114",
+                            "AVG": "4.1",
+                            "TD": "2",
+                            "INT": "0",
+                            "SACKS": "0-0",
+                            "QBR": "49.0",
+                            "RTG": "90.5"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Woody Marks",
+                        "player_id": "4429059",
+                        "position": null,
+                        "statistics": {
+                            "CAR": "17",
+                            "YDS": "68",
+                            "AVG": "4.0",
+                            "TD": "0",
+                            "LONG": "10"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Emari Demercado",
+                        "player_id": "4362478",
+                        "position": null,
+                        "statistics": {
+                            "CAR": "14",
+                            "YDS": "54",
+                            "AVG": "3.9",
+                            "TD": "0",
+                            "LONG": "14"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "C.J. Stroud",
+                        "player_id": "4432577",
+                        "position": null,
+                        "statistics": {
+                            "CAR": "5",
+                            "YDS": "15",
+                            "AVG": "3.0",
+                            "TD": "0",
+                            "LONG": "6"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Nico Collins",
+                        "player_id": "4258173",
+                        "position": null,
+                        "statistics": {
+                            "CAR": "1",
+                            "YDS": "5",
+                            "AVG": "5.0",
+                            "TD": "0",
+                            "LONG": "5"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Marvin Harrison Jr.",
+                        "player_id": "4432708",
+                        "position": null,
+                        "statistics": {
+                            "REC": "6",
+                            "YDS": "66",
+                            "AVG": "11.0",
+                            "TD": "1",
+                            "LONG": "29",
+                            "TGTS": "8"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Foster Moreau",
+                        "player_id": "3843945",
+                        "position": null,
+                        "statistics": {
+                            "REC": "1",
+                            "YDS": "16",
+                            "AVG": "16.0",
+                            "TD": "1",
+                            "LONG": "16",
+                            "TGTS": "1"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Woody Marks",
+                        "player_id": "4429059",
+                        "position": null,
+                        "statistics": {
+                            "REC": "2",
+                            "YDS": "11",
+                            "AVG": "5.5",
+                            "TD": "0",
+                            "LONG": "9",
+                            "TGTS": "2"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Emari Demercado",
+                        "player_id": "4362478",
+                        "position": null,
+                        "statistics": {
+                            "REC": "1",
+                            "YDS": "8",
+                            "AVG": "8.0",
+                            "TD": "0",
+                            "LONG": "8",
+                            "TGTS": "2"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Nico Collins",
+                        "player_id": "4258173",
+                        "position": null,
+                        "statistics": {
+                            "REC": "3",
+                            "YDS": "8",
+                            "AVG": "2.7",
+                            "TD": "0",
+                            "LONG": "3",
+                            "TGTS": "5"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Xavier Hutchinson",
+                        "player_id": "4686422",
+                        "position": null,
+                        "statistics": {
+                            "REC": "3",
+                            "YDS": "5",
+                            "AVG": "1.7",
+                            "TD": "0",
+                            "LONG": "4",
+                            "TGTS": "6"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Dalton Schultz",
+                        "player_id": "3117256",
+                        "position": null,
+                        "statistics": {
+                            "REC": "0",
+                            "YDS": "0",
+                            "AVG": "0.0",
+                            "TD": "0",
+                            "LONG": "0",
+                            "TGTS": "1"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Tremon Smith",
+                        "player_id": "3134448",
+                        "position": null,
+                        "statistics": {
+                            "FUM": "1",
+                            "LOST": "0",
+                            "REC": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Jaylin Smith",
+                        "player_id": "4594277",
+                        "position": null,
+                        "statistics": {
+                            "FUM": "0",
+                            "LOST": "0",
+                            "REC": "1"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Jake Hansen",
+                        "player_id": "4033812",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "9",
+                            "SOLO": "5",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Kamari Lassiter",
+                        "player_id": "4602699",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "8",
+                            "SOLO": "6",
+                            "SACKS": "0",
+                            "TFL": "1",
+                            "PD": "1",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Reed Blankenship",
+                        "player_id": "4243956",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "7",
+                            "SOLO": "4",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "1",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Wade Woodaz",
+                        "player_id": "4837286",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "7",
+                            "SOLO": "4",
+                            "SACKS": "0",
+                            "TFL": "1",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Jalen Pitre",
+                        "player_id": "4241223",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "4",
+                            "SOLO": "2",
+                            "SACKS": "0",
+                            "TFL": "1",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Naquan Jones",
+                        "player_id": "4046716",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "4",
+                            "SOLO": "1",
+                            "SACKS": "0",
+                            "TFL": "1",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Kayden McDonald",
+                        "player_id": "4870893",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "4",
+                            "SOLO": "1",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Sheldon Rankins",
+                        "player_id": "2970204",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "3",
+                            "SOLO": "2",
+                            "SACKS": "1",
+                            "TFL": "1",
+                            "PD": "0",
+                            "QB HTS": "1",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Will Anderson Jr.",
+                        "player_id": "4685724",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "3",
+                            "SOLO": "2",
+                            "SACKS": "1",
+                            "TFL": "2",
+                            "PD": "0",
+                            "QB HTS": "1",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Jadeveon Clowney",
+                        "player_id": "16734",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "2",
+                            "SOLO": "2",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "1",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Derek Stingley Jr.",
+                        "player_id": "4426434",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "2",
+                            "SOLO": "2",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "1",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Calen Bullock",
+                        "player_id": "4431517",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "2",
+                            "SOLO": "1",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "1",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Danielle Hunter",
+                        "player_id": "2976560",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "1",
+                            "SOLO": "1",
+                            "SACKS": "1",
+                            "TFL": "1",
+                            "PD": "0",
+                            "QB HTS": "1",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Tremon Smith",
+                        "player_id": "3134448",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "1",
+                            "SOLO": "1",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Foster Moreau",
+                        "player_id": "3843945",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "1",
+                            "SOLO": "1",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Brevin Jordan",
+                        "player_id": "4362504",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "1",
+                            "SOLO": "1",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Cade Stover",
+                        "player_id": "4426496",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "1",
+                            "SOLO": "1",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Austin Brinkman",
+                        "player_id": "4690999",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "1",
+                            "SOLO": "1",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Logan Hall",
+                        "player_id": "4360189",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "1",
+                            "SOLO": "0",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Chad Muma",
+                        "player_id": "4361707",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "1",
+                            "SOLO": "0",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Sabastian Harsh",
+                        "player_id": "4699802",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "1",
+                            "SOLO": "0",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Tremon Smith",
+                        "player_id": "3134448",
+                        "position": null,
+                        "statistics": {
+                            "NO": "3",
+                            "YDS": "71",
+                            "AVG": "23.7",
+                            "LONG": "26",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Nikko Remigio",
+                        "player_id": "4372716",
+                        "position": null,
+                        "statistics": {
+                            "NO": "1",
+                            "YDS": "23",
+                            "AVG": "23.0",
+                            "LONG": "23",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Nikko Remigio",
+                        "player_id": "4372716",
+                        "position": null,
+                        "statistics": {
+                            "NO": "4",
+                            "YDS": "67",
+                            "AVG": "16.8",
+                            "LONG": "27",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Ka'imi Fairbairn",
+                        "player_id": "2971573",
+                        "position": null,
+                        "statistics": {
+                            "FG": "1/3",
+                            "PCT": "33.3",
+                            "LONG": "42",
+                            "XP": "2/2",
+                            "PTS": "5"
+                        }
+                    },
+                    {
+                        "team": "Houston Texans",
+                        "player": "Kai Kroeger",
+                        "player_id": "4570033",
+                        "position": null,
+                        "statistics": {
+                            "NO": "9",
+                            "YDS": "443",
+                            "AVG": "49.2",
+                            "TB": "2",
+                            "In 20": "2",
+                            "LONG": "63"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Tanner McKee",
+                        "player_id": "4685201",
+                        "position": null,
+                        "statistics": {
+                            "C/ATT": "14/26",
+                            "YDS": "119",
+                            "AVG": "4.6",
+                            "TD": "0",
+                            "INT": "0",
+                            "SACKS": "3-18",
+                            "QBR": "21.2",
+                            "RTG": "66.0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Tank Bigsby",
+                        "player_id": "4429013",
+                        "position": null,
+                        "statistics": {
+                            "CAR": "12",
+                            "YDS": "69",
+                            "AVG": "5.8",
+                            "TD": "1",
+                            "LONG": "19"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "AJ Dillon",
+                        "player_id": "4239934",
+                        "position": null,
+                        "statistics": {
+                            "CAR": "14",
+                            "YDS": "44",
+                            "AVG": "3.1",
+                            "TD": "0",
+                            "LONG": "9"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Tanner McKee",
+                        "player_id": "4685201",
+                        "position": null,
+                        "statistics": {
+                            "CAR": "1",
+                            "YDS": "5",
+                            "AVG": "5.0",
+                            "TD": "0",
+                            "LONG": "5"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Elijah Moore",
+                        "player_id": "4372414",
+                        "position": null,
+                        "statistics": {
+                            "CAR": "1",
+                            "YDS": "-2",
+                            "AVG": "-2.0",
+                            "TD": "0",
+                            "LONG": "-2"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "DeVonta Smith",
+                        "player_id": "4241478",
+                        "position": null,
+                        "statistics": {
+                            "REC": "3",
+                            "YDS": "44",
+                            "AVG": "14.7",
+                            "TD": "0",
+                            "LONG": "31",
+                            "TGTS": "7"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Dallas Goedert",
+                        "player_id": "3121023",
+                        "position": null,
+                        "statistics": {
+                            "REC": "3",
+                            "YDS": "39",
+                            "AVG": "13.0",
+                            "TD": "0",
+                            "LONG": "18",
+                            "TGTS": "3"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Makai Lemon",
+                        "player_id": "4870795",
+                        "position": null,
+                        "statistics": {
+                            "REC": "4",
+                            "YDS": "34",
+                            "AVG": "8.5",
+                            "TD": "0",
+                            "LONG": "19",
+                            "TGTS": "7"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "AJ Dillon",
+                        "player_id": "4239934",
+                        "position": null,
+                        "statistics": {
+                            "REC": "2",
+                            "YDS": "14",
+                            "AVG": "7.0",
+                            "TD": "0",
+                            "LONG": "12",
+                            "TGTS": "4"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Eli Stowers",
+                        "player_id": "4431574",
+                        "position": null,
+                        "statistics": {
+                            "REC": "0",
+                            "YDS": "0",
+                            "AVG": "0.0",
+                            "TD": "0",
+                            "LONG": "0",
+                            "TGTS": "1"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Tank Bigsby",
+                        "player_id": "4429013",
+                        "position": null,
+                        "statistics": {
+                            "REC": "2",
+                            "YDS": "-12",
+                            "AVG": "-6.0",
+                            "TD": "0",
+                            "LONG": "-6",
+                            "TGTS": "2"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Britain Covey",
+                        "player_id": "3926231",
+                        "position": null,
+                        "statistics": {
+                            "FUM": "1",
+                            "LOST": "1",
+                            "REC": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Andrew Mukuba",
+                        "player_id": "4602197",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "10",
+                            "SOLO": "5",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Smael Mondon Jr.",
+                        "player_id": "4431573",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "10",
+                            "SOLO": "4",
+                            "SACKS": "0",
+                            "TFL": "1",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Cooper DeJean",
+                        "player_id": "4682618",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "10",
+                            "SOLO": "4",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "1",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Mac McWilliams",
+                        "player_id": "4689651",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "6",
+                            "SOLO": "3",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Marcus Epps",
+                        "player_id": "3139368",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "5",
+                            "SOLO": "4",
+                            "SACKS": "0",
+                            "TFL": "1",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Jalen Carter",
+                        "player_id": "4685759",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "5",
+                            "SOLO": "4",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "1",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Arnold Ebiketie",
+                        "player_id": "4257591",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "5",
+                            "SOLO": "2",
+                            "SACKS": "0",
+                            "TFL": "1",
+                            "PD": "0",
+                            "QB HTS": "1",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Jihaad Campbell",
+                        "player_id": "4685287",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "5",
+                            "SOLO": "2",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "1",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Moro Ojomo",
+                        "player_id": "4362116",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "3",
+                            "SOLO": "1",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "1",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Gabe Hall",
+                        "player_id": "4429731",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "3",
+                            "SOLO": "1",
+                            "SACKS": "0",
+                            "TFL": "1",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Kelee Ringo",
+                        "player_id": "4428992",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "2",
+                            "SOLO": "2",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Jeremiah Trotter Jr.",
+                        "player_id": "4432777",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "2",
+                            "SOLO": "1",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Quinyon Mitchell",
+                        "player_id": "4686273",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "2",
+                            "SOLO": "1",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Nolan Smith Jr.",
+                        "player_id": "4426331",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "2",
+                            "SOLO": "0",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "1",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Keyshawn James-Newby",
+                        "player_id": "5165139",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "2",
+                            "SOLO": "0",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Kenny Moore II",
+                        "player_id": "4218312",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "1",
+                            "SOLO": "1",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "AJ Dillon",
+                        "player_id": "4239934",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "1",
+                            "SOLO": "1",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Ty Robinson",
+                        "player_id": "4569586",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "1",
+                            "SOLO": "1",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Carson Steele",
+                        "player_id": "4714365",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "1",
+                            "SOLO": "1",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Michael Carter II",
+                        "player_id": "4240456",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "1",
+                            "SOLO": "0",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "A.J. Epenesa",
+                        "player_id": "4240585",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "1",
+                            "SOLO": "0",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Mason Reiger",
+                        "player_id": "4691903",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "1",
+                            "SOLO": "0",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Cole Wisniewski",
+                        "player_id": "4693345",
+                        "position": null,
+                        "statistics": {
+                            "TOT": "1",
+                            "SOLO": "0",
+                            "SACKS": "0",
+                            "TFL": "0",
+                            "PD": "0",
+                            "QB HTS": "0",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Britain Covey",
+                        "player_id": "3926231",
+                        "position": null,
+                        "statistics": {
+                            "NO": "2",
+                            "YDS": "44",
+                            "AVG": "22.0",
+                            "LONG": "25",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Britain Covey",
+                        "player_id": "3926231",
+                        "position": null,
+                        "statistics": {
+                            "NO": "4",
+                            "YDS": "51",
+                            "AVG": "12.8",
+                            "LONG": "16",
+                            "TD": "0"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Jake Elliott",
+                        "player_id": "3050478",
+                        "position": null,
+                        "statistics": {
+                            "FG": "2/2",
+                            "PCT": "100.0",
+                            "LONG": "45",
+                            "XP": "1/1",
+                            "PTS": "7"
+                        }
+                    },
+                    {
+                        "team": "Philadelphia Eagles",
+                        "player": "Braden Mann",
+                        "player_id": "4035239",
+                        "position": null,
+                        "statistics": {
+                            "NO": "8",
+                            "YDS": "408",
+                            "AVG": "51.0",
+                            "TB": "0",
+                            "In 20": "4",
+                            "LONG": "62"
+                        }
+                    }
+                ]
             },
             {
                 "sport": "NFL",
@@ -2823,7 +4362,7 @@
                     ]
                 }
             ],
-            "last_updated": "2026-12-24T17:32:55.414413+00:00"
+            "last_updated": "2026-12-25T17:29:34.885768+00:00"
         },
         "NFL": {
             "sport": "NFL",
@@ -3075,26 +4614,26 @@
                             "team_id": "34",
                             "stats": {
                                 "clincher": "e",
-                                "differential": "+28",
-                                "gamesBehind": "7",
+                                "differential": "+32",
+                                "gamesBehind": "6.5",
                                 "losses": "9",
                                 "playoffSeed": "9",
-                                "pointDifferential": "+28",
-                                "pointsAgainst": "296",
-                                "pointsFor": "324",
-                                "streak": "L3",
+                                "pointDifferential": "+32",
+                                "pointsAgainst": "309",
+                                "pointsFor": "341",
+                                "streak": "W1",
                                 "ties": "0",
-                                "winPercent": ".357",
-                                "wins": "5",
+                                "winPercent": ".400",
+                                "wins": "6",
                                 "divisionLosses": "2",
                                 "divisionRecord": "3-2",
                                 "divisionTies": "0.000",
                                 "divisionWins": "3.000",
                                 "eliminatedDate": "2026-12-21",
                                 "lockedDivRank": "0",
-                                "overall": "5-9",
+                                "overall": "6-9",
                                 "Home": "2-5",
-                                "Road": "3-4",
+                                "Road": "4-4",
                                 "vs. Div.": "3-2",
                                 "vs. Conf.": "5-6"
                             },
@@ -3779,16 +5318,16 @@
                             "team_id": "21",
                             "stats": {
                                 "clincher": "e",
-                                "differential": "-105",
-                                "gamesBehind": "9",
-                                "losses": "10",
+                                "differential": "-109",
+                                "gamesBehind": "9.5",
+                                "losses": "11",
                                 "playoffSeed": "16",
-                                "pointDifferential": "-105",
-                                "pointsAgainst": "366",
-                                "pointsFor": "261",
-                                "streak": "L3",
+                                "pointDifferential": "-109",
+                                "pointsAgainst": "383",
+                                "pointsFor": "274",
+                                "streak": "L4",
                                 "ties": "0",
-                                "winPercent": ".286",
+                                "winPercent": ".267",
                                 "wins": "4",
                                 "divisionLosses": "3",
                                 "divisionRecord": "2-3",
@@ -3796,8 +5335,8 @@
                                 "divisionWins": "2.000",
                                 "eliminatedDate": "2026-12-19",
                                 "lockedDivRank": "0",
-                                "overall": "4-10",
-                                "Home": "2-6",
+                                "overall": "4-11",
+                                "Home": "2-7",
                                 "Road": "2-4",
                                 "vs. Div.": "2-3",
                                 "vs. Conf.": "2-8"
@@ -3807,7 +5346,7 @@
                     ]
                 }
             ],
-            "last_updated": "2026-12-24T17:32:57.844033+00:00"
+            "last_updated": "2026-12-25T17:29:39.243815+00:00"
         },
         "NHL": {
             "sport": "NHL",
@@ -4911,7 +6450,7 @@
                     ]
                 }
             ],
-            "last_updated": "2026-12-24T17:32:59.556114+00:00"
+            "last_updated": "2026-12-25T17:29:41.842689+00:00"
         }
     }
 }
