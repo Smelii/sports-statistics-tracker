@@ -630604,7 +630604,7 @@
                         "TD": "2",
                         "INT": "0",
                         "SACKS": "0-0",
-                        "QBR": "49.0",
+                        "QBR": "48.9",
                         "RTG": "90.5"
                     }
                 },
@@ -631173,7 +631173,7 @@
                         "TD": "0",
                         "INT": "0",
                         "SACKS": "3-18",
-                        "QBR": "21.2",
+                        "QBR": "21.1",
                         "RTG": "66.0"
                     }
                 },
@@ -631793,7 +631793,7 @@
                         "TD": "2",
                         "INT": "2",
                         "SACKS": "2-15",
-                        "QBR": "67.2",
+                        "QBR": "67.1",
                         "RTG": "75.3"
                     }
                 },
@@ -632358,7 +632358,7 @@
                         "TD": "1",
                         "INT": "0",
                         "SACKS": "3-13",
-                        "QBR": "37.6",
+                        "QBR": "37.5",
                         "RTG": "82.4"
                     }
                 },
@@ -632906,7 +632906,7 @@
                         "TD": "3",
                         "INT": "0",
                         "SACKS": "4-11",
-                        "QBR": "81.5",
+                        "QBR": "81.4",
                         "RTG": "114.4"
                     }
                 },
@@ -633526,7 +633526,7 @@
                         "TD": "1",
                         "INT": "0",
                         "SACKS": "0-0",
-                        "QBR": "57.0",
+                        "QBR": "56.9",
                         "RTG": "88.2"
                     }
                 },
@@ -634208,7 +634208,7 @@
                         "TD": "0",
                         "INT": "2",
                         "SACKS": "0-0",
-                        "QBR": "48.8",
+                        "QBR": "48.7",
                         "RTG": "49.9"
                     }
                 },
@@ -634785,7 +634785,7 @@
                         "TD": "1",
                         "INT": "0",
                         "SACKS": "1-1",
-                        "QBR": "69.8",
+                        "QBR": "69.7",
                         "RTG": "112.5"
                     }
                 },
@@ -635354,24 +635354,24 @@
             "game_id": "401873145",
             "game": "Cincinnati Bengals at Indianapolis Colts",
             "date": "2026-12-26T21:30Z",
-            "status": "Sat, December 26th at 4:30 PM EST",
+            "status": "Final",
             "teams": [
                 {
                     "team": "Indianapolis Colts",
-                    "score": "0",
+                    "score": "23",
                     "winner": false,
                     "home_away": "home",
                     "record": [
                         {
                             "name": "overall",
-                            "abbreviation": "Any",
+                            "abbreviation": "Game",
                             "type": "total",
-                            "summary": "4-10"
+                            "summary": "4-11"
                         },
                         {
                             "name": "Home",
                             "type": "home",
-                            "summary": "2-4"
+                            "summary": "2-5"
                         },
                         {
                             "name": "Road",
@@ -635382,15 +635382,15 @@
                 },
                 {
                     "team": "Cincinnati Bengals",
-                    "score": "0",
-                    "winner": false,
+                    "score": "41",
+                    "winner": true,
                     "home_away": "away",
                     "record": [
                         {
                             "name": "overall",
-                            "abbreviation": "Any",
+                            "abbreviation": "Game",
                             "type": "total",
-                            "summary": "9-5"
+                            "summary": "10-5"
                         },
                         {
                             "name": "Home",
@@ -635400,36 +635400,1353 @@
                         {
                             "name": "Road",
                             "type": "road",
-                            "summary": "4-4"
+                            "summary": "5-4"
                         }
                     ]
                 }
             ],
-            "players": []
+            "players": [
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Joe Burrow",
+                    "player_id": "3915511",
+                    "position": null,
+                    "statistics": {
+                        "C/ATT": "17/23",
+                        "YDS": "117",
+                        "AVG": "5.1",
+                        "TD": "4",
+                        "INT": "0",
+                        "SACKS": "1-14",
+                        "QBR": "66.7",
+                        "RTG": "124.5"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Joe Flacco",
+                    "player_id": "11252",
+                    "position": null,
+                    "statistics": {
+                        "C/ATT": "1/1",
+                        "YDS": "7",
+                        "AVG": "7.0",
+                        "TD": "0",
+                        "INT": "0",
+                        "SACKS": "0-0",
+                        "QBR": "89.3",
+                        "RTG": "95.8"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Samaje Perine",
+                    "player_id": "3116389",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "20",
+                        "YDS": "137",
+                        "AVG": "6.9",
+                        "TD": "1",
+                        "LONG": "58"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Tahj Brooks",
+                    "player_id": "4429299",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "4",
+                        "YDS": "19",
+                        "AVG": "4.8",
+                        "TD": "0",
+                        "LONG": "7"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Kendall Milton",
+                    "player_id": "4429012",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "4",
+                        "YDS": "17",
+                        "AVG": "4.3",
+                        "TD": "0",
+                        "LONG": "6"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Joe Burrow",
+                    "player_id": "3915511",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "8",
+                        "AVG": "8.0",
+                        "TD": "0",
+                        "LONG": "8"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Joe Flacco",
+                    "player_id": "11252",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "2",
+                        "YDS": "4",
+                        "AVG": "2.0",
+                        "TD": "0",
+                        "LONG": "5"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Dohnte Meyers",
+                    "player_id": "4384852",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "3",
+                        "AVG": "3.0",
+                        "TD": "0",
+                        "LONG": "3"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Cam Grandy",
+                    "player_id": "4700712",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "1",
+                        "AVG": "1.0",
+                        "TD": "0",
+                        "LONG": "1"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Ja'Marr Chase",
+                    "player_id": "4362628",
+                    "position": null,
+                    "statistics": {
+                        "REC": "5",
+                        "YDS": "30",
+                        "AVG": "6.0",
+                        "TD": "1",
+                        "LONG": "11",
+                        "TGTS": "5"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Samaje Perine",
+                    "player_id": "3116389",
+                    "position": null,
+                    "statistics": {
+                        "REC": "3",
+                        "YDS": "29",
+                        "AVG": "9.7",
+                        "TD": "1",
+                        "LONG": "25",
+                        "TGTS": "4"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Drew Sample",
+                    "player_id": "3127310",
+                    "position": null,
+                    "statistics": {
+                        "REC": "2",
+                        "YDS": "20",
+                        "AVG": "10.0",
+                        "TD": "0",
+                        "LONG": "12",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Jack Endries",
+                    "player_id": "5085189",
+                    "position": null,
+                    "statistics": {
+                        "REC": "2",
+                        "YDS": "12",
+                        "AVG": "6.0",
+                        "TD": "0",
+                        "LONG": "9",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Mike Gesicki",
+                    "player_id": "3116164",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "11",
+                        "AVG": "11.0",
+                        "TD": "1",
+                        "LONG": "11",
+                        "TGTS": "3"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Kendall Milton",
+                    "player_id": "4429012",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "7",
+                        "AVG": "7.0",
+                        "TD": "0",
+                        "LONG": "7",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Tahj Brooks",
+                    "player_id": "4429299",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "6",
+                        "AVG": "6.0",
+                        "TD": "0",
+                        "LONG": "6",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Mitchell Tinsley",
+                    "player_id": "4690070",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "4",
+                        "AVG": "4.0",
+                        "TD": "0",
+                        "LONG": "4",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Tee Higgins",
+                    "player_id": "4239993",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "3",
+                        "AVG": "3.0",
+                        "TD": "1",
+                        "LONG": "3",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Dohnte Meyers",
+                    "player_id": "4384852",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "2",
+                        "AVG": "2.0",
+                        "TD": "0",
+                        "LONG": "2",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Dax Hill",
+                    "player_id": "4426422",
+                    "position": null,
+                    "statistics": {
+                        "FUM": "0",
+                        "LOST": "0",
+                        "REC": "1"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Bryan Cook",
+                    "player_id": "4247726",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "10",
+                        "SOLO": "9",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Barrett Carter",
+                    "player_id": "4431519",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "7",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Josh Newton",
+                    "player_id": "4365319",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "5",
+                        "SACKS": "1",
+                        "TFL": "2",
+                        "PD": "1",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "PJ Jules",
+                    "player_id": "4429946",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Dexter Lawrence II",
+                    "player_id": "4035483",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "4",
+                        "SOLO": "4",
+                        "SACKS": "0",
+                        "TFL": "2",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Joe Giles-Harris",
+                    "player_id": "3917797",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "4",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Demetrius Knight Jr.",
+                    "player_id": "4427729",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "4",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Russ Yeast",
+                    "player_id": "4240071",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Isaiah Foskey",
+                    "player_id": "4426457",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Dax Hill",
+                    "player_id": "4426422",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Myles Murphy",
+                    "player_id": "4428985",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Jack Kiser",
+                    "player_id": "4427716",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Jordan Battle",
+                    "player_id": "4567098",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "4",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "DJ Turner II",
+                    "player_id": "4572036",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "B.J. Hill",
+                    "player_id": "3116748",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Boye Mafe",
+                    "player_id": "4240754",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "DJ Ivey",
+                    "player_id": "4362502",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Shemar Stewart",
+                    "player_id": "4685562",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Oren Burks",
+                    "player_id": "3051746",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Jonathan Allen",
+                    "player_id": "3054840",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "T.J. Slaton Jr.",
+                    "player_id": "4240612",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Kris Jenkins Jr.",
+                    "player_id": "4432301",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "0",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Jordan Battle",
+                    "player_id": "4567098",
+                    "position": null,
+                    "statistics": {
+                        "INT": "2",
+                        "YDS": "4",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Bryan Cook",
+                    "player_id": "4247726",
+                    "position": null,
+                    "statistics": {
+                        "INT": "1",
+                        "YDS": "18",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "DJ Turner II",
+                    "player_id": "4572036",
+                    "position": null,
+                    "statistics": {
+                        "INT": "1",
+                        "YDS": "15",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Dohnte Meyers",
+                    "player_id": "4384852",
+                    "position": null,
+                    "statistics": {
+                        "NO": "2",
+                        "YDS": "76",
+                        "AVG": "38.0",
+                        "LONG": "49",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Dohnte Meyers",
+                    "player_id": "4384852",
+                    "position": null,
+                    "statistics": {
+                        "NO": "1",
+                        "YDS": "17",
+                        "AVG": "17.0",
+                        "LONG": "17",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Evan McPherson",
+                    "player_id": "4360234",
+                    "position": null,
+                    "statistics": {
+                        "FG": "2/2",
+                        "PCT": "100.0",
+                        "LONG": "56",
+                        "XP": "5/5",
+                        "PTS": "11"
+                    }
+                },
+                {
+                    "team": "Cincinnati Bengals",
+                    "player": "Ryan Rehkow",
+                    "player_id": "4608820",
+                    "position": null,
+                    "statistics": {
+                        "NO": "3",
+                        "YDS": "152",
+                        "AVG": "50.7",
+                        "TB": "0",
+                        "In 20": "1",
+                        "LONG": "62"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Anthony Richardson Sr.",
+                    "player_id": "4429084",
+                    "position": null,
+                    "statistics": {
+                        "C/ATT": "18/33",
+                        "YDS": "203",
+                        "AVG": "6.2",
+                        "TD": "1",
+                        "INT": "4",
+                        "SACKS": "1-5",
+                        "QBR": "14.5",
+                        "RTG": "43.7"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Riley Leonard",
+                    "player_id": "4683423",
+                    "position": null,
+                    "statistics": {
+                        "C/ATT": "1/2",
+                        "YDS": "12",
+                        "AVG": "6.0",
+                        "TD": "0",
+                        "INT": "0",
+                        "SACKS": "0-0",
+                        "QBR": "87.1",
+                        "RTG": "68.8"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Anthony Richardson Sr.",
+                    "player_id": "4429084",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "10",
+                        "YDS": "83",
+                        "AVG": "8.3",
+                        "TD": "1",
+                        "LONG": "20"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Jonathan Taylor",
+                    "player_id": "4242335",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "13",
+                        "YDS": "62",
+                        "AVG": "4.8",
+                        "TD": "1",
+                        "LONG": "13"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Seth McGowan",
+                    "player_id": "4686468",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "5",
+                        "YDS": "21",
+                        "AVG": "4.2",
+                        "TD": "0",
+                        "LONG": "10"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Ashton Dulin",
+                    "player_id": "4061956",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "7",
+                        "AVG": "7.0",
+                        "TD": "0",
+                        "LONG": "7"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Tyler Warren",
+                    "player_id": "4431459",
+                    "position": null,
+                    "statistics": {
+                        "REC": "7",
+                        "YDS": "83",
+                        "AVG": "11.9",
+                        "TD": "1",
+                        "LONG": "24",
+                        "TGTS": "10"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Anthony Gould",
+                    "player_id": "4429684",
+                    "position": null,
+                    "statistics": {
+                        "REC": "5",
+                        "YDS": "53",
+                        "AVG": "10.6",
+                        "TD": "0",
+                        "LONG": "25",
+                        "TGTS": "7"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Laquon Treadwell",
+                    "player_id": "3051889",
+                    "position": null,
+                    "statistics": {
+                        "REC": "2",
+                        "YDS": "33",
+                        "AVG": "16.5",
+                        "TD": "0",
+                        "LONG": "18",
+                        "TGTS": "3"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Ashton Dulin",
+                    "player_id": "4061956",
+                    "position": null,
+                    "statistics": {
+                        "REC": "2",
+                        "YDS": "23",
+                        "AVG": "11.5",
+                        "TD": "0",
+                        "LONG": "16",
+                        "TGTS": "5"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Deion Burks",
+                    "player_id": "4683151",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "10",
+                        "AVG": "10.0",
+                        "TD": "0",
+                        "LONG": "10",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Seth McGowan",
+                    "player_id": "4686468",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "10",
+                        "AVG": "10.0",
+                        "TD": "0",
+                        "LONG": "10",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Jonathan Taylor",
+                    "player_id": "4242335",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "3",
+                        "AVG": "3.0",
+                        "TD": "0",
+                        "LONG": "3",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Quez Watkins",
+                    "player_id": "4050373",
+                    "position": null,
+                    "statistics": {
+                        "REC": "0",
+                        "YDS": "0",
+                        "AVG": "0.0",
+                        "TD": "0",
+                        "LONG": "0",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Drew Ogletree",
+                    "player_id": "4722908",
+                    "position": null,
+                    "statistics": {
+                        "REC": "0",
+                        "YDS": "0",
+                        "AVG": "0.0",
+                        "TD": "0",
+                        "LONG": "0",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Anthony Richardson Sr.",
+                    "player_id": "4429084",
+                    "position": null,
+                    "statistics": {
+                        "FUM": "1",
+                        "LOST": "1",
+                        "REC": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Jonathan Taylor",
+                    "player_id": "4242335",
+                    "position": null,
+                    "statistics": {
+                        "FUM": "1",
+                        "LOST": "0",
+                        "REC": "1"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "West Weeks",
+                    "player_id": "4587724",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "11",
+                        "SOLO": "4",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Bryce Boettcher",
+                    "player_id": "5088571",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "10",
+                        "SOLO": "5",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "A.J. Haulcy",
+                    "player_id": "4905664",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "9",
+                        "SOLO": "5",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Cam Taylor-Britt",
+                    "player_id": "4361196",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Tim Smith",
+                    "player_id": "4692033",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Jaylahn Tuimoloau",
+                    "player_id": "4566154",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "4",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Anthony Gould",
+                    "player_id": "4429684",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Adetomiwa Adebawore",
+                    "player_id": "4427635",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "2",
+                        "SACKS": "1",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "2",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Jonathan Owens",
+                    "player_id": "4331768",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Kevin Givens",
+                    "player_id": "3929641",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Cam Bynum",
+                    "player_id": "4035861",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Hunter Wohler",
+                    "player_id": "4432789",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Charvarius Ward",
+                    "player_id": "4037361",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Akeem Davis-Gaither",
+                    "player_id": "3917142",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Kenneth Harris",
+                    "player_id": "4685970",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Laiatu Latu",
+                    "player_id": "4426473",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Tyler Warren",
+                    "player_id": "4431459",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Johnathan Edwards",
+                    "player_id": "4695991",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Drew Ogletree",
+                    "player_id": "4722908",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Jalen Travis",
+                    "player_id": "4892240",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Tahj Chambers",
+                    "player_id": "4692638",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Ashton Dulin",
+                    "player_id": "4061956",
+                    "position": null,
+                    "statistics": {
+                        "NO": "4",
+                        "YDS": "103",
+                        "AVG": "25.8",
+                        "LONG": "33",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Anthony Gould",
+                    "player_id": "4429684",
+                    "position": null,
+                    "statistics": {
+                        "NO": "2",
+                        "YDS": "43",
+                        "AVG": "21.5",
+                        "LONG": "25",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Seth McGowan",
+                    "player_id": "4686468",
+                    "position": null,
+                    "statistics": {
+                        "NO": "1",
+                        "YDS": "27",
+                        "AVG": "27.0",
+                        "LONG": "27",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Anthony Gould",
+                    "player_id": "4429684",
+                    "position": null,
+                    "statistics": {
+                        "NO": "2",
+                        "YDS": "28",
+                        "AVG": "14.0",
+                        "LONG": "16",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Spencer Shrader",
+                    "player_id": "4571557",
+                    "position": null,
+                    "statistics": {
+                        "FG": "1/1",
+                        "PCT": "100.0",
+                        "LONG": "31",
+                        "XP": "2/3",
+                        "PTS": "5"
+                    }
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "player": "Rigoberto Sanchez",
+                    "player_id": "3914922",
+                    "position": null,
+                    "statistics": {
+                        "NO": "1",
+                        "YDS": "55",
+                        "AVG": "55.0",
+                        "TB": "0",
+                        "In 20": "0",
+                        "LONG": "55"
+                    }
+                }
+            ]
         },
         "NFL_401873147": {
             "sport": "NFL",
             "game_id": "401873147",
             "game": "Washington Commanders at Minnesota Vikings",
             "date": "2026-12-27T01:00Z",
-            "status": "Sat, December 26th at 8:00 PM EST",
+            "status": "Final",
             "teams": [
                 {
                     "team": "Minnesota Vikings",
-                    "score": "0",
+                    "score": "10",
                     "winner": false,
                     "home_away": "home",
                     "record": [
                         {
                             "name": "overall",
-                            "abbreviation": "Any",
+                            "abbreviation": "Game",
                             "type": "total",
-                            "summary": "10-4"
+                            "summary": "10-5"
                         },
                         {
                             "name": "Home",
                             "type": "home",
-                            "summary": "5-2"
+                            "summary": "5-3"
                         },
                         {
                             "name": "Road",
@@ -635440,15 +636757,15 @@
                 },
                 {
                     "team": "Washington Commanders",
-                    "score": "0",
-                    "winner": false,
+                    "score": "17",
+                    "winner": true,
                     "home_away": "away",
                     "record": [
                         {
                             "name": "overall",
-                            "abbreviation": "Any",
+                            "abbreviation": "Game",
                             "type": "total",
-                            "summary": "6-7-1"
+                            "summary": "7-7-1"
                         },
                         {
                             "name": "Home",
@@ -635458,12 +636775,1108 @@
                         {
                             "name": "Road",
                             "type": "road",
-                            "summary": "2-4"
+                            "summary": "3-4"
                         }
                     ]
                 }
             ],
-            "players": []
+            "players": [
+                {
+                    "team": "Washington Commanders",
+                    "player": "Jayden Daniels",
+                    "player_id": "4426348",
+                    "position": null,
+                    "statistics": {
+                        "C/ATT": "13/19",
+                        "YDS": "218",
+                        "AVG": "11.5",
+                        "TD": "1",
+                        "INT": "0",
+                        "SACKS": "4-26",
+                        "QBR": "64.1",
+                        "RTG": "124.5"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Jacory Croskey-Merritt",
+                    "player_id": "4575131",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "23",
+                        "YDS": "128",
+                        "AVG": "5.6",
+                        "TD": "1",
+                        "LONG": "23"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Austin Ekeler",
+                    "player_id": "3068267",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "6",
+                        "YDS": "9",
+                        "AVG": "1.5",
+                        "TD": "0",
+                        "LONG": "8"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Jayden Daniels",
+                    "player_id": "4426348",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "4",
+                        "YDS": "7",
+                        "AVG": "1.8",
+                        "TD": "0",
+                        "LONG": "6"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Antonio Williams",
+                    "player_id": "5081432",
+                    "position": null,
+                    "statistics": {
+                        "REC": "5",
+                        "YDS": "103",
+                        "AVG": "20.6",
+                        "TD": "1",
+                        "LONG": "47",
+                        "TGTS": "6"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Ben Sinnott",
+                    "player_id": "4690923",
+                    "position": null,
+                    "statistics": {
+                        "REC": "2",
+                        "YDS": "30",
+                        "AVG": "15.0",
+                        "TD": "0",
+                        "LONG": "19",
+                        "TGTS": "3"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Chig Okonkwo",
+                    "player_id": "4360635",
+                    "position": null,
+                    "statistics": {
+                        "REC": "2",
+                        "YDS": "26",
+                        "AVG": "13.0",
+                        "TD": "0",
+                        "LONG": "13",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Rachaad White",
+                    "player_id": "4697815",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "22",
+                        "AVG": "22.0",
+                        "TD": "0",
+                        "LONG": "22",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Austin Ekeler",
+                    "player_id": "3068267",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "16",
+                        "AVG": "16.0",
+                        "TD": "0",
+                        "LONG": "16",
+                        "TGTS": "3"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Jacory Croskey-Merritt",
+                    "player_id": "4575131",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "14",
+                        "AVG": "14.0",
+                        "TD": "0",
+                        "LONG": "14",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Stefon Diggs",
+                    "player_id": "2976212",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "7",
+                        "AVG": "7.0",
+                        "TD": "0",
+                        "LONG": "7",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Daniel Ekuale",
+                    "player_id": "3052059",
+                    "position": null,
+                    "statistics": {
+                        "FUM": "0",
+                        "LOST": "0",
+                        "REC": "1"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Nick Cross",
+                    "player_id": "4426403",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "10",
+                        "SOLO": "8",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Sonny Styles",
+                    "player_id": "5081807",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "9",
+                        "SOLO": "4",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Jeremy Reaves",
+                    "player_id": "3125248",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "8",
+                        "SOLO": "6",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Amik Robertson",
+                    "player_id": "4239694",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "7",
+                        "SOLO": "7",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Frankie Luvu",
+                    "player_id": "3127273",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "7",
+                        "SOLO": "3",
+                        "SACKS": "1",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "2",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Rasul Douglas",
+                    "player_id": "3943270",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "6",
+                        "SOLO": "4",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Shy Tuttle",
+                    "player_id": "3886601",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "4",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Odafe Oweh",
+                    "player_id": "4361422",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "2",
+                        "SACKS": "1",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "4",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Jordan Magee",
+                    "player_id": "4568617",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "3",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Joshua Josephs",
+                    "player_id": "5081392",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Tim Settle",
+                    "player_id": "3929956",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "K'Lavon Chaisson",
+                    "player_id": "4242205",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Deatrich Wise Jr.",
+                    "player_id": "2980080",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Colson Yankoff",
+                    "player_id": "4361088",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Daniel Ekuale",
+                    "player_id": "3052059",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Dorance Armstrong",
+                    "player_id": "3928979",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "2",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Mike Sainristil",
+                    "player_id": "4428414",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Trey Amos",
+                    "player_id": "4574689",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Jer'Zhan Newton",
+                    "player_id": "4430560",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "0",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "K'Lavon Chaisson",
+                    "player_id": "4242205",
+                    "position": null,
+                    "statistics": {
+                        "INT": "1",
+                        "YDS": "2",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Rachaad White",
+                    "player_id": "4697815",
+                    "position": null,
+                    "statistics": {
+                        "NO": "3",
+                        "YDS": "85",
+                        "AVG": "28.3",
+                        "LONG": "39",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Nick DeGennaro",
+                    "player_id": "4692796",
+                    "position": null,
+                    "statistics": {
+                        "NO": "2",
+                        "YDS": "13",
+                        "AVG": "6.5",
+                        "LONG": "7",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Riley Patterson",
+                    "player_id": "4243371",
+                    "position": null,
+                    "statistics": {
+                        "FG": "1/2",
+                        "PCT": "50.0",
+                        "LONG": "33",
+                        "XP": "2/2",
+                        "PTS": "5"
+                    }
+                },
+                {
+                    "team": "Washington Commanders",
+                    "player": "Tress Way",
+                    "player_id": "16166",
+                    "position": null,
+                    "statistics": {
+                        "NO": "5",
+                        "YDS": "267",
+                        "AVG": "53.4",
+                        "TB": "0",
+                        "In 20": "4",
+                        "LONG": "70"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Kirk Cousins",
+                    "player_id": "14880",
+                    "position": null,
+                    "statistics": {
+                        "C/ATT": "27/36",
+                        "YDS": "231",
+                        "AVG": "6.4",
+                        "TD": "0",
+                        "INT": "1",
+                        "SACKS": "2-20",
+                        "QBR": "47.6",
+                        "RTG": "79.7"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Aaron Jones Sr.",
+                    "player_id": "3042519",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "13",
+                        "YDS": "71",
+                        "AVG": "5.5",
+                        "TD": "0",
+                        "LONG": "16"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Jordan Mason",
+                    "player_id": "4360569",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "10",
+                        "YDS": "52",
+                        "AVG": "5.2",
+                        "TD": "0",
+                        "LONG": "16"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Myles Price",
+                    "player_id": "4430656",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "2",
+                        "AVG": "2.0",
+                        "TD": "0",
+                        "LONG": "2"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Kirk Cousins",
+                    "player_id": "14880",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "1",
+                        "AVG": "1.0",
+                        "TD": "1",
+                        "LONG": "1"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Jordan Addison",
+                    "player_id": "4429205",
+                    "position": null,
+                    "statistics": {
+                        "CAR": "1",
+                        "YDS": "-2",
+                        "AVG": "-2.0",
+                        "TD": "0",
+                        "LONG": "-2"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Justin Jefferson",
+                    "player_id": "4262921",
+                    "position": null,
+                    "statistics": {
+                        "REC": "6",
+                        "YDS": "59",
+                        "AVG": "9.8",
+                        "TD": "0",
+                        "LONG": "15",
+                        "TGTS": "10"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "T.J. Hockenson",
+                    "player_id": "4036133",
+                    "position": null,
+                    "statistics": {
+                        "REC": "6",
+                        "YDS": "54",
+                        "AVG": "9.0",
+                        "TD": "0",
+                        "LONG": "23",
+                        "TGTS": "9"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Aaron Jones Sr.",
+                    "player_id": "3042519",
+                    "position": null,
+                    "statistics": {
+                        "REC": "3",
+                        "YDS": "24",
+                        "AVG": "8.0",
+                        "TD": "0",
+                        "LONG": "11",
+                        "TGTS": "3"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Jordan Addison",
+                    "player_id": "4429205",
+                    "position": null,
+                    "statistics": {
+                        "REC": "5",
+                        "YDS": "24",
+                        "AVG": "4.8",
+                        "TD": "0",
+                        "LONG": "12",
+                        "TGTS": "7"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Myles Price",
+                    "player_id": "4430656",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "23",
+                        "AVG": "23.0",
+                        "TD": "0",
+                        "LONG": "23",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Cody White",
+                    "player_id": "4241983",
+                    "position": null,
+                    "statistics": {
+                        "REC": "2",
+                        "YDS": "23",
+                        "AVG": "11.5",
+                        "TD": "0",
+                        "LONG": "15",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Jordan Mason",
+                    "player_id": "4360569",
+                    "position": null,
+                    "statistics": {
+                        "REC": "2",
+                        "YDS": "13",
+                        "AVG": "6.5",
+                        "TD": "0",
+                        "LONG": "8",
+                        "TGTS": "2"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "DeeJay Dallas",
+                    "player_id": "4240631",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "9",
+                        "AVG": "9.0",
+                        "TD": "0",
+                        "LONG": "9",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Tai Felton",
+                    "player_id": "4565185",
+                    "position": null,
+                    "statistics": {
+                        "REC": "1",
+                        "YDS": "2",
+                        "AVG": "2.0",
+                        "TD": "0",
+                        "LONG": "2",
+                        "TGTS": "1"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "T.J. Hockenson",
+                    "player_id": "4036133",
+                    "position": null,
+                    "statistics": {
+                        "FUM": "1",
+                        "LOST": "1",
+                        "REC": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Tai Felton",
+                    "player_id": "4565185",
+                    "position": null,
+                    "statistics": {
+                        "FUM": "1",
+                        "LOST": "0",
+                        "REC": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Blake Cashman",
+                    "player_id": "3728281",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "13",
+                        "SOLO": "9",
+                        "SACKS": "0",
+                        "TFL": "2",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Eric Wilson",
+                    "player_id": "3056916",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "6",
+                        "SOLO": "5",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Harrison Smith",
+                    "player_id": "14945",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "6",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Isaiah Rodgers",
+                    "player_id": "4044540",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "4",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "1",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Ivan Pace Jr.",
+                    "player_id": "4430280",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "3",
+                        "SACKS": "1",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Byron Murphy Jr.",
+                    "player_id": "4038999",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Joshua Metellus",
+                    "player_id": "4046537",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "5",
+                        "SOLO": "3",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Jalen Redmond",
+                    "player_id": "4360277",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "2",
+                        "SACKS": "1",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Jihad Ward",
+                    "player_id": "3115914",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "2",
+                        "SACKS": "0",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Dallas Turner",
+                    "player_id": "4565190",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "1",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Tyrion Ingram-Dawkins",
+                    "player_id": "4629149",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "1",
+                        "TFL": "1",
+                        "PD": "0",
+                        "QB HTS": "1",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Elijah Williams",
+                    "player_id": "4696782",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Jake Golday",
+                    "player_id": "4877652",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Levi Drake Rodriguez",
+                    "player_id": "5093973",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "2",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "DeeJay Dallas",
+                    "player_id": "4240631",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Jordan Addison",
+                    "player_id": "4429205",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Charles Demmings",
+                    "player_id": "5091793",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "1",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Chaz Chambliss",
+                    "player_id": "4431520",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Ben Yurosek",
+                    "player_id": "4433959",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Zemaiah Vaughn",
+                    "player_id": "4695609",
+                    "position": null,
+                    "statistics": {
+                        "TOT": "1",
+                        "SOLO": "0",
+                        "SACKS": "0",
+                        "TFL": "0",
+                        "PD": "0",
+                        "QB HTS": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Myles Price",
+                    "player_id": "4430656",
+                    "position": null,
+                    "statistics": {
+                        "NO": "3",
+                        "YDS": "67",
+                        "AVG": "22.3",
+                        "LONG": "24",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Myles Price",
+                    "player_id": "4430656",
+                    "position": null,
+                    "statistics": {
+                        "NO": "2",
+                        "YDS": "0",
+                        "AVG": "0.0",
+                        "LONG": "0",
+                        "TD": "0"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Will Reichard",
+                    "player_id": "4567104",
+                    "position": null,
+                    "statistics": {
+                        "FG": "1/1",
+                        "PCT": "100.0",
+                        "LONG": "55",
+                        "XP": "1/1",
+                        "PTS": "4"
+                    }
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "player": "Brett Thorson",
+                    "player_id": "4799994",
+                    "position": null,
+                    "statistics": {
+                        "NO": "6",
+                        "YDS": "310",
+                        "AVG": "51.7",
+                        "TB": "0",
+                        "In 20": "2",
+                        "LONG": "63"
+                    }
+                }
+            ]
         },
         "NFL_401873146": {
             "sport": "NFL",
@@ -637888,7 +640301,1137 @@
                 }
             ],
             "players": []
+        },
+        "NBA_401910195": {
+            "sport": "NBA",
+            "game_id": "401910195",
+            "game": "Oklahoma City Thunder at Houston Rockets",
+            "date": "2026-12-27T20:30Z",
+            "status": "Sun, December 27th at 3:30 PM EST",
+            "teams": [
+                {
+                    "team": "Houston Rockets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "22-8"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "14-2"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-6"
+                        }
+                    ]
+                },
+                {
+                    "team": "Oklahoma City Thunder",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "17-14"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "9-9"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910196": {
+            "sport": "NBA",
+            "game_id": "401910196",
+            "game": "Washington Wizards at Cleveland Cavaliers",
+            "date": "2026-12-27T23:00Z",
+            "status": "Sun, December 27th at 6:00 PM EST",
+            "teams": [
+                {
+                    "team": "Cleveland Cavaliers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "14-17"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "9-8"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-9"
+                        }
+                    ]
+                },
+                {
+                    "team": "Washington Wizards",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "12-20"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-9"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-11"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910197": {
+            "sport": "NBA",
+            "game_id": "401910197",
+            "game": "Charlotte Hornets at Miami Heat",
+            "date": "2026-12-27T23:00Z",
+            "status": "Sun, December 27th at 6:00 PM EST",
+            "teams": [
+                {
+                    "team": "Miami Heat",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "20-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "13-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "7-7"
+                        }
+                    ]
+                },
+                {
+                    "team": "Charlotte Hornets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "12-18"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-9"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-9"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910198": {
+            "sport": "NBA",
+            "game_id": "401910198",
+            "game": "Brooklyn Nets at New York Knicks",
+            "date": "2026-12-27T23:00Z",
+            "status": "Sun, December 27th at 6:00 PM EST",
+            "teams": [
+                {
+                    "team": "New York Knicks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "15-16"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-8"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-8"
+                        }
+                    ]
+                },
+                {
+                    "team": "Brooklyn Nets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "12-19"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-11"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "7-8"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910199": {
+            "sport": "NBA",
+            "game_id": "401910199",
+            "game": "Milwaukee Bucks at Orlando Magic",
+            "date": "2026-12-27T23:00Z",
+            "status": "Sun, December 27th at 6:00 PM EST",
+            "teams": [
+                {
+                    "team": "Orlando Magic",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "16-14"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-9"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "12-5"
+                        }
+                    ]
+                },
+                {
+                    "team": "Milwaukee Bucks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "5-27"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-13"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-14"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910200": {
+            "sport": "NBA",
+            "game_id": "401910200",
+            "game": "Utah Jazz at Sacramento Kings",
+            "date": "2026-12-27T23:00Z",
+            "status": "Sun, December 27th at 6:00 PM EST",
+            "teams": [
+                {
+                    "team": "Sacramento Kings",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "4-25"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-14"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-11"
+                        }
+                    ]
+                },
+                {
+                    "team": "Utah Jazz",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "8-24"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "3-13"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-11"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910201": {
+            "sport": "NBA",
+            "game_id": "401910201",
+            "game": "Portland Trail Blazers at Detroit Pistons",
+            "date": "2026-12-28T00:00Z",
+            "status": "Sun, December 27th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Detroit Pistons",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "18-13"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "11-6"
+                        }
+                    ]
+                },
+                {
+                    "team": "Portland Trail Blazers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "17-14"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "10-8"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910202": {
+            "sport": "NBA",
+            "game_id": "401910202",
+            "game": "Atlanta Hawks at San Antonio Spurs",
+            "date": "2026-12-28T00:00Z",
+            "status": "Sun, December 27th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "San Antonio Spurs",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "27-6"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "12-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "15-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Atlanta Hawks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "18-12"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "10-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910203": {
+            "sport": "NBA",
+            "game_id": "401910203",
+            "game": "Indiana Pacers at Denver Nuggets",
+            "date": "2026-12-28T01:00Z",
+            "status": "Sun, December 27th at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Denver Nuggets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "17-12"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "11-6"
+                        }
+                    ]
+                },
+                {
+                    "team": "Indiana Pacers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "14-17"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-9"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910204": {
+            "sport": "NBA",
+            "game_id": "401910204",
+            "game": "Minnesota Timberwolves at Golden State Warriors",
+            "date": "2026-12-28T01:30Z",
+            "status": "Sun, December 27th at 8:30 PM EST",
+            "teams": [
+                {
+                    "team": "Golden State Warriors",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "15-16"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "10-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-12"
+                        }
+                    ]
+                },
+                {
+                    "team": "Minnesota Timberwolves",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "21-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "10-8"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "11-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910205": {
+            "sport": "NBA",
+            "game_id": "401910205",
+            "game": "Philadelphia 76ers at LA Clippers",
+            "date": "2026-12-28T02:00Z",
+            "status": "Sun, December 27th at 9:00 PM EST",
+            "teams": [
+                {
+                    "team": "LA Clippers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "6-24"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-10"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-14"
+                        }
+                    ]
+                },
+                {
+                    "team": "Philadelphia 76ers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "20-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "11-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "9-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910206": {
+            "sport": "NBA",
+            "game_id": "401910206",
+            "game": "Memphis Grizzlies at Los Angeles Lakers",
+            "date": "2026-12-28T02:00Z",
+            "status": "Sun, December 27th at 9:00 PM EST",
+            "teams": [
+                {
+                    "team": "Los Angeles Lakers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "23-8"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "10-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "13-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Memphis Grizzlies",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "22-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "9-8"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "13-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401893005": {
+            "sport": "NHL",
+            "game_id": "401893005",
+            "game": "Philadelphia Flyers at Chicago Blackhawks",
+            "date": "2026-12-27T20:00Z",
+            "status": "Sun, December 27th at 3:00 PM EST",
+            "teams": [
+                {
+                    "team": "Chicago Blackhawks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "13-21-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "8-9-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "5-12-1"
+                        }
+                    ]
+                },
+                {
+                    "team": "Philadelphia Flyers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "15-17-7"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-7-4"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-10-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401893007": {
+            "sport": "NHL",
+            "game_id": "401893007",
+            "game": "New York Rangers at St. Louis Blues",
+            "date": "2026-12-27T22:00Z",
+            "status": "Sun, December 27th at 5:00 PM EST",
+            "teams": [
+                {
+                    "team": "St. Louis Blues",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "21-14-4"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "12-6-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "9-8-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "New York Rangers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "19-16-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "13-6-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-10-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401893006": {
+            "sport": "NHL",
+            "game_id": "401893006",
+            "game": "Edmonton Oilers at Columbus Blue Jackets",
+            "date": "2026-12-27T23:00Z",
+            "status": "Sun, December 27th at 6:00 PM EST",
+            "teams": [
+                {
+                    "team": "Columbus Blue Jackets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "18-18-1"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "10-9-1"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "8-9-0"
+                        }
+                    ]
+                },
+                {
+                    "team": "Edmonton Oilers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "27-8-4"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "12-5-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "15-3-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401893008": {
+            "sport": "NHL",
+            "game_id": "401893008",
+            "game": "Dallas Stars at Montreal Canadiens",
+            "date": "2026-12-28T00:00Z",
+            "status": "Sun, December 27th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Montreal Canadiens",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "19-12-8"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "8-8-4"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "11-4-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Dallas Stars",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "22-12-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "13-7-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "9-5-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401893009": {
+            "sport": "NHL",
+            "game_id": "401893009",
+            "game": "Boston Bruins at New Jersey Devils",
+            "date": "2026-12-28T00:00Z",
+            "status": "Sun, December 27th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "New Jersey Devils",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "27-12-0"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "16-5-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "11-7-0"
+                        }
+                    ]
+                },
+                {
+                    "team": "Boston Bruins",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "20-17-1"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "13-10-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "7-7-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401893010": {
+            "sport": "NHL",
+            "game_id": "401893010",
+            "game": "Ottawa Senators at New York Islanders",
+            "date": "2026-12-28T00:00Z",
+            "status": "Sun, December 27th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "New York Islanders",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "18-13-7"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "8-8-3"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "10-5-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Ottawa Senators",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "23-10-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "12-4-4"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "11-6-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401893011": {
+            "sport": "NHL",
+            "game_id": "401893011",
+            "game": "Colorado Avalanche at Anaheim Ducks",
+            "date": "2026-12-28T01:00Z",
+            "status": "Sun, December 27th at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Anaheim Ducks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "18-18-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-7-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "9-11-1"
+                        }
+                    ]
+                },
+                {
+                    "team": "Colorado Avalanche",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "22-9-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "12-2-4"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "10-7-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
         }
     },
-    "last_updated": "2026-12-26T16:46:16.763236+00:00"
+    "last_updated": "2026-12-27T17:16:03.045217+00:00"
 }
