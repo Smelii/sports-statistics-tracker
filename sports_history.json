@@ -656163,7 +656163,1593 @@
                 }
             ],
             "players": []
+        },
+        "NBA_401910220": {
+            "sport": "NBA",
+            "game_id": "401910220",
+            "game": "New Orleans Pelicans at Detroit Pistons",
+            "date": "2026-12-31T00:00Z",
+            "status": "Wed, December 30th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Detroit Pistons",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "19-13"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "11-6"
+                        }
+                    ]
+                },
+                {
+                    "team": "New Orleans Pelicans",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "8-26"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-15"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-11"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910221": {
+            "sport": "NBA",
+            "game_id": "401910221",
+            "game": "Washington Wizards at Toronto Raptors",
+            "date": "2026-12-31T00:30Z",
+            "status": "Wed, December 30th at 7:30 PM EST",
+            "teams": [
+                {
+                    "team": "Toronto Raptors",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "13-19"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-8"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-11"
+                        }
+                    ]
+                },
+                {
+                    "team": "Washington Wizards",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "12-21"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-9"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-12"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910222": {
+            "sport": "NBA",
+            "game_id": "401910222",
+            "game": "Boston Celtics at Chicago Bulls",
+            "date": "2026-12-31T01:00Z",
+            "status": "Wed, December 30th at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Chicago Bulls",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "13-19"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-10"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "7-9"
+                        }
+                    ]
+                },
+                {
+                    "team": "Boston Celtics",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "24-8"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "14-2"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "10-6"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910223": {
+            "sport": "NBA",
+            "game_id": "401910223",
+            "game": "Philadelphia 76ers at Phoenix Suns",
+            "date": "2026-12-31T02:00Z",
+            "status": "Wed, December 30th at 9:00 PM EST",
+            "teams": [
+                {
+                    "team": "Phoenix Suns",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "16-16"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-9"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-7"
+                        }
+                    ]
+                },
+                {
+                    "team": "Philadelphia 76ers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "22-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "11-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "11-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910224": {
+            "sport": "NBA",
+            "game_id": "401910224",
+            "game": "New York Knicks at Utah Jazz",
+            "date": "2026-12-31T02:00Z",
+            "status": "Wed, December 30th at 9:00 PM EST",
+            "teams": [
+                {
+                    "team": "Utah Jazz",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "9-24"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "3-13"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "6-11"
+                        }
+                    ]
+                },
+                {
+                    "team": "New York Knicks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "16-16"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-8"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-8"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NBA_401910225": {
+            "sport": "NBA",
+            "game_id": "401910225",
+            "game": "Houston Rockets at Golden State Warriors",
+            "date": "2026-12-31T03:00Z",
+            "status": "Wed, December 30th at 10:00 PM EST",
+            "teams": [
+                {
+                    "team": "Golden State Warriors",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "16-17"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "11-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-13"
+                        }
+                    ]
+                },
+                {
+                    "team": "Houston Rockets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Total",
+                            "type": "total",
+                            "summary": "22-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "14-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "8-7"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873156": {
+            "sport": "NFL",
+            "game_id": "401873156",
+            "game": "Baltimore Ravens at Cincinnati Bengals",
+            "date": "2027-01-01T01:15Z",
+            "status": "Thu, December 31st at 8:15 PM EST",
+            "teams": [
+                {
+                    "team": "Cincinnati Bengals",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "10-5"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Baltimore Ravens",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "5-9-1"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-4-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873160": {
+            "sport": "NFL",
+            "game_id": "401873160",
+            "game": "Washington Commanders at Jacksonville Jaguars",
+            "date": "2027-01-02T21:30Z",
+            "status": "Sat, January 2nd at 4:30 PM EST",
+            "teams": [
+                {
+                    "team": "Jacksonville Jaguars",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "11-4"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Washington Commanders",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "7-7-1"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-3-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873158": {
+            "sport": "NFL",
+            "game_id": "401873158",
+            "game": "Kansas City Chiefs at Los Angeles Chargers",
+            "date": "2027-01-03T01:00Z",
+            "status": "Sat, January 2nd at 8:00 PM EST",
+            "teams": [
+                {
+                    "team": "Los Angeles Chargers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "3-12"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "0-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-5"
+                        }
+                    ]
+                },
+                {
+                    "team": "Kansas City Chiefs",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "10-5"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873164": {
+            "sport": "NFL",
+            "game_id": "401873164",
+            "game": "New Orleans Saints at Atlanta Falcons",
+            "date": "2027-01-03T18:00Z",
+            "status": "Sun, January 3rd at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Atlanta Falcons",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "4-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "New Orleans Saints",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "5-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873162": {
+            "sport": "NFL",
+            "game_id": "401873162",
+            "game": "Indianapolis Colts at Cleveland Browns",
+            "date": "2027-01-03T18:00Z",
+            "status": "Sun, January 3rd at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Cleveland Browns",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "8-7"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-6"
+                        }
+                    ]
+                },
+                {
+                    "team": "Indianapolis Colts",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "4-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-6"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873165": {
+            "sport": "NFL",
+            "game_id": "401873165",
+            "game": "New York Giants at Dallas Cowboys",
+            "date": "2027-01-03T18:00Z",
+            "status": "Sun, January 3rd at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Dallas Cowboys",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "5-10"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "New York Giants",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "8-6-1"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-3-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873166": {
+            "sport": "NFL",
+            "game_id": "401873166",
+            "game": "Pittsburgh Steelers at Tennessee Titans",
+            "date": "2027-01-03T18:00Z",
+            "status": "Sun, January 3rd at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Tennessee Titans",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "3-12"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-7"
+                        }
+                    ]
+                },
+                {
+                    "team": "Pittsburgh Steelers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "8-6-1"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-1-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873161": {
+            "sport": "NFL",
+            "game_id": "401873161",
+            "game": "Buffalo Bills at Miami Dolphins",
+            "date": "2027-01-03T18:00Z",
+            "status": "Sun, January 3rd at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Miami Dolphins",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "1-14"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "0-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "1-7"
+                        }
+                    ]
+                },
+                {
+                    "team": "Buffalo Bills",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "13-2"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "7-1"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873163": {
+            "sport": "NFL",
+            "game_id": "401873163",
+            "game": "Minnesota Vikings at New York Jets",
+            "date": "2027-01-03T18:00Z",
+            "status": "Sun, January 3rd at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "New York Jets",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "6-9"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Minnesota Vikings",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "10-5"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "5-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873159": {
+            "sport": "NFL",
+            "game_id": "401873159",
+            "game": "Los Angeles Rams at Tampa Bay Buccaneers",
+            "date": "2027-01-03T18:00Z",
+            "status": "Sun, January 3rd at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Tampa Bay Buccaneers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "6-9"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Los Angeles Rams",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "8-7"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-4"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873167": {
+            "sport": "NFL",
+            "game_id": "401873167",
+            "game": "Seattle Seahawks at Carolina Panthers",
+            "date": "2027-01-03T18:00Z",
+            "status": "Sun, January 3rd at 1:00 PM EST",
+            "teams": [
+                {
+                    "team": "Carolina Panthers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "9-6"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Seattle Seahawks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "10-5"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-2"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873168": {
+            "sport": "NFL",
+            "game_id": "401873168",
+            "game": "Las Vegas Raiders at Arizona Cardinals",
+            "date": "2027-01-03T21:05Z",
+            "status": "Sun, January 3rd at 4:05 PM EST",
+            "teams": [
+                {
+                    "team": "Arizona Cardinals",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "4-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "1-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "3-5"
+                        }
+                    ]
+                },
+                {
+                    "team": "Las Vegas Raiders",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "6-9"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-6"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873169": {
+            "sport": "NFL",
+            "game_id": "401873169",
+            "game": "Detroit Lions at Chicago Bears",
+            "date": "2027-01-03T21:25Z",
+            "status": "Sun, January 3rd at 4:25 PM EST",
+            "teams": [
+                {
+                    "team": "Chicago Bears",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "12-3"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "7-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Detroit Lions",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "12-3"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873170": {
+            "sport": "NFL",
+            "game_id": "401873170",
+            "game": "Philadelphia Eagles at San Francisco 49ers",
+            "date": "2027-01-03T21:25Z",
+            "status": "Sun, January 3rd at 4:25 PM EST",
+            "teams": [
+                {
+                    "team": "San Francisco 49ers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "13-2"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "8-0"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Philadelphia Eagles",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "4-11"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-7"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "2-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873157": {
+            "sport": "NFL",
+            "game_id": "401873157",
+            "game": "Denver Broncos at New England Patriots",
+            "date": "2027-01-04T01:20Z",
+            "status": "Sun, January 3rd at 8:20 PM EST",
+            "teams": [
+                {
+                    "team": "New England Patriots",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "8-7"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-2"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-5"
+                        }
+                    ]
+                },
+                {
+                    "team": "Denver Broncos",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "11-4"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "6-1"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "5-3"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NFL_401873171": {
+            "sport": "NFL",
+            "game_id": "401873171",
+            "game": "Houston Texans at Green Bay Packers",
+            "date": "2027-01-05T01:15Z",
+            "status": "Mon, January 4th at 8:15 PM EST",
+            "teams": [
+                {
+                    "team": "Green Bay Packers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "8-7"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "4-3"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Houston Texans",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "Any",
+                            "type": "total",
+                            "summary": "6-9"
+                        },
+                        {
+                            "name": "Home",
+                            "type": "home",
+                            "summary": "2-5"
+                        },
+                        {
+                            "name": "Road",
+                            "type": "road",
+                            "summary": "4-4"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401893030": {
+            "sport": "NHL",
+            "game_id": "401893030",
+            "game": "Washington Capitals at New York Islanders",
+            "date": "2026-12-30T21:00Z",
+            "status": "Wed, December 30th at 4:00 PM EST",
+            "teams": [
+                {
+                    "team": "New York Islanders",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "19-13-7"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "9-8-3"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "10-5-4"
+                        }
+                    ]
+                },
+                {
+                    "team": "Washington Capitals",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "21-15-0"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "11-9-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "10-6-0"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401893031": {
+            "sport": "NHL",
+            "game_id": "401893031",
+            "game": "Buffalo Sabres at Florida Panthers",
+            "date": "2026-12-31T00:00Z",
+            "status": "Wed, December 30th at 7:00 PM EST",
+            "teams": [
+                {
+                    "team": "Florida Panthers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "23-11-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "12-5-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "11-6-5"
+                        }
+                    ]
+                },
+                {
+                    "team": "Buffalo Sabres",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "20-14-5"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "10-9-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "10-5-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401893032": {
+            "sport": "NHL",
+            "game_id": "401893032",
+            "game": "Edmonton Oilers at Boston Bruins",
+            "date": "2026-12-31T00:30Z",
+            "status": "Wed, December 30th at 7:30 PM EST",
+            "teams": [
+                {
+                    "team": "Boston Bruins",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "21-17-1"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "13-10-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "8-7-1"
+                        }
+                    ]
+                },
+                {
+                    "team": "Edmonton Oilers",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "28-9-4"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "12-5-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "16-4-2"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401893033": {
+            "sport": "NHL",
+            "game_id": "401893033",
+            "game": "Seattle Kraken at Vancouver Canucks",
+            "date": "2026-12-31T02:30Z",
+            "status": "Wed, December 30th at 9:30 PM EST",
+            "teams": [
+                {
+                    "team": "Vancouver Canucks",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "8-31-2"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "3-16-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "5-15-2"
+                        }
+                    ]
+                },
+                {
+                    "team": "Seattle Kraken",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "16-14-7"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "10-8-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "6-6-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
+        },
+        "NHL_401893034": {
+            "sport": "NHL",
+            "game_id": "401893034",
+            "game": "Toronto Maple Leafs at Los Angeles Kings",
+            "date": "2026-12-31T03:00Z",
+            "status": "Wed, December 30th at 10:00 PM EST",
+            "teams": [
+                {
+                    "team": "Los Angeles Kings",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "home",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "17-17-3"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "7-10-0"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "10-7-3"
+                        }
+                    ]
+                },
+                {
+                    "team": "Toronto Maple Leafs",
+                    "score": "0",
+                    "winner": false,
+                    "home_away": "away",
+                    "record": [
+                        {
+                            "name": "overall",
+                            "abbreviation": "TOTAL",
+                            "type": "total",
+                            "summary": "13-21-7"
+                        },
+                        {
+                            "name": "Home",
+                            "abbreviation": "HOME",
+                            "type": "home",
+                            "summary": "6-14-2"
+                        },
+                        {
+                            "name": "Road",
+                            "abbreviation": "AWAY",
+                            "type": "road",
+                            "summary": "7-7-5"
+                        }
+                    ]
+                }
+            ],
+            "players": []
         }
     },
-    "last_updated": "2026-12-29T18:30:46.072919+00:00"
+    "last_updated": "2026-12-30T18:17:08.203826+00:00"
 }
