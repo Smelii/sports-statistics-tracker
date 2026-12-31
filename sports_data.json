@@ -1,16 +1,483 @@
 {
-    "last_updated": "2026-12-30T18:17:08.203826+00:00",
+    "last_updated": "2026-12-31T18:24:41.675194+00:00",
     "sports": {
         "NBA": [
             {
                 "sport": "NBA",
-                "game_id": "401910220",
-                "game": "New Orleans Pelicans at Detroit Pistons",
-                "date": "2026-12-31T00:00Z",
-                "status": "Wed, December 30th at 7:00 PM EST",
+                "game_id": "401910226",
+                "game": "San Antonio Spurs at Charlotte Hornets",
+                "date": "2026-12-31T18:00Z",
+                "status": "4:01 - 1st Quarter",
                 "teams": [
                     {
-                        "team": "Detroit Pistons",
+                        "team": "Charlotte Hornets",
+                        "score": "16",
+                        "winner": false,
+                        "home_away": "home",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "Total",
+                                "type": "total",
+                                "summary": "14-18"
+                            },
+                            {
+                                "name": "Home",
+                                "type": "home",
+                                "summary": "9-9"
+                            },
+                            {
+                                "name": "Road",
+                                "type": "road",
+                                "summary": "5-9"
+                            }
+                        ]
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "score": "17",
+                        "winner": false,
+                        "home_away": "away",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "Total",
+                                "type": "total",
+                                "summary": "29-6"
+                            },
+                            {
+                                "name": "Home",
+                                "type": "home",
+                                "summary": "13-4"
+                            },
+                            {
+                                "name": "Road",
+                                "type": "road",
+                                "summary": "16-2"
+                            }
+                        ]
+                    }
+                ],
+                "players": [
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Julian Champagnie",
+                        "player_id": "4592479",
+                        "position": "F",
+                        "statistics": {
+                            "MIN": "7",
+                            "PTS": "0",
+                            "FG": "0-1",
+                            "3PT": "0-1",
+                            "FT": "0-0",
+                            "REB": "1",
+                            "AST": "1",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "1",
+                            "PF": "0",
+                            "+/-": "+1"
+                        }
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Victor Wembanyama",
+                        "player_id": "5104157",
+                        "position": "F",
+                        "statistics": {
+                            "MIN": "5",
+                            "PTS": "10",
+                            "FG": "4-6",
+                            "3PT": "1-2",
+                            "FT": "1-1",
+                            "REB": "3",
+                            "AST": "0",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "1",
+                            "DREB": "2",
+                            "PF": "0",
+                            "+/-": "+3"
+                        }
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Devin Vassell",
+                        "player_id": "4395630",
+                        "position": "G",
+                        "statistics": {
+                            "MIN": "7",
+                            "PTS": "0",
+                            "FG": "0-1",
+                            "3PT": "0-1",
+                            "FT": "0-0",
+                            "REB": "2",
+                            "AST": "0",
+                            "TO": "1",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "2",
+                            "PF": "0",
+                            "+/-": "0"
+                        }
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Stephon Castle",
+                        "player_id": "4845367",
+                        "position": "G",
+                        "statistics": {
+                            "MIN": "7",
+                            "PTS": "4",
+                            "FG": "1-3",
+                            "3PT": "1-2",
+                            "FT": "1-2",
+                            "REB": "0",
+                            "AST": "4",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "0",
+                            "PF": "0",
+                            "+/-": "0"
+                        }
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Dylan Harper",
+                        "player_id": "5037871",
+                        "position": "G",
+                        "statistics": {
+                            "MIN": "5",
+                            "PTS": "0",
+                            "FG": "0-1",
+                            "3PT": "0-1",
+                            "FT": "0-0",
+                            "REB": "0",
+                            "AST": "1",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "0",
+                            "PF": "0",
+                            "+/-": "+2"
+                        }
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Tobias Harris",
+                        "player_id": "6440",
+                        "position": "F",
+                        "statistics": {
+                            "MIN": "1",
+                            "PTS": "0",
+                            "FG": "0-0",
+                            "3PT": "0-0",
+                            "FT": "0-0",
+                            "REB": "0",
+                            "AST": "0",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "0",
+                            "PF": "0",
+                            "+/-": "-1"
+                        }
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Carter Bryant",
+                        "player_id": "5061568",
+                        "position": "F",
+                        "statistics": {
+                            "MIN": "3",
+                            "PTS": "0",
+                            "FG": "0-0",
+                            "3PT": "0-0",
+                            "FT": "0-0",
+                            "REB": "0",
+                            "AST": "0",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "0",
+                            "PF": "0",
+                            "+/-": "-2"
+                        }
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Luke Kornet",
+                        "player_id": "3064560",
+                        "position": "C",
+                        "statistics": {
+                            "MIN": "2",
+                            "PTS": "2",
+                            "FG": "1-1",
+                            "3PT": "0-0",
+                            "FT": "0-0",
+                            "REB": "1",
+                            "AST": "0",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "1",
+                            "OREB": "0",
+                            "DREB": "1",
+                            "PF": "0",
+                            "+/-": "-3"
+                        }
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Harrison Barnes",
+                        "player_id": "6578",
+                        "position": "F",
+                        "statistics": {}
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Tarris Reed Jr.",
+                        "player_id": "5105809",
+                        "position": "C",
+                        "statistics": {}
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Jordan McLaughlin",
+                        "player_id": "3134916",
+                        "position": "G",
+                        "statistics": {}
+                    },
+                    {
+                        "team": "San Antonio Spurs",
+                        "player": "Ja'Kobi Gillespie",
+                        "player_id": "5107968",
+                        "position": "G",
+                        "statistics": {}
+                    },
+                    {
+                        "team": "Charlotte Hornets",
+                        "player": "Moussa Diabate",
+                        "player_id": "4433249",
+                        "position": "F",
+                        "statistics": {
+                            "MIN": "5",
+                            "PTS": "4",
+                            "FG": "2-2",
+                            "3PT": "0-0",
+                            "FT": "0-0",
+                            "REB": "0",
+                            "AST": "0",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "0",
+                            "PF": "0",
+                            "+/-": "-3"
+                        }
+                    },
+                    {
+                        "team": "Charlotte Hornets",
+                        "player": "Brandon Miller",
+                        "player_id": "4433287",
+                        "position": "F",
+                        "statistics": {
+                            "MIN": "7",
+                            "PTS": "0",
+                            "FG": "0-1",
+                            "3PT": "0-1",
+                            "FT": "0-0",
+                            "REB": "3",
+                            "AST": "0",
+                            "TO": "1",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "3",
+                            "PF": "1",
+                            "+/-": "0"
+                        }
+                    },
+                    {
+                        "team": "Charlotte Hornets",
+                        "player": "Naz Reid",
+                        "player_id": "4396971",
+                        "position": "C",
+                        "statistics": {
+                            "MIN": "8",
+                            "PTS": "5",
+                            "FG": "2-4",
+                            "3PT": "1-1",
+                            "FT": "0-0",
+                            "REB": "1",
+                            "AST": "2",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "1",
+                            "OREB": "0",
+                            "DREB": "1",
+                            "PF": "0",
+                            "+/-": "0"
+                        }
+                    },
+                    {
+                        "team": "Charlotte Hornets",
+                        "player": "Dennis Schroder",
+                        "player_id": "3032979",
+                        "position": "G",
+                        "statistics": {
+                            "MIN": "7",
+                            "PTS": "2",
+                            "FG": "1-2",
+                            "3PT": "0-1",
+                            "FT": "0-0",
+                            "REB": "2",
+                            "AST": "0",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "2",
+                            "PF": "0",
+                            "+/-": "-1"
+                        }
+                    },
+                    {
+                        "team": "Charlotte Hornets",
+                        "player": "Grayson Allen",
+                        "player_id": "3135045",
+                        "position": "G",
+                        "statistics": {
+                            "MIN": "5",
+                            "PTS": "2",
+                            "FG": "1-2",
+                            "3PT": "0-1",
+                            "FT": "0-0",
+                            "REB": "0",
+                            "AST": "1",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "0",
+                            "PF": "1",
+                            "+/-": "-3"
+                        }
+                    },
+                    {
+                        "team": "Charlotte Hornets",
+                        "player": "Ryan Kalkbrenner",
+                        "player_id": "4576060",
+                        "position": "C",
+                        "statistics": {
+                            "MIN": "2",
+                            "PTS": "0",
+                            "FG": "0-1",
+                            "3PT": "0-0",
+                            "FT": "0-0",
+                            "REB": "0",
+                            "AST": "1",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "0",
+                            "PF": "0",
+                            "+/-": "+3"
+                        }
+                    },
+                    {
+                        "team": "Charlotte Hornets",
+                        "player": "Sion James",
+                        "player_id": "4602025",
+                        "position": "G",
+                        "statistics": {
+                            "MIN": "1",
+                            "PTS": "0",
+                            "FG": "0-0",
+                            "3PT": "0-0",
+                            "FT": "0-0",
+                            "REB": "0",
+                            "AST": "0",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "0",
+                            "PF": "0",
+                            "+/-": "+1"
+                        }
+                    },
+                    {
+                        "team": "Charlotte Hornets",
+                        "player": "Christian Anderson",
+                        "player_id": "5060701",
+                        "position": "G",
+                        "statistics": {
+                            "MIN": "2",
+                            "PTS": "3",
+                            "FG": "1-1",
+                            "3PT": "1-1",
+                            "FT": "0-0",
+                            "REB": "1",
+                            "AST": "0",
+                            "TO": "0",
+                            "STL": "0",
+                            "BLK": "0",
+                            "OREB": "0",
+                            "DREB": "1",
+                            "PF": "0",
+                            "+/-": "+3"
+                        }
+                    },
+                    {
+                        "team": "Charlotte Hornets",
+                        "player": "Royce O'Neale",
+                        "player_id": "2583632",
+                        "position": "F",
+                        "statistics": {}
+                    },
+                    {
+                        "team": "Charlotte Hornets",
+                        "player": "Tidjane Salaun",
+                        "player_id": "5211176",
+                        "position": "F",
+                        "statistics": {}
+                    },
+                    {
+                        "team": "Charlotte Hornets",
+                        "player": "Hannes Steinbach",
+                        "player_id": "5281370",
+                        "position": "F",
+                        "statistics": {}
+                    },
+                    {
+                        "team": "Charlotte Hornets",
+                        "player": "Liam McNeeley",
+                        "player_id": "5239590",
+                        "position": "G",
+                        "statistics": {}
+                    }
+                ]
+            },
+            {
+                "sport": "NBA",
+                "game_id": "401910227",
+                "game": "Milwaukee Bucks at Atlanta Hawks",
+                "date": "2026-12-31T20:00Z",
+                "status": "Thu, December 31st at 3:00 PM EST",
+                "teams": [
+                    {
+                        "team": "Atlanta Hawks",
                         "score": "0",
                         "winner": false,
                         "home_away": "home",
@@ -24,17 +491,17 @@
                             {
                                 "name": "Home",
                                 "type": "home",
-                                "summary": "8-7"
+                                "summary": "9-7"
                             },
                             {
                                 "name": "Road",
                                 "type": "road",
-                                "summary": "11-6"
+                                "summary": "10-6"
                             }
                         ]
                     },
                     {
-                        "team": "New Orleans Pelicans",
+                        "team": "Milwaukee Bucks",
                         "score": "0",
                         "winner": false,
                         "home_away": "away",
@@ -43,17 +510,17 @@
                                 "name": "overall",
                                 "abbreviation": "Total",
                                 "type": "total",
-                                "summary": "8-26"
+                                "summary": "5-29"
                             },
                             {
                                 "name": "Home",
                                 "type": "home",
-                                "summary": "4-15"
+                                "summary": "4-13"
                             },
                             {
                                 "name": "Road",
                                 "type": "road",
-                                "summary": "4-11"
+                                "summary": "1-16"
                             }
                         ]
                     }
@@ -62,13 +529,13 @@
             },
             {
                 "sport": "NBA",
-                "game_id": "401910221",
-                "game": "Washington Wizards at Toronto Raptors",
-                "date": "2026-12-31T00:30Z",
-                "status": "Wed, December 30th at 7:30 PM EST",
+                "game_id": "401910228",
+                "game": "LA Clippers at Cleveland Cavaliers",
+                "date": "2026-12-31T20:00Z",
+                "status": "Thu, December 31st at 3:00 PM EST",
                 "teams": [
                     {
-                        "team": "Toronto Raptors",
+                        "team": "Cleveland Cavaliers",
                         "score": "0",
                         "winner": false,
                         "home_away": "home",
@@ -77,22 +544,196 @@
                                 "name": "overall",
                                 "abbreviation": "Total",
                                 "type": "total",
-                                "summary": "13-19"
+                                "summary": "15-18"
                             },
                             {
                                 "name": "Home",
                                 "type": "home",
-                                "summary": "8-8"
+                                "summary": "10-8"
                             },
                             {
                                 "name": "Road",
                                 "type": "road",
-                                "summary": "5-11"
+                                "summary": "5-10"
                             }
                         ]
                     },
                     {
-                        "team": "Washington Wizards",
+                        "team": "LA Clippers",
+                        "score": "0",
+                        "winner": false,
+                        "home_away": "away",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "Total",
+                                "type": "total",
+                                "summary": "6-26"
+                            },
+                            {
+                                "name": "Home",
+                                "type": "home",
+                                "summary": "5-11"
+                            },
+                            {
+                                "name": "Road",
+                                "type": "road",
+                                "summary": "1-15"
+                            }
+                        ]
+                    }
+                ],
+                "players": []
+            },
+            {
+                "sport": "NBA",
+                "game_id": "401910229",
+                "game": "Orlando Magic at Indiana Pacers",
+                "date": "2026-12-31T20:00Z",
+                "status": "Thu, December 31st at 3:00 PM EST",
+                "teams": [
+                    {
+                        "team": "Indiana Pacers",
+                        "score": "0",
+                        "winner": false,
+                        "home_away": "home",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "Total",
+                                "type": "total",
+                                "summary": "15-18"
+                            },
+                            {
+                                "name": "Home",
+                                "type": "home",
+                                "summary": "7-7"
+                            },
+                            {
+                                "name": "Road",
+                                "type": "road",
+                                "summary": "8-10"
+                            }
+                        ]
+                    },
+                    {
+                        "team": "Orlando Magic",
+                        "score": "0",
+                        "winner": false,
+                        "home_away": "away",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "Total",
+                                "type": "total",
+                                "summary": "17-15"
+                            },
+                            {
+                                "name": "Home",
+                                "type": "home",
+                                "summary": "5-9"
+                            },
+                            {
+                                "name": "Road",
+                                "type": "road",
+                                "summary": "12-6"
+                            }
+                        ]
+                    }
+                ],
+                "players": []
+            },
+            {
+                "sport": "NBA",
+                "game_id": "401910230",
+                "game": "Denver Nuggets at Minnesota Timberwolves",
+                "date": "2026-12-31T21:00Z",
+                "status": "Thu, December 31st at 4:00 PM EST",
+                "teams": [
+                    {
+                        "team": "Minnesota Timberwolves",
+                        "score": "0",
+                        "winner": false,
+                        "home_away": "home",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "Total",
+                                "type": "total",
+                                "summary": "22-12"
+                            },
+                            {
+                                "name": "Home",
+                                "type": "home",
+                                "summary": "10-8"
+                            },
+                            {
+                                "name": "Road",
+                                "type": "road",
+                                "summary": "12-4"
+                            }
+                        ]
+                    },
+                    {
+                        "team": "Denver Nuggets",
+                        "score": "0",
+                        "winner": false,
+                        "home_away": "away",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "Total",
+                                "type": "total",
+                                "summary": "18-13"
+                            },
+                            {
+                                "name": "Home",
+                                "type": "home",
+                                "summary": "6-7"
+                            },
+                            {
+                                "name": "Road",
+                                "type": "road",
+                                "summary": "11-6"
+                            }
+                        ]
+                    }
+                ],
+                "players": []
+            },
+            {
+                "sport": "NBA",
+                "game_id": "401910231",
+                "game": "Brooklyn Nets at Sacramento Kings",
+                "date": "2026-12-31T23:00Z",
+                "status": "Thu, December 31st at 6:00 PM EST",
+                "teams": [
+                    {
+                        "team": "Sacramento Kings",
+                        "score": "0",
+                        "winner": false,
+                        "home_away": "home",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "Total",
+                                "type": "total",
+                                "summary": "4-27"
+                            },
+                            {
+                                "name": "Home",
+                                "type": "home",
+                                "summary": "2-16"
+                            },
+                            {
+                                "name": "Road",
+                                "type": "road",
+                                "summary": "2-11"
+                            }
+                        ]
+                    },
+                    {
+                        "team": "Brooklyn Nets",
                         "score": "0",
                         "winner": false,
                         "home_away": "away",
@@ -106,12 +747,12 @@
                             {
                                 "name": "Home",
                                 "type": "home",
-                                "summary": "7-9"
+                                "summary": "5-11"
                             },
                             {
                                 "name": "Road",
                                 "type": "road",
-                                "summary": "5-12"
+                                "summary": "7-10"
                             }
                         ]
                     }
@@ -120,13 +761,13 @@
             },
             {
                 "sport": "NBA",
-                "game_id": "401910222",
-                "game": "Boston Celtics at Chicago Bulls",
-                "date": "2026-12-31T01:00Z",
-                "status": "Wed, December 30th at 8:00 PM EST",
+                "game_id": "401910232",
+                "game": "Los Angeles Lakers at New Orleans Pelicans",
+                "date": "2027-01-01T01:00Z",
+                "status": "Thu, December 31st at 8:00 PM EST",
                 "teams": [
                     {
-                        "team": "Chicago Bulls",
+                        "team": "New Orleans Pelicans",
                         "score": "0",
                         "winner": false,
                         "home_away": "home",
@@ -135,22 +776,22 @@
                                 "name": "overall",
                                 "abbreviation": "Total",
                                 "type": "total",
-                                "summary": "13-19"
+                                "summary": "8-27"
                             },
                             {
                                 "name": "Home",
                                 "type": "home",
-                                "summary": "6-10"
+                                "summary": "4-15"
                             },
                             {
                                 "name": "Road",
                                 "type": "road",
-                                "summary": "7-9"
+                                "summary": "4-12"
                             }
                         ]
                     },
                     {
-                        "team": "Boston Celtics",
+                        "team": "Los Angeles Lakers",
                         "score": "0",
                         "winner": false,
                         "home_away": "away",
@@ -159,17 +800,17 @@
                                 "name": "overall",
                                 "abbreviation": "Total",
                                 "type": "total",
-                                "summary": "24-8"
+                                "summary": "25-8"
                             },
                             {
                                 "name": "Home",
                                 "type": "home",
-                                "summary": "14-2"
+                                "summary": "12-5"
                             },
                             {
                                 "name": "Road",
                                 "type": "road",
-                                "summary": "10-6"
+                                "summary": "13-3"
                             }
                         ]
                     }
@@ -178,10 +819,68 @@
             },
             {
                 "sport": "NBA",
-                "game_id": "401910223",
-                "game": "Philadelphia 76ers at Phoenix Suns",
-                "date": "2026-12-31T02:00Z",
-                "status": "Wed, December 30th at 9:00 PM EST",
+                "game_id": "401910233",
+                "game": "Miami Heat at Oklahoma City Thunder",
+                "date": "2027-01-01T01:00Z",
+                "status": "Thu, December 31st at 8:00 PM EST",
+                "teams": [
+                    {
+                        "team": "Oklahoma City Thunder",
+                        "score": "0",
+                        "winner": false,
+                        "home_away": "home",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "Total",
+                                "type": "total",
+                                "summary": "19-14"
+                            },
+                            {
+                                "name": "Home",
+                                "type": "home",
+                                "summary": "9-5"
+                            },
+                            {
+                                "name": "Road",
+                                "type": "road",
+                                "summary": "10-9"
+                            }
+                        ]
+                    },
+                    {
+                        "team": "Miami Heat",
+                        "score": "0",
+                        "winner": false,
+                        "home_away": "away",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "Total",
+                                "type": "total",
+                                "summary": "20-13"
+                            },
+                            {
+                                "name": "Home",
+                                "type": "home",
+                                "summary": "13-5"
+                            },
+                            {
+                                "name": "Road",
+                                "type": "road",
+                                "summary": "7-8"
+                            }
+                        ]
+                    }
+                ],
+                "players": []
+            },
+            {
+                "sport": "NBA",
+                "game_id": "401910234",
+                "game": "New York Knicks at Phoenix Suns",
+                "date": "2027-01-01T02:00Z",
+                "status": "Thu, December 31st at 9:00 PM EST",
                 "teams": [
                     {
                         "team": "Phoenix Suns",
@@ -193,75 +892,17 @@
                                 "name": "overall",
                                 "abbreviation": "Total",
                                 "type": "total",
-                                "summary": "16-16"
+                                "summary": "17-16"
                             },
                             {
                                 "name": "Home",
                                 "type": "home",
-                                "summary": "8-9"
+                                "summary": "9-9"
                             },
                             {
                                 "name": "Road",
                                 "type": "road",
                                 "summary": "8-7"
-                            }
-                        ]
-                    },
-                    {
-                        "team": "Philadelphia 76ers",
-                        "score": "0",
-                        "winner": false,
-                        "home_away": "away",
-                        "record": [
-                            {
-                                "name": "overall",
-                                "abbreviation": "Total",
-                                "type": "total",
-                                "summary": "22-11"
-                            },
-                            {
-                                "name": "Home",
-                                "type": "home",
-                                "summary": "11-6"
-                            },
-                            {
-                                "name": "Road",
-                                "type": "road",
-                                "summary": "11-5"
-                            }
-                        ]
-                    }
-                ],
-                "players": []
-            },
-            {
-                "sport": "NBA",
-                "game_id": "401910224",
-                "game": "New York Knicks at Utah Jazz",
-                "date": "2026-12-31T02:00Z",
-                "status": "Wed, December 30th at 9:00 PM EST",
-                "teams": [
-                    {
-                        "team": "Utah Jazz",
-                        "score": "0",
-                        "winner": false,
-                        "home_away": "home",
-                        "record": [
-                            {
-                                "name": "overall",
-                                "abbreviation": "Total",
-                                "type": "total",
-                                "summary": "9-24"
-                            },
-                            {
-                                "name": "Home",
-                                "type": "home",
-                                "summary": "3-13"
-                            },
-                            {
-                                "name": "Road",
-                                "type": "road",
-                                "summary": "6-11"
                             }
                         ]
                     },
@@ -275,7 +916,7 @@
                                 "name": "overall",
                                 "abbreviation": "Total",
                                 "type": "total",
-                                "summary": "16-16"
+                                "summary": "17-16"
                             },
                             {
                                 "name": "Home",
@@ -285,65 +926,7 @@
                             {
                                 "name": "Road",
                                 "type": "road",
-                                "summary": "8-8"
-                            }
-                        ]
-                    }
-                ],
-                "players": []
-            },
-            {
-                "sport": "NBA",
-                "game_id": "401910225",
-                "game": "Houston Rockets at Golden State Warriors",
-                "date": "2026-12-31T03:00Z",
-                "status": "Wed, December 30th at 10:00 PM EST",
-                "teams": [
-                    {
-                        "team": "Golden State Warriors",
-                        "score": "0",
-                        "winner": false,
-                        "home_away": "home",
-                        "record": [
-                            {
-                                "name": "overall",
-                                "abbreviation": "Total",
-                                "type": "total",
-                                "summary": "16-17"
-                            },
-                            {
-                                "name": "Home",
-                                "type": "home",
-                                "summary": "11-4"
-                            },
-                            {
-                                "name": "Road",
-                                "type": "road",
-                                "summary": "5-13"
-                            }
-                        ]
-                    },
-                    {
-                        "team": "Houston Rockets",
-                        "score": "0",
-                        "winner": false,
-                        "home_away": "away",
-                        "record": [
-                            {
-                                "name": "overall",
-                                "abbreviation": "Total",
-                                "type": "total",
-                                "summary": "22-10"
-                            },
-                            {
-                                "name": "Home",
-                                "type": "home",
-                                "summary": "14-3"
-                            },
-                            {
-                                "name": "Road",
-                                "type": "road",
-                                "summary": "8-7"
+                                "summary": "9-8"
                             }
                         ]
                     }
@@ -1284,13 +1867,13 @@
         "NHL": [
             {
                 "sport": "NHL",
-                "game_id": "401893030",
-                "game": "Washington Capitals at New York Islanders",
-                "date": "2026-12-30T21:00Z",
-                "status": "Wed, December 30th at 4:00 PM EST",
+                "game_id": "401893035",
+                "game": "Pittsburgh Penguins at Ottawa Senators",
+                "date": "2026-12-31T19:00Z",
+                "status": "Thu, December 31st at 2:00 PM EST",
                 "teams": [
                     {
-                        "team": "New York Islanders",
+                        "team": "Ottawa Senators",
                         "score": "0",
                         "winner": false,
                         "home_away": "home",
@@ -1299,19 +1882,205 @@
                                 "name": "overall",
                                 "abbreviation": "TOTAL",
                                 "type": "total",
-                                "summary": "19-13-7"
+                                "summary": "24-11-5"
                             },
                             {
                                 "name": "Home",
                                 "abbreviation": "HOME",
                                 "type": "home",
-                                "summary": "9-8-3"
+                                "summary": "13-4-4"
                             },
                             {
                                 "name": "Road",
                                 "abbreviation": "AWAY",
                                 "type": "road",
-                                "summary": "10-5-4"
+                                "summary": "11-7-1"
+                            }
+                        ]
+                    },
+                    {
+                        "team": "Pittsburgh Penguins",
+                        "score": "0",
+                        "winner": false,
+                        "home_away": "away",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "TOTAL",
+                                "type": "total",
+                                "summary": "15-21-3"
+                            },
+                            {
+                                "name": "Home",
+                                "abbreviation": "HOME",
+                                "type": "home",
+                                "summary": "9-10-2"
+                            },
+                            {
+                                "name": "Road",
+                                "abbreviation": "AWAY",
+                                "type": "road",
+                                "summary": "6-11-1"
+                            }
+                        ]
+                    }
+                ],
+                "players": []
+            },
+            {
+                "sport": "NHL",
+                "game_id": "401893036",
+                "game": "Carolina Hurricanes at Detroit Red Wings",
+                "date": "2026-12-31T19:00Z",
+                "status": "Thu, December 31st at 2:00 PM EST",
+                "teams": [
+                    {
+                        "team": "Detroit Red Wings",
+                        "score": "0",
+                        "winner": false,
+                        "home_away": "home",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "TOTAL",
+                                "type": "total",
+                                "summary": "15-20-5"
+                            },
+                            {
+                                "name": "Home",
+                                "abbreviation": "HOME",
+                                "type": "home",
+                                "summary": "8-10-3"
+                            },
+                            {
+                                "name": "Road",
+                                "abbreviation": "AWAY",
+                                "type": "road",
+                                "summary": "7-10-2"
+                            }
+                        ]
+                    },
+                    {
+                        "team": "Carolina Hurricanes",
+                        "score": "0",
+                        "winner": false,
+                        "home_away": "away",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "TOTAL",
+                                "type": "total",
+                                "summary": "30-6-3"
+                            },
+                            {
+                                "name": "Home",
+                                "abbreviation": "HOME",
+                                "type": "home",
+                                "summary": "15-2-2"
+                            },
+                            {
+                                "name": "Road",
+                                "abbreviation": "AWAY",
+                                "type": "road",
+                                "summary": "15-4-1"
+                            }
+                        ]
+                    }
+                ],
+                "players": []
+            },
+            {
+                "sport": "NHL",
+                "game_id": "401893037",
+                "game": "Montreal Canadiens at Tampa Bay Lightning",
+                "date": "2026-12-31T19:00Z",
+                "status": "Thu, December 31st at 2:00 PM EST",
+                "teams": [
+                    {
+                        "team": "Tampa Bay Lightning",
+                        "score": "0",
+                        "winner": false,
+                        "home_away": "home",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "TOTAL",
+                                "type": "total",
+                                "summary": "20-14-6"
+                            },
+                            {
+                                "name": "Home",
+                                "abbreviation": "HOME",
+                                "type": "home",
+                                "summary": "11-5-4"
+                            },
+                            {
+                                "name": "Road",
+                                "abbreviation": "AWAY",
+                                "type": "road",
+                                "summary": "9-9-2"
+                            }
+                        ]
+                    },
+                    {
+                        "team": "Montreal Canadiens",
+                        "score": "0",
+                        "winner": false,
+                        "home_away": "away",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "TOTAL",
+                                "type": "total",
+                                "summary": "20-13-8"
+                            },
+                            {
+                                "name": "Home",
+                                "abbreviation": "HOME",
+                                "type": "home",
+                                "summary": "9-9-4"
+                            },
+                            {
+                                "name": "Road",
+                                "abbreviation": "AWAY",
+                                "type": "road",
+                                "summary": "11-4-4"
+                            }
+                        ]
+                    }
+                ],
+                "players": []
+            },
+            {
+                "sport": "NHL",
+                "game_id": "401893038",
+                "game": "Washington Capitals at Columbus Blue Jackets",
+                "date": "2026-12-31T19:00Z",
+                "status": "Thu, December 31st at 2:00 PM EST",
+                "teams": [
+                    {
+                        "team": "Columbus Blue Jackets",
+                        "score": "0",
+                        "winner": false,
+                        "home_away": "home",
+                        "record": [
+                            {
+                                "name": "overall",
+                                "abbreviation": "TOTAL",
+                                "type": "total",
+                                "summary": "19-18-2"
+                            },
+                            {
+                                "name": "Home",
+                                "abbreviation": "HOME",
+                                "type": "home",
+                                "summary": "10-9-2"
+                            },
+                            {
+                                "name": "Road",
+                                "abbreviation": "AWAY",
+                                "type": "road",
+                                "summary": "9-9-0"
                             }
                         ]
                     },
@@ -1325,7 +2094,7 @@
                                 "name": "overall",
                                 "abbreviation": "TOTAL",
                                 "type": "total",
-                                "summary": "21-15-0"
+                                "summary": "22-15-0"
                             },
                             {
                                 "name": "Home",
@@ -1337,7 +2106,7 @@
                                 "name": "Road",
                                 "abbreviation": "AWAY",
                                 "type": "road",
-                                "summary": "10-6-0"
+                                "summary": "11-6-0"
                             }
                         ]
                     }
@@ -1346,13 +2115,13 @@
             },
             {
                 "sport": "NHL",
-                "game_id": "401893031",
-                "game": "Buffalo Sabres at Florida Panthers",
-                "date": "2026-12-31T00:00Z",
-                "status": "Wed, December 30th at 7:00 PM EST",
+                "game_id": "401893039",
+                "game": "St. Louis Blues at Vegas Golden Knights",
+                "date": "2026-12-31T20:00Z",
+                "status": "Thu, December 31st at 3:00 PM EST",
                 "teams": [
                     {
-                        "team": "Florida Panthers",
+                        "team": "Vegas Golden Knights",
                         "score": "0",
                         "winner": false,
                         "home_away": "home",
@@ -1361,24 +2130,24 @@
                                 "name": "overall",
                                 "abbreviation": "TOTAL",
                                 "type": "total",
-                                "summary": "23-11-5"
+                                "summary": "21-9-11"
                             },
                             {
                                 "name": "Home",
                                 "abbreviation": "HOME",
                                 "type": "home",
-                                "summary": "12-5-0"
+                                "summary": "11-4-5"
                             },
                             {
                                 "name": "Road",
                                 "abbreviation": "AWAY",
                                 "type": "road",
-                                "summary": "11-6-5"
+                                "summary": "10-5-6"
                             }
                         ]
                     },
                     {
-                        "team": "Buffalo Sabres",
+                        "team": "St. Louis Blues",
                         "score": "0",
                         "winner": false,
                         "home_away": "away",
@@ -1387,19 +2156,19 @@
                                 "name": "overall",
                                 "abbreviation": "TOTAL",
                                 "type": "total",
-                                "summary": "20-14-5"
+                                "summary": "21-16-4"
                             },
                             {
                                 "name": "Home",
                                 "abbreviation": "HOME",
                                 "type": "home",
-                                "summary": "10-9-0"
+                                "summary": "12-7-2"
                             },
                             {
                                 "name": "Road",
                                 "abbreviation": "AWAY",
                                 "type": "road",
-                                "summary": "10-5-5"
+                                "summary": "9-9-2"
                             }
                         ]
                     }
@@ -1408,13 +2177,13 @@
             },
             {
                 "sport": "NHL",
-                "game_id": "401893032",
-                "game": "Edmonton Oilers at Boston Bruins",
-                "date": "2026-12-31T00:30Z",
-                "status": "Wed, December 30th at 7:30 PM EST",
+                "game_id": "401891812",
+                "game": "Colorado Avalanche at Utah Mammoth",
+                "date": "2026-12-31T23:00Z",
+                "status": "Thu, December 31st at 6:00 PM EST",
                 "teams": [
                     {
-                        "team": "Boston Bruins",
+                        "team": "Utah Mammoth",
                         "score": "0",
                         "winner": false,
                         "home_away": "home",
@@ -1423,24 +2192,24 @@
                                 "name": "overall",
                                 "abbreviation": "TOTAL",
                                 "type": "total",
-                                "summary": "21-17-1"
+                                "summary": "21-15-5"
                             },
                             {
                                 "name": "Home",
                                 "abbreviation": "HOME",
                                 "type": "home",
-                                "summary": "13-10-0"
+                                "summary": "11-3-3"
                             },
                             {
                                 "name": "Road",
                                 "abbreviation": "AWAY",
                                 "type": "road",
-                                "summary": "8-7-1"
+                                "summary": "10-12-2"
                             }
                         ]
                     },
                     {
-                        "team": "Edmonton Oilers",
+                        "team": "Colorado Avalanche",
                         "score": "0",
                         "winner": false,
                         "home_away": "away",
@@ -1449,19 +2218,19 @@
                                 "name": "overall",
                                 "abbreviation": "TOTAL",
                                 "type": "total",
-                                "summary": "28-9-4"
+                                "summary": "23-10-5"
                             },
                             {
                                 "name": "Home",
                                 "abbreviation": "HOME",
                                 "type": "home",
-                                "summary": "12-5-2"
+                                "summary": "13-2-4"
                             },
                             {
                                 "name": "Road",
                                 "abbreviation": "AWAY",
                                 "type": "road",
-                                "summary": "16-4-2"
+                                "summary": "10-8-1"
                             }
                         ]
                     }
@@ -1470,13 +2239,13 @@
             },
             {
                 "sport": "NHL",
-                "game_id": "401893033",
-                "game": "Seattle Kraken at Vancouver Canucks",
-                "date": "2026-12-31T02:30Z",
-                "status": "Wed, December 30th at 9:30 PM EST",
+                "game_id": "401893040",
+                "game": "Winnipeg Jets at Calgary Flames",
+                "date": "2027-01-01T01:00Z",
+                "status": "Thu, December 31st at 8:00 PM EST",
                 "teams": [
                     {
-                        "team": "Vancouver Canucks",
+                        "team": "Calgary Flames",
                         "score": "0",
                         "winner": false,
                         "home_away": "home",
@@ -1485,24 +2254,24 @@
                                 "name": "overall",
                                 "abbreviation": "TOTAL",
                                 "type": "total",
-                                "summary": "8-31-2"
+                                "summary": "16-20-4"
                             },
                             {
                                 "name": "Home",
                                 "abbreviation": "HOME",
                                 "type": "home",
-                                "summary": "3-16-0"
+                                "summary": "9-8-1"
                             },
                             {
                                 "name": "Road",
                                 "abbreviation": "AWAY",
                                 "type": "road",
-                                "summary": "5-15-2"
+                                "summary": "7-12-3"
                             }
                         ]
                     },
                     {
-                        "team": "Seattle Kraken",
+                        "team": "Winnipeg Jets",
                         "score": "0",
                         "winner": false,
                         "home_away": "away",
@@ -1511,7 +2280,7 @@
                                 "name": "overall",
                                 "abbreviation": "TOTAL",
                                 "type": "total",
-                                "summary": "16-14-7"
+                                "summary": "20-16-5"
                             },
                             {
                                 "name": "Home",
@@ -1523,7 +2292,7 @@
                                 "name": "Road",
                                 "abbreviation": "AWAY",
                                 "type": "road",
-                                "summary": "6-6-5"
+                                "summary": "10-8-3"
                             }
                         ]
                     }
@@ -1532,13 +2301,13 @@
             },
             {
                 "sport": "NHL",
-                "game_id": "401893034",
-                "game": "Toronto Maple Leafs at Los Angeles Kings",
-                "date": "2026-12-31T03:00Z",
-                "status": "Wed, December 30th at 10:00 PM EST",
+                "game_id": "401893041",
+                "game": "New York Rangers at Dallas Stars",
+                "date": "2027-01-01T02:00Z",
+                "status": "Thu, December 31st at 9:00 PM EST",
                 "teams": [
                     {
-                        "team": "Los Angeles Kings",
+                        "team": "Dallas Stars",
                         "score": "0",
                         "winner": false,
                         "home_away": "home",
@@ -1547,24 +2316,24 @@
                                 "name": "overall",
                                 "abbreviation": "TOTAL",
                                 "type": "total",
-                                "summary": "17-17-3"
+                                "summary": "22-13-3"
                             },
                             {
                                 "name": "Home",
                                 "abbreviation": "HOME",
                                 "type": "home",
-                                "summary": "7-10-0"
+                                "summary": "13-7-0"
                             },
                             {
                                 "name": "Road",
                                 "abbreviation": "AWAY",
                                 "type": "road",
-                                "summary": "10-7-3"
+                                "summary": "9-6-3"
                             }
                         ]
                     },
                     {
-                        "team": "Toronto Maple Leafs",
+                        "team": "New York Rangers",
                         "score": "0",
                         "winner": false,
                         "home_away": "away",
@@ -1573,19 +2342,19 @@
                                 "name": "overall",
                                 "abbreviation": "TOTAL",
                                 "type": "total",
-                                "summary": "13-21-7"
+                                "summary": "21-16-3"
                             },
                             {
                                 "name": "Home",
                                 "abbreviation": "HOME",
                                 "type": "home",
-                                "summary": "6-14-2"
+                                "summary": "14-6-1"
                             },
                             {
                                 "name": "Road",
                                 "abbreviation": "AWAY",
                                 "type": "road",
-                                "summary": "7-7-5"
+                                "summary": "7-10-2"
                             }
                         ]
                     }
@@ -1606,27 +2375,27 @@
                             "abbreviation": "BOS",
                             "team_id": "2",
                             "stats": {
-                                "avgPointsAgainst": "104.4",
+                                "avgPointsAgainst": "104.2",
                                 "avgPointsFor": "114.8",
-                                "differential": "+10.4",
+                                "differential": "+10.6",
                                 "divisionWinPercent": "1.000",
                                 "gamesBehind": "-",
-                                "leagueWinPercent": "0.870",
+                                "leagueWinPercent": "0.875",
                                 "losses": "8",
                                 "playoffSeed": "1",
-                                "pointDifferential": "+333",
-                                "points": "8.0",
-                                "pointsAgainst": "3340",
-                                "pointsFor": "3673",
-                                "streak": "W12",
-                                "winPercent": ".750",
-                                "wins": "24",
-                                "gamesAhead": "20",
-                                "overall": "24-8",
+                                "pointDifferential": "+348",
+                                "points": "8.5",
+                                "pointsAgainst": "3440",
+                                "pointsFor": "3788",
+                                "streak": "W13",
+                                "winPercent": ".758",
+                                "wins": "25",
+                                "gamesAhead": "20.5",
+                                "overall": "25-8",
                                 "Home": "14-2",
-                                "Road": "10-6",
+                                "Road": "11-6",
                                 "vs. Div.": "5-0",
-                                "vs. Conf.": "20-3",
+                                "vs. Conf.": "21-3",
                                 "Last Ten Games": "10-0"
                             },
                             "rank": 1
@@ -1636,25 +2405,25 @@
                             "abbreviation": "PHI",
                             "team_id": "20",
                             "stats": {
-                                "avgPointsAgainst": "111.4",
-                                "avgPointsFor": "111.5",
-                                "differential": "+0.1",
+                                "avgPointsAgainst": "111.8",
+                                "avgPointsFor": "111.7",
+                                "differential": "-0.1",
                                 "divisionWinPercent": "0.800",
-                                "gamesBehind": "2.5",
+                                "gamesBehind": "3.5",
                                 "leagueWinPercent": "0.667",
-                                "losses": "11",
+                                "losses": "12",
                                 "playoffSeed": "2",
-                                "pointDifferential": "+4",
-                                "points": "5.5",
-                                "pointsAgainst": "3677",
-                                "pointsFor": "3681",
-                                "streak": "W3",
-                                "winPercent": ".667",
+                                "pointDifferential": "-2",
+                                "points": "5.0",
+                                "pointsAgainst": "3800",
+                                "pointsFor": "3798",
+                                "streak": "L1",
+                                "winPercent": ".647",
                                 "wins": "22",
-                                "gamesAhead": "17.5",
-                                "overall": "22-11",
+                                "gamesAhead": "17",
+                                "overall": "22-12",
                                 "Home": "11-6",
-                                "Road": "11-5",
+                                "Road": "11-6",
                                 "vs. Div.": "4-1",
                                 "vs. Conf.": "16-8",
                                 "Last Ten Games": "4-6"
@@ -1670,7 +2439,7 @@
                                 "avgPointsFor": "117.0",
                                 "differential": "-0.5",
                                 "divisionWinPercent": "0.600",
-                                "gamesBehind": "4.5",
+                                "gamesBehind": "5",
                                 "leagueWinPercent": "0.650",
                                 "losses": "13",
                                 "playoffSeed": "3",
@@ -1692,6 +2461,36 @@
                             "rank": 3
                         },
                         {
+                            "team": "Detroit Pistons",
+                            "abbreviation": "DET",
+                            "team_id": "8",
+                            "stats": {
+                                "avgPointsAgainst": "107.6",
+                                "avgPointsFor": "111.3",
+                                "differential": "+3.7",
+                                "divisionWinPercent": "0.750",
+                                "gamesBehind": "5",
+                                "leagueWinPercent": "0.542",
+                                "losses": "13",
+                                "playoffSeed": "4",
+                                "pointDifferential": "+122",
+                                "points": "3.5",
+                                "pointsAgainst": "3550",
+                                "pointsFor": "3672",
+                                "streak": "W3",
+                                "winPercent": ".606",
+                                "wins": "20",
+                                "gamesAhead": "15.5",
+                                "overall": "20-13",
+                                "Home": "9-7",
+                                "Road": "11-6",
+                                "vs. Div.": "3-1",
+                                "vs. Conf.": "13-11",
+                                "Last Ten Games": "5-5"
+                            },
+                            "rank": 4
+                        },
+                        {
                             "team": "Atlanta Hawks",
                             "abbreviation": "ATL",
                             "team_id": "1",
@@ -1700,10 +2499,10 @@
                                 "avgPointsFor": "113.4",
                                 "differential": "+1.3",
                                 "divisionWinPercent": "0.667",
-                                "gamesBehind": "5",
+                                "gamesBehind": "5.5",
                                 "leagueWinPercent": "0.727",
                                 "losses": "13",
-                                "playoffSeed": "4",
+                                "playoffSeed": "5",
                                 "pointDifferential": "+42",
                                 "points": "3.0",
                                 "pointsAgainst": "3586",
@@ -1719,36 +2518,6 @@
                                 "vs. Conf.": "16-6",
                                 "Last Ten Games": "5-5"
                             },
-                            "rank": 4
-                        },
-                        {
-                            "team": "Detroit Pistons",
-                            "abbreviation": "DET",
-                            "team_id": "8",
-                            "stats": {
-                                "avgPointsAgainst": "107.9",
-                                "avgPointsFor": "111.2",
-                                "differential": "+3.3",
-                                "divisionWinPercent": "0.750",
-                                "gamesBehind": "5",
-                                "leagueWinPercent": "0.542",
-                                "losses": "13",
-                                "playoffSeed": "5",
-                                "pointDifferential": "+104",
-                                "points": "3.0",
-                                "pointsAgainst": "3453",
-                                "pointsFor": "3557",
-                                "streak": "W2",
-                                "winPercent": ".594",
-                                "wins": "19",
-                                "gamesAhead": "15",
-                                "overall": "19-13",
-                                "Home": "8-7",
-                                "Road": "11-6",
-                                "vs. Div.": "3-1",
-                                "vs. Conf.": "13-11",
-                                "Last Ten Games": "5-5"
-                            },
                             "rank": 5
                         },
                         {
@@ -1760,7 +2529,7 @@
                                 "avgPointsFor": "108.3",
                                 "differential": "+0.6",
                                 "divisionWinPercent": "0.143",
-                                "gamesBehind": "7",
+                                "gamesBehind": "7.5",
                                 "leagueWinPercent": "0.520",
                                 "losses": "15",
                                 "playoffSeed": "6",
@@ -1786,28 +2555,28 @@
                             "abbreviation": "NY",
                             "team_id": "18",
                             "stats": {
-                                "avgPointsAgainst": "106.8",
-                                "avgPointsFor": "108.8",
-                                "differential": "+2.0",
+                                "avgPointsAgainst": "106.9",
+                                "avgPointsFor": "109.0",
+                                "differential": "+2.1",
                                 "divisionWinPercent": "0.571",
                                 "gamesBehind": "8",
                                 "leagueWinPercent": "0.462",
                                 "losses": "16",
                                 "playoffSeed": "7",
-                                "pointDifferential": "+65",
-                                "points": "0.0",
-                                "pointsAgainst": "3417",
-                                "pointsFor": "3482",
-                                "streak": "W1",
-                                "winPercent": ".500",
-                                "wins": "16",
-                                "gamesAhead": "12",
-                                "overall": "16-16",
+                                "pointDifferential": "+69",
+                                "points": "0.5",
+                                "pointsAgainst": "3528",
+                                "pointsFor": "3597",
+                                "streak": "W2",
+                                "winPercent": ".515",
+                                "wins": "17",
+                                "gamesAhead": "12.5",
+                                "overall": "17-16",
                                 "Home": "8-8",
-                                "Road": "8-8",
+                                "Road": "9-8",
                                 "vs. Div.": "4-3",
                                 "vs. Conf.": "12-14",
-                                "Last Ten Games": "4-6"
+                                "Last Ten Games": "5-5"
                             },
                             "rank": 7
                         },
@@ -1820,7 +2589,7 @@
                                 "avgPointsFor": "115.7",
                                 "differential": "-1.3",
                                 "divisionWinPercent": "0.571",
-                                "gamesBehind": "9.5",
+                                "gamesBehind": "10",
                                 "leagueWinPercent": "0.480",
                                 "losses": "18",
                                 "playoffSeed": "8",
@@ -1850,7 +2619,7 @@
                                 "avgPointsFor": "113.7",
                                 "differential": "+0.4",
                                 "divisionWinPercent": "0.400",
-                                "gamesBehind": "9.5",
+                                "gamesBehind": "10",
                                 "leagueWinPercent": "0.389",
                                 "losses": "18",
                                 "playoffSeed": "9",
@@ -1880,7 +2649,7 @@
                                 "avgPointsFor": "105.7",
                                 "differential": "-2.4",
                                 "divisionWinPercent": "0.727",
-                                "gamesBehind": "10",
+                                "gamesBehind": "10.5",
                                 "leagueWinPercent": "0.480",
                                 "losses": "18",
                                 "playoffSeed": "10",
@@ -1906,27 +2675,27 @@
                             "abbreviation": "TOR",
                             "team_id": "28",
                             "stats": {
-                                "avgPointsAgainst": "111.3",
-                                "avgPointsFor": "110.3",
-                                "differential": "-1.0",
+                                "avgPointsAgainst": "110.9",
+                                "avgPointsFor": "110.4",
+                                "differential": "-0.5",
                                 "divisionWinPercent": "0.200",
                                 "gamesBehind": "11",
-                                "leagueWinPercent": "0.444",
+                                "leagueWinPercent": "0.474",
                                 "losses": "19",
                                 "playoffSeed": "11",
-                                "pointDifferential": "-30",
-                                "points": "-3.0",
-                                "pointsAgainst": "3561",
-                                "pointsFor": "3531",
-                                "streak": "W1",
-                                "winPercent": ".406",
-                                "wins": "13",
-                                "gamesAhead": "9",
-                                "overall": "13-19",
-                                "Home": "8-8",
+                                "pointDifferential": "-17",
+                                "points": "-2.5",
+                                "pointsAgainst": "3661",
+                                "pointsFor": "3644",
+                                "streak": "W2",
+                                "winPercent": ".424",
+                                "wins": "14",
+                                "gamesAhead": "9.5",
+                                "overall": "14-19",
+                                "Home": "9-8",
                                 "Road": "5-11",
                                 "vs. Div.": "1-4",
-                                "vs. Conf.": "8-10",
+                                "vs. Conf.": "9-10",
                                 "Last Ten Games": "4-6"
                             },
                             "rank": 11
@@ -1936,28 +2705,28 @@
                             "abbreviation": "CHI",
                             "team_id": "4",
                             "stats": {
-                                "avgPointsAgainst": "118.5",
-                                "avgPointsFor": "115.4",
-                                "differential": "-3.1",
+                                "avgPointsAgainst": "118.4",
+                                "avgPointsFor": "114.9",
+                                "differential": "-3.5",
                                 "divisionWinPercent": "0.500",
-                                "gamesBehind": "11",
-                                "leagueWinPercent": "0.360",
-                                "losses": "19",
+                                "gamesBehind": "12",
+                                "leagueWinPercent": "0.346",
+                                "losses": "20",
                                 "playoffSeed": "12",
-                                "pointDifferential": "-100",
-                                "points": "-3.0",
-                                "pointsAgainst": "3793",
-                                "pointsFor": "3693",
-                                "streak": "L2",
-                                "winPercent": ".406",
+                                "pointDifferential": "-115",
+                                "points": "-3.5",
+                                "pointsAgainst": "3908",
+                                "pointsFor": "3793",
+                                "streak": "L3",
+                                "winPercent": ".394",
                                 "wins": "13",
-                                "gamesAhead": "9",
-                                "overall": "13-19",
-                                "Home": "6-10",
+                                "gamesAhead": "8.5",
+                                "overall": "13-20",
+                                "Home": "6-11",
                                 "Road": "7-9",
                                 "vs. Div.": "3-3",
-                                "vs. Conf.": "9-16",
-                                "Last Ten Games": "5-5"
+                                "vs. Conf.": "9-17",
+                                "Last Ten Games": "4-6"
                             },
                             "rank": 12
                         },
@@ -1970,7 +2739,7 @@
                                 "avgPointsFor": "110.1",
                                 "differential": "-4.5",
                                 "divisionWinPercent": "0.000",
-                                "gamesBehind": "12.5",
+                                "gamesBehind": "13",
                                 "leagueWinPercent": "0.333",
                                 "losses": "21",
                                 "playoffSeed": "13",
@@ -1997,27 +2766,27 @@
                             "team_id": "27",
                             "stats": {
                                 "avgPointsAgainst": "115.2",
-                                "avgPointsFor": "109.2",
-                                "differential": "-6.0",
+                                "avgPointsFor": "108.9",
+                                "differential": "-6.3",
                                 "divisionWinPercent": "0.300",
-                                "gamesBehind": "12.5",
-                                "leagueWinPercent": "0.379",
-                                "losses": "21",
+                                "gamesBehind": "13.5",
+                                "leagueWinPercent": "0.367",
+                                "losses": "22",
                                 "playoffSeed": "14",
-                                "pointDifferential": "-200",
-                                "points": "-4.5",
-                                "pointsAgainst": "3803",
-                                "pointsFor": "3603",
-                                "streak": "L1",
-                                "winPercent": ".364",
+                                "pointDifferential": "-213",
+                                "points": "-5.0",
+                                "pointsAgainst": "3916",
+                                "pointsFor": "3703",
+                                "streak": "L2",
+                                "winPercent": ".353",
                                 "wins": "12",
-                                "gamesAhead": "7.5",
-                                "overall": "12-21",
+                                "gamesAhead": "7",
+                                "overall": "12-22",
                                 "Home": "7-9",
-                                "Road": "5-12",
+                                "Road": "5-13",
                                 "vs. Div.": "3-7",
-                                "vs. Conf.": "11-18",
-                                "Last Ten Games": "4-6"
+                                "vs. Conf.": "11-19",
+                                "Last Ten Games": "3-7"
                             },
                             "rank": 14
                         },
@@ -2030,7 +2799,7 @@
                                 "avgPointsFor": "108.5",
                                 "differential": "-11.1",
                                 "divisionWinPercent": "0.250",
-                                "gamesBehind": "20",
+                                "gamesBehind": "20.5",
                                 "leagueWinPercent": "0.158",
                                 "losses": "29",
                                 "playoffSeed": "15",
@@ -2121,28 +2890,28 @@
                             "abbreviation": "HOU",
                             "team_id": "10",
                             "stats": {
-                                "avgPointsAgainst": "110.0",
-                                "avgPointsFor": "117.6",
-                                "differential": "+7.6",
+                                "avgPointsAgainst": "109.9",
+                                "avgPointsFor": "117.2",
+                                "differential": "+7.3",
                                 "divisionWinPercent": "0.750",
-                                "gamesBehind": "5.5",
-                                "leagueWinPercent": "0.667",
-                                "losses": "10",
+                                "gamesBehind": "6",
+                                "leagueWinPercent": "0.632",
+                                "losses": "11",
                                 "playoffSeed": "3",
-                                "pointDifferential": "+241",
-                                "points": "6.0",
-                                "pointsAgainst": "3521",
-                                "pointsFor": "3762",
-                                "streak": "L2",
-                                "winPercent": ".688",
+                                "pointDifferential": "+240",
+                                "points": "5.5",
+                                "pointsAgainst": "3627",
+                                "pointsFor": "3867",
+                                "streak": "L3",
+                                "winPercent": ".667",
                                 "wins": "22",
-                                "gamesAhead": "17.5",
-                                "overall": "22-10",
+                                "gamesAhead": "17",
+                                "overall": "22-11",
                                 "Home": "14-3",
-                                "Road": "8-7",
+                                "Road": "8-8",
                                 "vs. Div.": "3-1",
-                                "vs. Conf.": "12-6",
-                                "Last Ten Games": "5-5"
+                                "vs. Conf.": "12-7",
+                                "Last Ten Games": "4-6"
                             },
                             "rank": 3
                         },
@@ -2331,28 +3100,28 @@
                             "abbreviation": "PHX",
                             "team_id": "21",
                             "stats": {
-                                "avgPointsAgainst": "113.5",
-                                "avgPointsFor": "111.9",
-                                "differential": "-1.6",
+                                "avgPointsAgainst": "113.6",
+                                "avgPointsFor": "112.2",
+                                "differential": "-1.4",
                                 "divisionWinPercent": "0.625",
-                                "gamesBehind": "11.5",
+                                "gamesBehind": "11",
                                 "leagueWinPercent": "0.423",
                                 "losses": "16",
                                 "playoffSeed": "10",
-                                "pointDifferential": "-52",
-                                "points": "0.0",
-                                "pointsAgainst": "3632",
-                                "pointsFor": "3580",
-                                "streak": "W1",
-                                "winPercent": ".500",
-                                "wins": "16",
-                                "gamesAhead": "11.5",
-                                "overall": "16-16",
-                                "Home": "8-9",
+                                "pointDifferential": "-46",
+                                "points": "0.5",
+                                "pointsAgainst": "3749",
+                                "pointsFor": "3703",
+                                "streak": "W2",
+                                "winPercent": ".515",
+                                "wins": "17",
+                                "gamesAhead": "12",
+                                "overall": "17-16",
+                                "Home": "9-9",
                                 "Road": "8-7",
                                 "vs. Div.": "5-3",
                                 "vs. Conf.": "11-15",
-                                "Last Ten Games": "6-4"
+                                "Last Ten Games": "7-3"
                             },
                             "rank": 10
                         },
@@ -2361,27 +3130,27 @@
                             "abbreviation": "GS",
                             "team_id": "9",
                             "stats": {
-                                "avgPointsAgainst": "113.4",
-                                "avgPointsFor": "112.6",
-                                "differential": "-0.8",
+                                "avgPointsAgainst": "113.1",
+                                "avgPointsFor": "112.4",
+                                "differential": "-0.7",
                                 "divisionWinPercent": "0.556",
-                                "gamesBehind": "12",
-                                "leagueWinPercent": "0.423",
+                                "gamesBehind": "11.5",
+                                "leagueWinPercent": "0.444",
                                 "losses": "17",
                                 "playoffSeed": "11",
-                                "pointDifferential": "-25",
-                                "points": "-0.5",
-                                "pointsAgainst": "3742",
-                                "pointsFor": "3717",
-                                "streak": "L1",
-                                "winPercent": ".485",
-                                "wins": "16",
-                                "gamesAhead": "11",
-                                "overall": "16-17",
-                                "Home": "11-4",
+                                "pointDifferential": "-24",
+                                "points": "0.0",
+                                "pointsAgainst": "3847",
+                                "pointsFor": "3823",
+                                "streak": "W1",
+                                "winPercent": ".500",
+                                "wins": "17",
+                                "gamesAhead": "11.5",
+                                "overall": "17-17",
+                                "Home": "12-4",
                                 "Road": "5-13",
                                 "vs. Div.": "5-4",
-                                "vs. Conf.": "11-15",
+                                "vs. Conf.": "12-15",
                                 "Last Ten Games": "3-7"
                             },
                             "rank": 11
@@ -2392,27 +3161,27 @@
                             "team_id": "26",
                             "stats": {
                                 "avgPointsAgainst": "117.3",
-                                "avgPointsFor": "111.8",
-                                "differential": "-5.5",
+                                "avgPointsFor": "111.7",
+                                "differential": "-5.6",
                                 "divisionWinPercent": "0.000",
-                                "gamesBehind": "19",
+                                "gamesBehind": "19.5",
                                 "leagueWinPercent": "0.280",
-                                "losses": "24",
+                                "losses": "25",
                                 "playoffSeed": "12",
-                                "pointDifferential": "-184",
-                                "points": "-7.5",
-                                "pointsAgainst": "3872",
-                                "pointsFor": "3688",
-                                "streak": "W1",
-                                "winPercent": ".273",
+                                "pointDifferential": "-188",
+                                "points": "-8.0",
+                                "pointsAgainst": "3987",
+                                "pointsFor": "3799",
+                                "streak": "L1",
+                                "winPercent": ".265",
                                 "wins": "9",
-                                "gamesAhead": "4",
-                                "overall": "9-24",
-                                "Home": "3-13",
+                                "gamesAhead": "3.5",
+                                "overall": "9-25",
+                                "Home": "3-14",
                                 "Road": "6-11",
                                 "vs. Div.": "0-6",
                                 "vs. Conf.": "7-18",
-                                "Last Ten Games": "4-6"
+                                "Last Ten Games": "3-7"
                             },
                             "rank": 12
                         },
@@ -2422,24 +3191,24 @@
                             "team_id": "3",
                             "stats": {
                                 "avgPointsAgainst": "118.1",
-                                "avgPointsFor": "111.8",
-                                "differential": "-6.3",
+                                "avgPointsFor": "111.3",
+                                "differential": "-6.8",
                                 "divisionWinPercent": "0.200",
-                                "gamesBehind": "20.5",
+                                "gamesBehind": "21",
                                 "leagueWinPercent": "0.269",
-                                "losses": "26",
+                                "losses": "27",
                                 "playoffSeed": "13",
-                                "pointDifferential": "-217",
-                                "points": "-9.0",
-                                "pointsAgainst": "4017",
-                                "pointsFor": "3800",
-                                "streak": "L8",
-                                "winPercent": ".235",
+                                "pointDifferential": "-235",
+                                "points": "-9.5",
+                                "pointsAgainst": "4132",
+                                "pointsFor": "3897",
+                                "streak": "L9",
+                                "winPercent": ".229",
                                 "wins": "8",
-                                "gamesAhead": "2.5",
-                                "overall": "8-26",
+                                "gamesAhead": "2",
+                                "overall": "8-27",
                                 "Home": "4-15",
-                                "Road": "4-11",
+                                "Road": "4-12",
                                 "vs. Div.": "1-4",
                                 "vs. Conf.": "7-19",
                                 "Last Ten Games": "1-9"
@@ -2509,7 +3278,7 @@
                     ]
                 }
             ],
-            "last_updated": "2026-12-30T18:17:09.137452+00:00"
+            "last_updated": "2026-12-31T18:24:42.489100+00:00"
         },
         "NFL": {
             "sport": "NFL",
@@ -3499,7 +4268,7 @@
                     ]
                 }
             ],
-            "last_updated": "2026-12-30T18:17:11.619589+00:00"
+            "last_updated": "2026-12-31T18:24:43.760406+00:00"
         },
         "NHL": {
             "sport": "NHL",
@@ -3616,32 +4385,66 @@
                             "stats": {
                                 "otLosses": "5",
                                 "differential": "+0.5",
-                                "gamesBehind": "12",
-                                "gamesPlayed": "39",
+                                "gamesBehind": "10",
+                                "gamesPlayed": "40",
                                 "losses": "11",
                                 "playoffSeed": "4",
-                                "pointDifferential": "+19",
-                                "points": "51",
-                                "pointsAgainst": "112",
-                                "pointsFor": "131",
-                                "streak": "W2",
-                                "wins": "23",
+                                "pointDifferential": "+20",
+                                "points": "53",
+                                "pointsAgainst": "115",
+                                "pointsFor": "135",
+                                "streak": "W3",
+                                "wins": "24",
                                 "overtimeLosses": "5",
-                                "overtimeWins": "4",
-                                "pointsDiff": "+19",
+                                "overtimeWins": "5",
+                                "pointsDiff": "+20",
                                 "regLosses": "6",
                                 "regWins": "19",
                                 "rotLosses": "10",
                                 "rotWins": "22",
                                 "shootoutLosses": "1",
-                                "shootoutWins": "1",
-                                "overall": "23-11-5, 51 PTS",
-                                "Home": "12-5-0",
+                                "shootoutWins": "2",
+                                "overall": "24-11-5, 53 PTS",
+                                "Home": "13-5-0",
                                 "Road": "11-6-5",
-                                "Last Ten Games": "6-2-2, 0 PTS",
-                                "vs. Div.": "7-6-1, 0 PTS"
+                                "Last Ten Games": "7-1-2, 0 PTS",
+                                "vs. Div.": "8-6-1, 0 PTS"
                             },
                             "rank": 4
+                        },
+                        {
+                            "team": "Washington Capitals",
+                            "abbreviation": "WSH",
+                            "team_id": "23",
+                            "stats": {
+                                "otLosses": "0",
+                                "differential": "+0.4",
+                                "gamesBehind": "19",
+                                "gamesPlayed": "37",
+                                "losses": "15",
+                                "playoffSeed": "10",
+                                "pointDifferential": "+15",
+                                "points": "44",
+                                "pointsAgainst": "120",
+                                "pointsFor": "135",
+                                "streak": "W4",
+                                "wins": "22",
+                                "overtimeLosses": "0",
+                                "overtimeWins": "2",
+                                "pointsDiff": "+15",
+                                "regLosses": "15",
+                                "regWins": "20",
+                                "rotLosses": "15",
+                                "rotWins": "22",
+                                "shootoutLosses": "0",
+                                "shootoutWins": "0",
+                                "overall": "22-15-0, 44 PTS",
+                                "Home": "11-9-0",
+                                "Road": "11-6-0",
+                                "Last Ten Games": "8-2-0, 0 PTS",
+                                "vs. Div.": "8-3-0, 0 PTS"
+                            },
+                            "rank": 5
                         },
                         {
                             "team": "New York Rangers",
@@ -3653,7 +4456,7 @@
                                 "gamesBehind": "18",
                                 "gamesPlayed": "40",
                                 "losses": "16",
-                                "playoffSeed": "9",
+                                "playoffSeed": "8",
                                 "pointDifferential": "-10",
                                 "points": "45",
                                 "pointsAgainst": "125",
@@ -3675,7 +4478,7 @@
                                 "Last Ten Games": "6-3-1, 0 PTS",
                                 "vs. Div.": "5-7-2, 0 PTS"
                             },
-                            "rank": 5
+                            "rank": 6
                         },
                         {
                             "team": "Boston Bruins",
@@ -3683,65 +4486,31 @@
                             "team_id": "1",
                             "stats": {
                                 "otLosses": "1",
-                                "differential": "+0.3",
+                                "differential": "+0.1",
                                 "gamesBehind": "20",
-                                "gamesPlayed": "39",
-                                "losses": "17",
-                                "playoffSeed": "10",
-                                "pointDifferential": "+10",
+                                "gamesPlayed": "40",
+                                "losses": "18",
+                                "playoffSeed": "11",
+                                "pointDifferential": "+7",
                                 "points": "43",
-                                "pointsAgainst": "122",
-                                "pointsFor": "132",
-                                "streak": "W2",
+                                "pointsAgainst": "126",
+                                "pointsFor": "133",
+                                "streak": "L1",
                                 "wins": "21",
                                 "overtimeLosses": "1",
                                 "overtimeWins": "5",
-                                "pointsDiff": "+10",
-                                "regLosses": "16",
+                                "pointsDiff": "+7",
+                                "regLosses": "17",
                                 "regWins": "16",
-                                "rotLosses": "17",
+                                "rotLosses": "18",
                                 "rotWins": "20",
                                 "shootoutLosses": "0",
                                 "shootoutWins": "1",
-                                "overall": "21-17-1, 43 PTS",
-                                "Home": "13-10-0",
+                                "overall": "21-18-1, 43 PTS",
+                                "Home": "13-11-0",
                                 "Road": "8-7-1",
-                                "Last Ten Games": "4-6-0, 0 PTS",
+                                "Last Ten Games": "3-7-0, 0 PTS",
                                 "vs. Div.": "5-4-0, 0 PTS"
-                            },
-                            "rank": 6
-                        },
-                        {
-                            "team": "Washington Capitals",
-                            "abbreviation": "WSH",
-                            "team_id": "23",
-                            "stats": {
-                                "otLosses": "0",
-                                "differential": "+0.3",
-                                "gamesBehind": "21",
-                                "gamesPlayed": "36",
-                                "losses": "15",
-                                "playoffSeed": "11",
-                                "pointDifferential": "+13",
-                                "points": "42",
-                                "pointsAgainst": "118",
-                                "pointsFor": "131",
-                                "streak": "W3",
-                                "wins": "21",
-                                "overtimeLosses": "0",
-                                "overtimeWins": "2",
-                                "pointsDiff": "+13",
-                                "regLosses": "15",
-                                "regWins": "19",
-                                "rotLosses": "15",
-                                "rotWins": "21",
-                                "shootoutLosses": "0",
-                                "shootoutWins": "0",
-                                "overall": "21-15-0, 42 PTS",
-                                "Home": "11-9-0",
-                                "Road": "10-6-0",
-                                "Last Ten Games": "8-2-0, 0 PTS",
-                                "vs. Div.": "7-3-0, 0 PTS"
                             },
                             "rank": 7
                         },
@@ -3818,32 +4587,32 @@
                             "abbreviation": "BUF",
                             "team_id": "2",
                             "stats": {
-                                "otLosses": "5",
+                                "otLosses": "6",
                                 "differential": "0.0",
-                                "gamesBehind": "18",
-                                "gamesPlayed": "39",
+                                "gamesBehind": "17",
+                                "gamesPlayed": "40",
                                 "losses": "14",
                                 "playoffSeed": "7",
-                                "pointDifferential": "0",
-                                "points": "45",
-                                "pointsAgainst": "128",
-                                "pointsFor": "128",
-                                "streak": "L1",
+                                "pointDifferential": "-1",
+                                "points": "46",
+                                "pointsAgainst": "132",
+                                "pointsFor": "131",
+                                "streak": "L2",
                                 "wins": "20",
-                                "overtimeLosses": "5",
+                                "overtimeLosses": "6",
                                 "overtimeWins": "6",
-                                "pointsDiff": "0",
-                                "regLosses": "9",
+                                "pointsDiff": "-1",
+                                "regLosses": "8",
                                 "regWins": "14",
-                                "rotLosses": "12",
+                                "rotLosses": "11",
                                 "rotWins": "20",
-                                "shootoutLosses": "2",
+                                "shootoutLosses": "3",
                                 "shootoutWins": "0",
-                                "overall": "20-14-5, 45 PTS",
+                                "overall": "20-14-6, 46 PTS",
                                 "Home": "10-9-0",
-                                "Road": "10-5-5",
-                                "Last Ten Games": "7-3-0, 0 PTS",
-                                "vs. Div.": "5-4-2, 0 PTS"
+                                "Road": "10-5-6",
+                                "Last Ten Games": "7-2-1, 0 PTS",
+                                "vs. Div.": "5-4-3, 0 PTS"
                             },
                             "rank": 10
                         },
@@ -3855,29 +4624,29 @@
                                 "otLosses": "7",
                                 "differential": "0.0",
                                 "gamesBehind": "18",
-                                "gamesPlayed": "39",
-                                "losses": "13",
-                                "playoffSeed": "8",
-                                "pointDifferential": "+2",
+                                "gamesPlayed": "40",
+                                "losses": "14",
+                                "playoffSeed": "9",
+                                "pointDifferential": "0",
                                 "points": "45",
-                                "pointsAgainst": "112",
-                                "pointsFor": "114",
-                                "streak": "W1",
+                                "pointsAgainst": "116",
+                                "pointsFor": "116",
+                                "streak": "L1",
                                 "wins": "19",
                                 "overtimeLosses": "7",
                                 "overtimeWins": "6",
-                                "pointsDiff": "+2",
-                                "regLosses": "6",
+                                "pointsDiff": "0",
+                                "regLosses": "7",
                                 "regWins": "13",
-                                "rotLosses": "10",
+                                "rotLosses": "11",
                                 "rotWins": "17",
                                 "shootoutLosses": "3",
                                 "shootoutWins": "2",
-                                "overall": "19-13-7, 45 PTS",
-                                "Home": "9-8-3",
+                                "overall": "19-14-7, 45 PTS",
+                                "Home": "9-9-3",
                                 "Road": "10-5-4",
-                                "Last Ten Games": "5-3-2, 0 PTS",
-                                "vs. Div.": "5-2-2, 0 PTS"
+                                "Last Ten Games": "5-4-1, 0 PTS",
+                                "vs. Div.": "5-3-2, 0 PTS"
                             },
                             "rank": 11
                         },
@@ -4025,27 +4794,27 @@
                                 "otLosses": "7",
                                 "differential": "-0.6",
                                 "gamesBehind": "30",
-                                "gamesPlayed": "41",
-                                "losses": "21",
+                                "gamesPlayed": "42",
+                                "losses": "22",
                                 "playoffSeed": "16",
-                                "pointDifferential": "-23",
+                                "pointDifferential": "-24",
                                 "points": "33",
-                                "pointsAgainst": "138",
-                                "pointsFor": "115",
-                                "streak": "W1",
+                                "pointsAgainst": "141",
+                                "pointsFor": "117",
+                                "streak": "L1",
                                 "wins": "13",
                                 "overtimeLosses": "7",
                                 "overtimeWins": "2",
-                                "pointsDiff": "-23",
-                                "regLosses": "14",
+                                "pointsDiff": "-24",
+                                "regLosses": "15",
                                 "regWins": "11",
-                                "rotLosses": "19",
+                                "rotLosses": "20",
                                 "rotWins": "13",
                                 "shootoutLosses": "2",
                                 "shootoutWins": "0",
-                                "overall": "13-21-7, 33 PTS",
+                                "overall": "13-22-7, 33 PTS",
                                 "Home": "6-14-2",
-                                "Road": "7-7-5",
+                                "Road": "7-8-5",
                                 "Last Ten Games": "2-6-2, 0 PTS",
                                 "vs. Div.": "1-6-2, 0 PTS"
                             },
@@ -4064,27 +4833,27 @@
                                 "otLosses": "4",
                                 "differential": "+0.9",
                                 "gamesBehind": "-",
-                                "gamesPlayed": "41",
+                                "gamesPlayed": "42",
                                 "losses": "9",
                                 "playoffSeed": "1",
-                                "pointDifferential": "+35",
-                                "points": "60",
-                                "pointsAgainst": "112",
-                                "pointsFor": "147",
-                                "streak": "L1",
-                                "wins": "28",
+                                "pointDifferential": "+38",
+                                "points": "62",
+                                "pointsAgainst": "113",
+                                "pointsFor": "151",
+                                "streak": "W1",
+                                "wins": "29",
                                 "overtimeLosses": "4",
                                 "overtimeWins": "8",
-                                "pointsDiff": "+35",
+                                "pointsDiff": "+38",
                                 "regLosses": "5",
-                                "regWins": "20",
+                                "regWins": "21",
                                 "rotLosses": "6",
-                                "rotWins": "26",
+                                "rotWins": "27",
                                 "shootoutLosses": "3",
                                 "shootoutWins": "2",
-                                "overall": "28-9-4, 60 PTS",
+                                "overall": "29-9-4, 62 PTS",
                                 "Home": "12-5-2",
-                                "Road": "16-4-2",
+                                "Road": "17-4-2",
                                 "Last Ten Games": "8-2-0, 0 PTS",
                                 "vs. Div.": "9-3-1, 0 PTS"
                             },
@@ -4097,7 +4866,7 @@
                             "stats": {
                                 "otLosses": "7",
                                 "differential": "+0.6",
-                                "gamesBehind": "3",
+                                "gamesBehind": "5",
                                 "gamesPlayed": "41",
                                 "losses": "9",
                                 "playoffSeed": "2",
@@ -4131,7 +4900,7 @@
                             "stats": {
                                 "otLosses": "5",
                                 "differential": "+1.0",
-                                "gamesBehind": "9",
+                                "gamesBehind": "11",
                                 "gamesPlayed": "38",
                                 "losses": "10",
                                 "playoffSeed": "4",
@@ -4165,7 +4934,7 @@
                             "stats": {
                                 "otLosses": "3",
                                 "differential": "+0.3",
-                                "gamesBehind": "13",
+                                "gamesBehind": "15",
                                 "gamesPlayed": "38",
                                 "losses": "13",
                                 "playoffSeed": "6",
@@ -4199,7 +4968,7 @@
                             "stats": {
                                 "otLosses": "11",
                                 "differential": "+0.4",
-                                "gamesBehind": "7",
+                                "gamesBehind": "9",
                                 "gamesPlayed": "41",
                                 "losses": "9",
                                 "playoffSeed": "3",
@@ -4233,7 +5002,7 @@
                             "stats": {
                                 "otLosses": "9",
                                 "differential": "+0.3",
-                                "gamesBehind": "9",
+                                "gamesBehind": "11",
                                 "gamesPlayed": "40",
                                 "losses": "10",
                                 "playoffSeed": "5",
@@ -4267,7 +5036,7 @@
                             "stats": {
                                 "otLosses": "5",
                                 "differential": "-0.2",
-                                "gamesBehind": "13",
+                                "gamesBehind": "15",
                                 "gamesPlayed": "41",
                                 "losses": "15",
                                 "playoffSeed": "7",
@@ -4301,7 +5070,7 @@
                             "stats": {
                                 "otLosses": "4",
                                 "differential": "0.0",
-                                "gamesBehind": "14",
+                                "gamesBehind": "16",
                                 "gamesPlayed": "41",
                                 "losses": "16",
                                 "playoffSeed": "8",
@@ -4335,7 +5104,7 @@
                             "stats": {
                                 "otLosses": "3",
                                 "differential": "-0.6",
-                                "gamesBehind": "15",
+                                "gamesBehind": "17",
                                 "gamesPlayed": "43",
                                 "losses": "19",
                                 "playoffSeed": "10",
@@ -4369,7 +5138,7 @@
                             "stats": {
                                 "otLosses": "5",
                                 "differential": "-0.2",
-                                "gamesBehind": "15",
+                                "gamesBehind": "17",
                                 "gamesPlayed": "41",
                                 "losses": "16",
                                 "playoffSeed": "9",
@@ -4403,7 +5172,7 @@
                             "stats": {
                                 "otLosses": "3",
                                 "differential": "0.0",
-                                "gamesBehind": "19",
+                                "gamesBehind": "21",
                                 "gamesPlayed": "41",
                                 "losses": "19",
                                 "playoffSeed": "11",
@@ -4438,26 +5207,26 @@
                                 "otLosses": "3",
                                 "differential": "0.0",
                                 "gamesBehind": "23",
-                                "gamesPlayed": "37",
+                                "gamesPlayed": "38",
                                 "losses": "17",
-                                "playoffSeed": "13",
-                                "pointDifferential": "-2",
-                                "points": "37",
-                                "pointsAgainst": "119",
-                                "pointsFor": "117",
-                                "streak": "W3",
-                                "wins": "17",
+                                "playoffSeed": "12",
+                                "pointDifferential": "-1",
+                                "points": "39",
+                                "pointsAgainst": "121",
+                                "pointsFor": "120",
+                                "streak": "W4",
+                                "wins": "18",
                                 "overtimeLosses": "3",
                                 "overtimeWins": "5",
-                                "pointsDiff": "-2",
+                                "pointsDiff": "-1",
                                 "regLosses": "14",
-                                "regWins": "12",
+                                "regWins": "13",
                                 "rotLosses": "16",
-                                "rotWins": "15",
+                                "rotWins": "16",
                                 "shootoutLosses": "1",
                                 "shootoutWins": "2",
-                                "overall": "17-17-3, 37 PTS",
-                                "Home": "7-10-0",
+                                "overall": "18-17-3, 39 PTS",
+                                "Home": "8-10-0",
                                 "Road": "10-7-3",
                                 "Last Ten Games": "5-4-1, 0 PTS",
                                 "vs. Div.": "6-4-2, 0 PTS"
@@ -4470,31 +5239,31 @@
                             "team_id": "124292",
                             "stats": {
                                 "otLosses": "7",
-                                "differential": "-0.2",
-                                "gamesBehind": "21",
-                                "gamesPlayed": "37",
-                                "losses": "14",
-                                "playoffSeed": "12",
-                                "pointDifferential": "-9",
+                                "differential": "-0.3",
+                                "gamesBehind": "23",
+                                "gamesPlayed": "38",
+                                "losses": "15",
+                                "playoffSeed": "13",
+                                "pointDifferential": "-11",
                                 "points": "39",
-                                "pointsAgainst": "134",
-                                "pointsFor": "125",
-                                "streak": "W1",
+                                "pointsAgainst": "137",
+                                "pointsFor": "126",
+                                "streak": "L1",
                                 "wins": "16",
                                 "overtimeLosses": "7",
                                 "overtimeWins": "3",
-                                "pointsDiff": "-9",
-                                "regLosses": "7",
+                                "pointsDiff": "-11",
+                                "regLosses": "8",
                                 "regWins": "13",
-                                "rotLosses": "14",
+                                "rotLosses": "15",
                                 "rotWins": "14",
                                 "shootoutLosses": "0",
                                 "shootoutWins": "2",
-                                "overall": "16-14-7, 39 PTS",
+                                "overall": "16-15-7, 39 PTS",
                                 "Home": "10-8-2",
-                                "Road": "6-6-5",
-                                "Last Ten Games": "3-2-5, 0 PTS",
-                                "vs. Div.": "6-6-2, 0 PTS"
+                                "Road": "6-7-5",
+                                "Last Ten Games": "2-3-5, 0 PTS",
+                                "vs. Div.": "6-7-2, 0 PTS"
                             },
                             "rank": 13
                         },
@@ -4505,7 +5274,7 @@
                             "stats": {
                                 "otLosses": "4",
                                 "differential": "-1.0",
-                                "gamesBehind": "24",
+                                "gamesBehind": "26",
                                 "gamesPlayed": "40",
                                 "losses": "20",
                                 "playoffSeed": "14",
@@ -4539,7 +5308,7 @@
                             "stats": {
                                 "otLosses": "2",
                                 "differential": "-1.3",
-                                "gamesBehind": "30",
+                                "gamesBehind": "32",
                                 "gamesPlayed": "38",
                                 "losses": "22",
                                 "playoffSeed": "15",
@@ -4574,36 +5343,36 @@
                                 "otLosses": "2",
                                 "differential": "-1.5",
                                 "gamesBehind": "42",
-                                "gamesPlayed": "41",
+                                "gamesPlayed": "42",
                                 "losses": "31",
                                 "playoffSeed": "16",
-                                "pointDifferential": "-65",
-                                "points": "18",
-                                "pointsAgainst": "170",
-                                "pointsFor": "105",
-                                "streak": "L2",
-                                "wins": "8",
+                                "pointDifferential": "-63",
+                                "points": "20",
+                                "pointsAgainst": "171",
+                                "pointsFor": "108",
+                                "streak": "W1",
+                                "wins": "9",
                                 "overtimeLosses": "2",
                                 "overtimeWins": "3",
-                                "pointsDiff": "-65",
+                                "pointsDiff": "-63",
                                 "regLosses": "29",
-                                "regWins": "5",
+                                "regWins": "6",
                                 "rotLosses": "31",
-                                "rotWins": "7",
+                                "rotWins": "8",
                                 "shootoutLosses": "0",
                                 "shootoutWins": "1",
-                                "overall": "8-31-2, 18 PTS",
-                                "Home": "3-16-0",
+                                "overall": "9-31-2, 20 PTS",
+                                "Home": "4-16-0",
                                 "Road": "5-15-2",
-                                "Last Ten Games": "2-8-0, 0 PTS",
-                                "vs. Div.": "5-11-0, 0 PTS"
+                                "Last Ten Games": "3-7-0, 0 PTS",
+                                "vs. Div.": "6-11-0, 0 PTS"
                             },
                             "rank": 16
                         }
                     ]
                 }
             ],
-            "last_updated": "2026-12-30T18:17:12.309762+00:00"
+            "last_updated": "2026-12-31T18:24:44.381903+00:00"
         }
     }
 }
